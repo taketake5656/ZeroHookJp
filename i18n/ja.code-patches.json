@@ -1,0 +1,60 @@
+{
+  "patches": [
+    {
+      "id": "font.segoe",
+      "file": "ZeroHook.ps1",
+      "find": "FontFamily=\"Segoe UI\"",
+      "replace": "FontFamily=\"Segoe UI, Yu Gothic UI\"",
+      "count": 25,
+      "reason": "Segoe UI には日本語の字形がない。代わりのフォントをはっきり指定する（DESIGN.md 7.2）"
+    },
+    {
+      "id": "font.segoe.setter",
+      "file": "ZeroHook.ps1",
+      "find": "<Setter Property=\"FontFamily\" Value=\"Segoe UI\"/>",
+      "replace": "<Setter Property=\"FontFamily\" Value=\"Segoe UI, Yu Gothic UI\"/>",
+      "count": 1,
+      "reason": "font.segoe と同じ。スタイルの Setter で指定している箇所"
+    },
+    {
+      "id": "font.consolas",
+      "file": "ZeroHook.ps1",
+      "find": "FontFamily=\"Consolas\"",
+      "replace": "FontFamily=\"Consolas, BIZ UDGothic\"",
+      "count": 4,
+      "reason": "等幅のログ欄など。日本語は BIZ UDGothic で出す"
+    },
+    {
+      "id": "font.consolas.code",
+      "file": "ZeroHook.ps1",
+      "find": "New-Object System.Windows.Media.FontFamily(\"Consolas\")",
+      "replace": "New-Object System.Windows.Media.FontFamily(\"Consolas, BIZ UDGothic\")",
+      "count": 2,
+      "reason": "コードで FontFamily を作っている箇所（$Script:ConsolasFontFamily とシェーダキャッシュクリーナ）"
+    },
+    {
+      "id": "launcher.font",
+      "file": "launcher/ZeroHookLauncher.cs",
+      "find": "new FontFamily(\"Segoe UI\")",
+      "replace": "new FontFamily(\"Segoe UI, Yu Gothic UI\")",
+      "count": 1,
+      "reason": "起動スプラッシュのフォント"
+    },
+    {
+      "id": "update.repo",
+      "file": "ZeroHook.ps1",
+      "find": "$UpdateRepo             = \"GS-ZeroHook/ZeroHook\"",
+      "replace": "$UpdateRepo             = \"taketake5656/ZeroHookJp\"",
+      "count": 1,
+      "reason": "英語の公式版で上書きされないよう、更新の確認先をこのフォークにする（DESIGN.md 8.1）"
+    },
+    {
+      "id": "update.defaults",
+      "file": "ZeroHook.ps1",
+      "find": "$DefaultCheckForUpdates = $true",
+      "replace": "$DefaultCheckForUpdates = $false",
+      "count": 1,
+      "reason": "起動時の更新確認を既定で無効にする（DESIGN.md 8.1）"
+    }
+  ]
+}
