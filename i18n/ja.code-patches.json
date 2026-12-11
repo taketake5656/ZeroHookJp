@@ -236,9 +236,137 @@
       "id": "def.removeExeFailed",
       "file": "ZeroHook.ps1",
       "find": "\"Removed from Windows Defender exclusions: $Value. The $exeWord ZeroHook had excluded in it $(if ($inside.Count -ne 1) { \"weren't\" } else { \"wasn't\" }) removed: $($r.Message)\"",
-      "replace": "\"Windows Defender の除外から削除しました：$Value。ただし、ZeroHook がその中で除外していた$exeWordは削除できませんでした：$($r.Message)\"",
+      "replace": "\"Windows Defender の除外から削除しました：$Value。ただし、ZeroHook がその中で除外していた${exeWord}は削除できませんでした：$($r.Message)\"",
       "count": 1,
       "reason": "単数・複数で語を切り替えるコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "we.kindLabel",
+      "file": "ZeroHook.ps1",
+      "find": "$label = switch ($Kind) { \"Crash\" { \"crash\" } \"Hang\" { \"freeze\" } \"DotNet\" { \".NET crash\" } \"GpuReset\" { \"GPU driver reset\" } \"GpuError\" { \"GPU driver error\" } \"BlueScreen\" { \"blue screen\" } \"Restart\" { \"bad shutdown\" } \"Service\" { \"service error\" } \"LowMemory\" { \"low memory warning\" } \"Disk\" { \"disk error\" } \"CpuLimit\" { \"CPU slowdown\" } default { \"hardware error\" } }",
+      "replace": "$label = switch ($Kind) { \"Crash\" { \"クラッシュ\" } \"Hang\" { \"フリーズ\" } \"DotNet\" { \".NET クラッシュ\" } \"GpuReset\" { \"GPU ドライバのリセット\" } \"GpuError\" { \"GPU ドライバのエラー\" } \"BlueScreen\" { \"ブルースクリーン\" } \"Restart\" { \"異常終了\" } \"Service\" { \"サービスのエラー\" } \"LowMemory\" { \"メモリ不足の警告\" } \"Disk\" { \"ディスクのエラー\" } \"CpuLimit\" { \"CPU の低速化\" } default { \"ハードウェアのエラー\" } }",
+      "count": 1,
+      "reason": "種類のボタンの名前。直後の行が \"crash\" の語尾で複数形を判定しているため、辞書ではなくパッチで訳す"
+    },
+    {
+      "id": "we.kindPlural",
+      "file": "ZeroHook.ps1",
+      "find": "if ($Count -ne 1) { $label = if ($label.EndsWith(\"crash\")) { \"$($label)es\" } else { \"$($label)s\" } }",
+      "replace": "# 日本語では複数形にしない",
+      "count": 1,
+      "reason": "we.kindLabel と対で、英語の複数形を付ける処理を外す"
+    },
+    {
+      "id": "we.summary",
+      "file": "ZeroHook.ps1",
+      "find": "\"$($items.Count) problem$(if ($items.Count -ne 1) { 's' }) in the $($rangeText)$(if ($newCount) { \", $newCount new since you last looked\" }). Click a type to show only that. Repeats of the same problem are grouped.\"",
+      "replace": "\"$($rangeText)の問題：$($items.Count) 件$(if ($newCount) { \"（前回見たあとの新しいもの $newCount 件）\" })。種類をクリックすると、その種類だけを表示します。同じ問題の繰り返しは、まとめて表示します。\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "we.happened",
+      "file": "ZeroHook.ps1",
+      "find": "\"  -  happened $($g.Count) times since $($g.First.ToString('d MMM HH:mm'))\"",
+      "replace": "\"  -  $($g.First.ToString('M/d HH:mm')) 以降 $($g.Count) 回\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "we.hideApp",
+      "file": "ZeroHook.ps1",
+      "find": "\"Unhide this $(if ($isSvc) { 'service' } else { 'app' })\" } else { \"Hide this $(if ($isSvc) { 'service' } else { 'app' })\" }",
+      "replace": "\"この$(if ($isSvc) { 'サービス' } else { 'アプリ' })を再表示\" } else { \"この$(if ($isSvc) { 'サービス' } else { 'アプリ' })を非表示\" }",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.dotnetTitle",
+      "file": "ZeroHook.ps1",
+      "find": "\"$(if ($app) { Get-FriendlyProgramName $app '' } else { 'A .NET program' }) crashed\"",
+      "replace": "\"$(if ($app) { Get-FriendlyProgramName $app '' } else { '.NET のプログラム' }) がクラッシュしました\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.dotnetExplain",
+      "file": "ZeroHook.ps1",
+      "find": "\"The program hit an internal error it didn't handle.$(if ($exc) { \" Error: $exc\" })\"",
+      "replace": "\"プログラムが、処理できない内部エラーに遭遇しました。$(if ($exc) { \"エラー：$exc\" })\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.restartExplain",
+      "file": "ZeroHook.ps1",
+      "find": "\"Windows didn't shut down cleanly: a blue screen, a hard freeze that needed the power button, or a power cut.$(if ($bug -and $bug -ne '0') { ' A blue screen was recorded for this restart.' })\"",
+      "replace": "\"Windows が正常にシャットダウンしませんでした。原因は、ブルースクリーン、電源ボタンが必要になるほどのフリーズ、または停電です。$(if ($bug -and $bug -ne '0') { 'この再起動では、ブルースクリーンが記録されています。' })\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.svcCrashExplain",
+      "file": "ZeroHook.ps1",
+      "find": "\"The service stopped unexpectedly$(if ($EventRecord.Id -eq 7031) { ' and Windows restarted it' }). Once in a while is harmless; many times in a row means it keeps crashing and restarting, which costs CPU time in the background.\"",
+      "replace": "\"サービスが予期せず停止しました$(if ($EventRecord.Id -eq 7031) { '（Windows が再起動しました）' })。たまに起きるだけなら問題ありません。何度も続けて起きる場合は、クラッシュと再起動を繰り返していて、裏で CPU の時間を使っています。\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.svcErrExplain",
+      "file": "ZeroHook.ps1",
+      "find": "\"Windows stopped the service because it reported an error.$(if ($errText) { \" Error: $errText\" }) Once, often at startup, is usually harmless; if it repeats, the program it belongs to may need repairing or reinstalling.\"",
+      "replace": "\"サービスがエラーを報告したため、Windows が停止しました$(if ($errText) { \"（エラー：$errText）\" })。起動時などに 1 回だけなら、たいてい問題ありません。繰り返す場合は、そのサービスが属するプログラムの修復か再インストールが必要かもしれません。\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.fsTitle",
+      "file": "ZeroHook.ps1",
+      "find": "\"File system damage found$(if ($vol) { \" on $vol\" })\"",
+      "replace": "\"$(if ($vol) { \"$vol の\" })ファイルシステムに損傷が見つかりました\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.diskBad",
+      "file": "ZeroHook.ps1",
+      "find": "\"$(if ($diskNo) { \"Disk $diskNo\" } else { 'A drive' }) has a bad block\"",
+      "replace": "\"$(if ($diskNo) { \"ディスク $diskNo\" } else { 'ドライブ' }) に不良ブロックがあります\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.diskRetry",
+      "file": "ZeroHook.ps1",
+      "find": "\"$(if ($diskNo) { \"Disk $diskNo\" } else { 'A drive' }) had to retry a read or write\"",
+      "replace": "\"$(if ($diskNo) { \"ディスク $diskNo\" } else { 'ドライブ' }) で読み書きの再試行が起きました\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.runText",
+      "file": "ZeroHook.ps1",
+      "find": "\"$(if ($Kind -eq 'Crash') { 'crashed' } else { 'closed' }) $ranText after it started\"",
+      "replace": "\"起動から $ranText 後に$(if ($Kind -eq 'Crash') { 'クラッシュ' } else { '終了' })\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "pe.started",
+      "file": "ZeroHook.ps1",
+      "find": "\"Started: $($p.StartTime.ToString('yyyy-MM-dd HH:mm:ss')) ($ranText before it $(if ($Kind -eq 'Crash') { 'crashed' } else { 'was closed' }))\"",
+      "replace": "\"起動：$($p.StartTime.ToString('yyyy-MM-dd HH:mm:ss'))（$(if ($Kind -eq 'Crash') { 'クラッシュ' } else { '終了' })の $ranText 前）\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "we.dateFormat",
+      "file": "ZeroHook.ps1",
+      "find": "$e.Time.ToString('ddd d MMM, HH:mm')",
+      "replace": "$e.Time.ToString('M/d (ddd) HH:mm')",
+      "count": 1,
+      "reason": "カードの日時の書式。英語の並び（曜日 日 月）を日本語の並び（12/11 (木) 14:30）にする。文字列の中の $() にあるため辞書では訳せない"
     }
   ]
 }

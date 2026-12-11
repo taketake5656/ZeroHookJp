@@ -19254,6 +19254,1466 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "we.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "CRASH",
+      "ja": "クラッシュ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "FREEZE",
+      "ja": "フリーズ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": ".NET CRASH",
+      "ja": ".NET クラッシュ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "GPU RESET",
+      "ja": "GPU リセット",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "GPU ERROR",
+      "ja": "GPU エラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "BLUE SCREEN",
+      "ja": "ブルースクリーン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "BAD SHUTDOWN",
+      "ja": "異常終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "HARDWARE",
+      "ja": "ハードウェア",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "SERVICE",
+      "ja": "サービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "LOW MEMORY",
+      "ja": "メモリ不足",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "DISK",
+      "ja": "ディスク",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.12",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "CPU SLOWED",
+      "ja": "CPU 低速化",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.13",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "It tried to use memory it wasn't allowed to (access violation). The most common crash type: a bug in the program, a mod or overlay injected into it, or unstable RAM or overclock.",
+      "ja": "許可されていないメモリを使おうとしました（アクセス違反）。最も多いクラッシュの種類です。原因は、プログラムのバグ、プログラムに入り込んだ Mod やオーバーレイ、または不安定な RAM やオーバークロックです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.14",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "It shut itself down on purpose after detecting a serious problem (fail-fast). Often a bug, anti-cheat, or a DLL injected into it.",
+      "ja": "深刻な問題を検出して、自分から終了しました（fail-fast）。バグ、アンチチート、または入り込んだ DLL が原因であることが多いです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.15",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "It was ended on purpose after an error it couldn't recover from (fail-fast), by the program itself or by a part of Windows it uses. Usually a bug in the program.",
+      "ja": "回復できないエラーのあと、意図的に終了されました（fail-fast）。終了させたのは、プログラム自身か、それが使う Windows の一部です。たいていはプログラムのバグです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.16",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Its memory got corrupted (heap corruption). Usually a bug, a mod, or a DLL injected into it.",
+      "ja": "メモリが壊れました（ヒープ破損）。たいていは、バグ、Mod、または入り込んだ DLL が原因です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.17",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "It ran out of stack space (stack overflow), usually a bug.",
+      "ja": "スタック領域が足りなくなりました（スタックオーバーフロー）。たいていはバグです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.18",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "The CPU couldn't run one of its instructions (illegal instruction). Can mean an unstable CPU overclock or undervolt.",
+      "ja": "CPU が命令の 1 つを実行できませんでした（不正な命令）。CPU のオーバークロックや低電圧化が不安定な可能性があります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.19",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "It hit a breakpoint: one of the program's own safety checks failed.",
+      "ja": "ブレークポイントに達しました。プログラム自身の安全チェックの 1 つが失敗しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.20",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "The program hit an internal error it didn't handle (C++ exception).",
+      "ja": "プログラムが、処理できない内部エラーに遭遇しました（C++ の例外）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.21",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "The program hit an internal error it didn't handle (.NET exception).",
+      "ja": "プログラムが、処理できない内部エラーに遭遇しました（.NET の例外）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.22",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A DLL failed to start inside it (DLL initialization failed).",
+      "ja": "プログラムの中で DLL が起動できませんでした（DLL の初期化に失敗）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.23",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "It couldn't read part of its own files from disk (in-page error): a disk, storage or antivirus problem.",
+      "ja": "自分のファイルの一部をディスクから読めませんでした（インページエラー）。ディスク、ストレージ、またはウイルス対策ソフトの問題です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.24",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "It ended itself on purpose after an error it couldn't handle (fatal app exit). Usually a bug in the program, often an older one.",
+      "ja": "処理できないエラーのあと、自分から終了しました（致命的なアプリの終了）。たいていはプログラムのバグで、古いプログラムに多いです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.25",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Usually a faulty driver or unstable RAM.",
+      "ja": "たいていは、不具合のあるドライバか不安定な RAM です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.26",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Usually unstable or faulty RAM (check XMP/EXPO and memory overclocks).",
+      "ja": "たいていは、不安定か故障した RAM です（XMP/EXPO とメモリのオーバークロックを確認してください）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.27",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A driver crashed.",
+      "ja": "ドライバがクラッシュしました。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.28",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A driver or system service crashed.",
+      "ja": "ドライバかシステムサービスがクラッシュしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.29",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A driver or RAM problem.",
+      "ja": "ドライバか RAM の問題です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.30",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A driver failed during sleep, wake or power changes.",
+      "ja": "スリープ、復帰、電源の切り替えの途中で、ドライバが失敗しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.31",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A faulty driver (often network, audio or graphics).",
+      "ja": "不具合のあるドライバです（ネットワーク、オーディオ、グラフィックスのものが多い）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.32",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A core Windows process stopped.",
+      "ja": "Windows の中核のプロセスが停止しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.33",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A CPU core stopped responding, often an unstable CPU overclock or undervolt.",
+      "ja": "CPU コアが応答しなくなりました。CPU のオーバークロックや低電圧化が不安定なことが多いです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.34",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "The graphics driver's memory management failed, usually the driver itself or an unstable graphics card overclock or undervolt.",
+      "ja": "グラフィックスドライバのメモリ管理が失敗しました。たいていは、ドライバ自体か、グラフィックスカードの不安定なオーバークロックや低電圧化が原因です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.35",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "The graphics driver stopped responding and couldn't recover.",
+      "ja": "グラフィックスドライバが応答しなくなり、回復できませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.36",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "The graphics driver's scheduler failed, usually the driver itself or an unstable graphics card overclock or undervolt.",
+      "ja": "グラフィックスドライバのスケジューラが失敗しました。たいていは、ドライバ自体か、グラフィックスカードの不安定なオーバークロックや低電圧化が原因です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.37",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A hardware error, often an unstable CPU or RAM overclock, or failing hardware.",
+      "ja": "ハードウェアのエラーです。CPU や RAM の不安定なオーバークロック、またはハードウェアの故障であることが多いです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.38",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A driver took too long, often storage or graphics drivers.",
+      "ja": "ドライバの処理に時間がかかりすぎました。ストレージかグラフィックスのドライバであることが多いです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.39",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A driver or memory problem.",
+      "ja": "ドライバかメモリの問題です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.40",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A thread ended while it still held a kernel lock, usually a driver's bug.",
+      "ja": "カーネルのロックを持ったままスレッドが終了しました。たいていはドライバのバグです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.41",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A kernel lock was released by a thread that didn't hold it: usually a driver's bug, sometimes an unstable CPU (an overclock or undervolt) that upsets what Windows keeps track of.",
+      "ja": "ロックを持っていないスレッドがカーネルのロックを解放しました。たいていはドライバのバグで、CPU が不安定な（オーバークロックや低電圧化）ために Windows の管理が乱れることもあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.42",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "A driver took a kernel lock at a moment Windows doesn't allow it, a driver's bug.",
+      "ja": "Windows が許さないタイミングで、ドライバがカーネルのロックを取得しました。ドライバのバグです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CpuTuningToolNote",
+      "en": "there",
+      "ja": "そこで",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CpuTuningToolNote",
+      "en": "in one of them",
+      "ja": "そのどれかで",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CpuTuningToolNote",
+      "en": "This PC runs $(Join-NameList @($tools)), which can undervolt or overclock the CPU. If you set an undervolt or overclock $there, put it back to default and see whether the blue screens stop: unstable CPU tuning is a common cause.",
+      "ja": "この PC では $(Join-NameList @($tools)) が動いています。これらは CPU の低電圧化やオーバークロックができます。$there 低電圧化やオーバークロックを設定している場合は、既定に戻して、ブルースクリーンが止まるか確かめてください。不安定な CPU の調整は、よくある原因です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-FriendlyProgramName",
+      "en": "A program",
+      "ja": "プログラム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RelativeTime",
+      "en": "just now",
+      "ja": "たった今",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RelativeTime",
+      "en": "$([int]$span.TotalMinutes) min ago",
+      "ja": "$([int]$span.TotalMinutes) 分前",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RelativeTime",
+      "en": "$([int]$span.TotalHours) h ago",
+      "ja": "$([int]$span.TotalHours) 時間前",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.50",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RelativeTime",
+      "en": "yesterday",
+      "ja": "昨日",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.51",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RelativeTime",
+      "en": "$([int]$span.TotalDays) days ago",
+      "ja": "$([int]$span.TotalDays) 日前",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.52",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RunDuration",
+      "en": "$count $word$(if ($count -ne 1) { 's' })",
+      "ja": "$count $word",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.53",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RunDuration",
+      "en": "less than a second",
+      "ja": "1 秒未満",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.54",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RunDuration",
+      "en": "second",
+      "ja": "秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.55",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RunDuration",
+      "en": "minute",
+      "ja": "分",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.56",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RunDuration",
+      "en": "hour",
+      "ja": "時間",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.57",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-RunDuration",
+      "en": "day",
+      "ja": "日",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.58",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "$(Get-FriendlyProgramName $app $appPath) crashed",
+      "ja": "$(Get-FriendlyProgramName $app $appPath) がクラッシュしました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.59",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Error code 0x$code.",
+      "ja": "エラーコード 0x$code。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.60",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows recorded a crash.",
+      "ja": "Windows がクラッシュを記録しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.61",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Program: $app $ver",
+      "ja": "プログラム：$app $ver",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.62",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Path: $(Hide-Username $appPath)",
+      "ja": "パス：$(Hide-Username $appPath)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.63",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Crashed in: $mod $modVer",
+      "ja": "クラッシュした場所：$mod $modVer",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.64",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Module path: $(Hide-Username $modPath)",
+      "ja": "モジュールのパス：$(Hide-Username $modPath)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.65",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "$(Get-FriendlyProgramName $app $p.AppPath) stopped responding",
+      "ja": "$(Get-FriendlyProgramName $app $p.AppPath) が応答しなくなりました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.66",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "It froze and was closed, either by you or by Windows. A freeze is not a crash: the program got stuck, often while loading or waiting on a file, the network or another program.",
+      "ja": "フリーズして、あなたか Windows によって閉じられました。フリーズはクラッシュとは違い、プログラムが止まってしまった状態です。ファイル、ネットワーク、ほかのプログラムの読み込みや応答待ちの途中で起きることが多いです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.67",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Path: $(Hide-Username $p.AppPath)",
+      "ja": "パス：$(Hide-Username $p.AppPath)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.68",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Program: $app",
+      "ja": "プログラム：$app",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.69",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Exception: $exc",
+      "ja": "例外：$exc",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.70",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Graphics driver stopped responding and recovered",
+      "ja": "グラフィックスドライバが応答しなくなり、回復しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.71",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "The screen probably went black or a game froze for a few seconds. Common causes: a GPU overclock or undervolt, overheating, an unstable driver, or a game pushing the GPU very hard.",
+      "ja": "画面が暗くなったか、ゲームが数秒止まったと思われます。よくある原因は、GPU のオーバークロックや低電圧化、過熱、不安定なドライバ、GPU に強い負荷をかけるゲームです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.72",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "$vendor graphics driver reported an error",
+      "ja": "$vendor のグラフィックスドライバがエラーを報告しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.73",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "The graphics driver logged an error (event $($EventRecord.Id)). It often appears together with a driver reset or a game crash at the same time.",
+      "ja": "グラフィックスドライバがエラーを記録しました（イベント $($EventRecord.Id)）。ドライバのリセットやゲームのクラッシュと同時に出ることがよくあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.74",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Blue screen: $($StopCodeNames[$code][0])",
+      "ja": "ブルースクリーン：$($StopCodeNames[$code][0])",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.75",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows crashed and restarted. $($StopCodeNames[$code][1])",
+      "ja": "Windows がクラッシュして再起動しました。$($StopCodeNames[$code][1])",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.76",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Blue screen$(if ($code) { \" ($code)\" })",
+      "ja": "ブルースクリーン$(if ($code) { \" ($code)\" })",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.77",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows crashed and restarted. Search the stop code to find the usual causes.",
+      "ja": "Windows がクラッシュして再起動しました。ストップコードで検索すると、よくある原因がわかります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.78",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": " Windows saved a crash file for it, $(Hide-Username $found.Path), which shows the drivers involved.",
+      "ja": "このとき Windows はクラッシュファイル $(Hide-Username $found.Path) を保存しています。関係したドライバがわかります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.79",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": " Windows saved a crash file for it, $(Hide-Username $namedDump), which is no longer there: Disk Cleanup and cleaner apps delete them.",
+      "ja": "このとき Windows はクラッシュファイル $(Hide-Username $namedDump) を保存しましたが、もうありません。ディスク クリーンアップやクリーナアプリが削除します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.80",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": " Windows usually keeps a crash file for each blue screen in $(Hide-Username (Get-MinidumpFolder)), which shows the drivers involved.",
+      "ja": "Windows は通常、ブルースクリーンごとのクラッシュファイルを $(Hide-Username (Get-MinidumpFolder)) に保存します。関係したドライバがわかります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.81",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "PC restarted without shutting down properly",
+      "ja": "PC が正しくシャットダウンせずに再起動しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.82",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "$svcName service crashed",
+      "ja": "サービス「$svcName」がクラッシュしました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.83",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "$svcName service stopped with an error",
+      "ja": "サービス「$svcName」がエラーで停止しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.84",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "In ZeroHook 1.1.6, Block: NVIDIA telemetry made this service crash every few seconds; 1.1.7 fixed that. If it still repeats many times in a row, untick Block: NVIDIA telemetry, restart, and send GS a bug report.",
+      "ja": "ZeroHook 1.1.6 では、「ブロック：NVIDIA テレメトリ」によってこのサービスが数秒ごとにクラッシュしていました。1.1.7 で修正済みです。今も何度も続けて起きる場合は、「ブロック：NVIDIA テレメトリ」のチェックを外して再起動し、GS にバグ報告を送ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.85",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "This is one of Microsoft GameInput's services.$(Get-GameInputInstalledNote) $GameInputTipText",
+      "ja": "これは Microsoft GameInput のサービスの 1 つです。$(Get-GameInputInstalledNote) $GameInputTipText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.86",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "A common Windows message at startup on many PCs. It is harmless; you can hide it, or tick Block Windows extras, which sets this service to Manual so it no longer starts by itself.",
+      "ja": "多くの PC で起動時に出る、よくある Windows のメッセージです。問題はありません。非表示にするか、「Windows の追加機能をブロック」にチェックを付けてください。このサービスが手動になり、自動では起動しなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.87",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Error: $errText",
+      "ja": "エラー：$errText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.88",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows ran low on memory",
+      "ja": "Windows のメモリが不足しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.89",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows warned that memory was running out and may have closed programs to free some; games crash or stutter when this happens. Closing the programs below, letting Windows manage the page file (Settings > System > About > Advanced system settings > Performance > Advanced > Virtual memory), or more RAM helps.",
+      "ja": "Windows がメモリ不足を警告し、メモリを空けるためにプログラムを閉じた可能性があります。このとき、ゲームはクラッシュしたりカクついたりします。下のプログラムを閉じる、ページファイルを Windows に管理させる（設定 > システム > バージョン情報 > システムの詳細設定 > パフォーマンス > 詳細設定 > 仮想メモリ）、RAM を増やす、のどれかで改善します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.90",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Using the most: $($t.Groups[1].Value) ($([Math]::Round([double]$t.Groups[3].Value / 1GB, 1)) GB)",
+      "ja": "最も多く使用：$($t.Groups[1].Value) ($([Math]::Round([double]$t.Groups[3].Value / 1GB, 1)) GB)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.91",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows found damage in the drive's file system, often after a power cut or a forced shutdown. To check it, run 'chkdsk $(if ($vol -match ':$') { $vol } else { 'C:' }) /scan' in a Command Prompt opened as administrator.",
+      "ja": "ドライブのファイルシステムに損傷が見つかりました。停電や強制シャットダウンのあとによく起きます。確認するには、管理者として開いたコマンド プロンプトで 'chkdsk $(if ($vol -match ':$') { $vol } else { 'C:' }) /scan' を実行してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.92",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows couldn't read part of the drive. A drive that reports bad blocks may be failing: back up important files and check its health with the drive maker's tool or CrystalDiskInfo.",
+      "ja": "Windows がドライブの一部を読めませんでした。不良ブロックを報告するドライブは故障しかけている可能性があります。大切なファイルをバックアップし、ドライブのメーカーのツールか CrystalDiskInfo で状態を確認してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.93",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "The drive took too long to answer and Windows tried again. A few now and then are harmless; many can cause stutter and freezes. Common causes: a loose or failing cable, a failing drive, or outdated storage drivers or drive firmware.",
+      "ja": "ドライブの応答が遅すぎたため、Windows が再試行しました。たまに少しなら問題ありませんが、多いとカクつきやフリーズの原因になります。よくある原因は、ケーブルの緩みや故障、ドライブの故障、古いストレージドライバやドライブのファームウェアです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.94",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "The CPU was slowed down by the firmware",
+      "ja": "ファームウェアによって CPU が低速化されました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.95",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "The BIOS or firmware held the processor below its normal speed, because of power or heat limits. Right after startup this is normal on many PCs, especially laptops. If it shows up while you play, check CPU temperatures, the Windows power mode, and the BIOS power limits.",
+      "ja": "電力や温度の制限のため、BIOS やファームウェアがプロセッサを通常より低い速度に抑えました。起動直後なら、多くの PC（特にノート PC）で普通のことです。ゲーム中に出る場合は、CPU の温度、Windows の電源モード、BIOS の電力制限を確認してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.96",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Hardware error reported",
+      "ja": "ハードウェアのエラーが報告されました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.97",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Windows reported a hardware error. Common causes: a CPU or memory overclock, an XMP/EXPO memory profile, or a failing component.",
+      "ja": "Windows がハードウェアのエラーを報告しました。よくある原因は、CPU やメモリのオーバークロック、XMP/EXPO のメモリプロファイル、部品の故障です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.98",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": " ZeroHook found two GameInput installs on this PC.",
+      "ja": "ZeroHook は、この PC に GameInput のインストールを 2 つ見つけました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.99",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "This involves Microsoft GameInput.$dup$(Get-GameInputInstalledNote) $GameInputTipText",
+      "ja": "これは Microsoft GameInput に関係しています。$dup$(Get-GameInputInstalledNote) $GameInputTipText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.100",
+      "file": "ZeroHook.ps1",
+      "scope": "func:ConvertTo-ProblemEvent",
+      "en": "Source: $($EventRecord.LogName) / $($EventRecord.ProviderName) / event $($EventRecord.Id)",
+      "ja": "記録元：$($EventRecord.LogName) / $($EventRecord.ProviderName) / イベント $($EventRecord.Id)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.101",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Last 24 hours",
+      "ja": "過去 24 時間",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.102",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Last 7 days",
+      "ja": "過去 7 日間",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.103",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Last 30 days",
+      "ja": "過去 30 日間",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.104",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Everything",
+      "ja": "すべて",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.105",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Programs and games",
+      "ja": "プログラムとゲーム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.106",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Graphics driver",
+      "ja": "グラフィックスドライバ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.107",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "PC, hardware and drives",
+      "ja": "PC、ハードウェア、ドライブ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.108",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Windows services",
+      "ja": "Windows のサービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.109",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "$Count $label",
+      "ja": "$label $Count 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.110",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Showing only these. Click again to show everything.",
+      "ja": "これだけを表示しています。もう一度クリックすると、すべて表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.111",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Show only these",
+      "ja": "これだけを表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.112",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Stop showing hidden ($($hiddenItems.Count))",
+      "ja": "非表示を隠す ($($hiddenItems.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.113",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Show hidden ($($hiddenItems.Count))",
+      "ja": "非表示も表示 ($($hiddenItems.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.114",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "$($hiddenItems.Count) problem$(if ($hiddenItems.Count -ne 1) { 's' }) from $hiddenAppCount app$(if ($hiddenAppCount -ne 1) { 's' }) you chose to hide",
+      "ja": "非表示にしたアプリ $hiddenAppCount 個の問題 $($hiddenItems.Count) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.115",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "FTH ACTIVE",
+      "ja": "FTH 有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.116",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Fault Tolerant Heap (FTH) is active on $fthCount program$(if ($fthCount -ne 1) { 's' })",
+      "ja": "$fthCount 個のプログラムで Fault Tolerant Heap (FTH) が有効です",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.117",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Windows turned on Fault Tolerant Heap for these programs after repeated crashes. FTH adds extra memory checks that can cut FPS and cause stutters in games until cleared. Clearing the list touches no game files; restart any affected game afterwards.",
+      "ja": "Windows は、クラッシュを繰り返したこれらのプログラムに Fault Tolerant Heap を有効にしました。FTH はメモリのチェックを追加するため、クリアするまで、ゲームの FPS が下がったりカクついたりすることがあります。一覧をクリアしても、ゲームのファイルには触れません。クリアしたら、対象のゲームを再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.118",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "  ... and $($fthCount - 8) more",
+      "ja": "  …ほか $($fthCount - 8) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.119",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Tip: Windows tweaks on the first tab also has an optional switch to keep FTH off.",
+      "ja": "ヒント：最初のタブの「Windows の調整」にも、FTH をオフのままにするスイッチがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.120",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Clear FTH list",
+      "ja": "FTH の一覧をクリア",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.121",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Clear Windows' Fault Tolerant Heap tracked program list via rundll32 fthsvc.dll,FthSysprepSpecialize.",
+      "ja": "rundll32 fthsvc.dll,FthSysprepSpecialize で、Windows の Fault Tolerant Heap が記録しているプログラムの一覧をクリアします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.122",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Could not clear the FTH list",
+      "ja": "FTH の一覧をクリアできませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.123",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Nothing to show in the $rangeText, apart from apps you chose to hide.",
+      "ja": "$rangeText は、非表示にしたアプリ以外に表示するものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.124",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Nothing found in the $rangeText.",
+      "ja": "$rangeText に見つかったものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.125",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "No crashes, freezes or driver errors",
+      "ja": "クラッシュ、フリーズ、ドライバのエラーはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.126",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "ALL CLEAR",
+      "ja": "問題なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.127",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Windows hasn't recorded any problems of this kind in the $rangeText.",
+      "ja": "$rangeText に、Windows はこの種類の問題を記録していません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.128",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "NEW",
+      "ja": "新規",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.130",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "  -  hidden",
+      "ja": "  -  非表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.131",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Fault Tolerant Heap (FTH) is currently active on $($e.App) - use Clear FTH list at the top of this tab after fixing the crash.",
+      "ja": "$($e.App) では現在 Fault Tolerant Heap (FTH) が有効です。クラッシュの原因を直したら、このタブの上にある「FTH の一覧をクリア」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.132",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Close them",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.133",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Mod logs from the game's folder",
+      "ja": "ゲームのフォルダにある Mod のログ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.134",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Show file",
+      "ja": "ファイルを表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.135",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Show $([IO.Path]::GetFileName($ml.File)) in File Explorer",
+      "ja": "$([IO.Path]::GetFileName($ml.File)) をエクスプローラーで表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.136",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "No warnings or errors in this log.",
+      "ja": "このログに警告やエラーはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.137",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Show dump",
+      "ja": "ダンプを表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.138",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "UE4SS saved a crash dump at the moment of the crash: $([IO.Path]::GetFileName($ml.Dump)) ($([Math]::Round($ml.DumpBytes / 1MB)) MB). Send it to the mod's author if you report the crash.",
+      "ja": "UE4SS が、クラッシュした瞬間のクラッシュダンプを保存しました：$([IO.Path]::GetFileName($ml.Dump)) ($([Math]::Round($ml.DumpBytes / 1MB)) MB)。クラッシュを報告するときは、Mod の作者に送ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.139",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Show details",
+      "ja": "詳細を表示",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.140",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Hide details",
+      "ja": "詳細を隠す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.141",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Copy",
+      "ja": "コピー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.142",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Copied",
+      "ja": "コピーしました",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.143",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Copy failed",
+      "ja": "コピーに失敗",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.144",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Copy crash file to Desktop",
+      "ja": "クラッシュファイルをデスクトップにコピー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.145",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Puts a copy of $([IO.Path]::GetFileName($e.DumpFile)) on your Desktop, to send to whoever is helping you with this blue screen. Windows keeps crash files in a folder only admins can open.",
+      "ja": "$([IO.Path]::GetFileName($e.DumpFile)) のコピーをデスクトップに置きます。このブルースクリーンについて相談している相手に送ってください。Windows はクラッシュファイルを、管理者しか開けないフォルダに保存しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.146",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Show problems from $appName again",
+      "ja": "$appName の問題を、また表示します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.147",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Stop showing problems from $appName. 'Show hidden' at the top brings them back.",
+      "ja": "$appName の問題を表示しないようにします。上の「非表示も表示」で元に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
