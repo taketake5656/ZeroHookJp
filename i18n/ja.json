@@ -8180,7 +8180,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Show-AboutInfoWindow",
       "en": "Xbox controllers and games with Steam Input turned off work fine with the Steam overlay blocked. PlayStation, Switch and other non-Xbox controllers using Steam Input need Steam's GameOverlayRenderer DLLs; click Keep Steam Input DLLs inside this window to allow just those 2 DLLs (keeping Steam's Vulkan overlay layer and Steam Fossilize blocked), or tick the Vulkan overlay option if you also need Shift+Tab or Steam Input menus in Vulkan games.",
-      "ja": "Xbox コントローラと、Steam 入力をオフにしたゲームは、Steam オーバーレイをブロックしても問題ありません。PlayStation や Switch など、Xbox 以外のコントローラで Steam 入力を使う場合は、Steam の GameOverlayRenderer の DLL が必要です。この画面の Keep Steam Input DLLs を押すと、その 2 つの DLL だけを許可します（Steam の Vulkan オーバーレイレイヤと Steam Fossilize はブロックしたまま）。Vulkan のゲームで Shift+Tab や Steam 入力のメニューも使う場合は、Vulkan オーバーレイの項目もオンにしてください。",
+      "ja": "Xbox コントローラと、Steam 入力をオフにしたゲームは、Steam オーバーレイをブロックしても問題ありません。PlayStation や Switch など、Xbox 以外のコントローラで Steam 入力を使う場合は、Steam の GameOverlayRenderer の DLL が必要です。この画面の「Steam 入力の DLL を残す」を押すと、その 2 つの DLL だけを許可します（Steam の Vulkan オーバーレイのレイヤと Steam Fossilize はブロックしたまま）。Vulkan のゲームで Shift+Tab や Steam 入力のメニューも使う場合は、「Steam の Vulkan オーバーレイも残す」にもチェックを付けてください。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -11501,6 +11501,1256 @@
       "scope": "func:Join-NameList",
       "en": ", ",
       "ja": "、",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ControllersWindow",
+      "en": "Check connected game controllers, verify Windows controller services, and switch Steam overlay / Steam Input, the Xbox button shortcut, or DualSense software with one click.",
+      "ja": "接続中のゲームコントローラと、Windows のコントローラ用サービスを確認できます。Steam オーバーレイ / Steam 入力、Xbox ボタンのショートカット、DualSense のソフトウェアも、ワンクリックで切り替えられます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ControllersWindow",
+      "en": "Refresh",
+      "ja": "再読み込み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ControllersWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Checking controllers and settings...",
+      "ja": "コントローラと設定を確認しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "UNAVAILABLE",
+      "ja": "利用不可",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "$($controllers.Count) CONNECTED",
+      "ja": "$($controllers.Count) 台接続",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "NONE CONNECTED",
+      "ja": "未接続",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Connected game controllers",
+      "ja": "接続中のゲームコントローラ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Could not query Windows HID devices right now. Click Refresh to try again.",
+      "ja": "今は Windows の HID デバイスを取得できませんでした。「再読み込み」を押して、もう一度試してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "No game controllers detected right now. Plug in or wake your controller and click Refresh.",
+      "ja": "今はゲームコントローラが見つかりません。コントローラを接続するか、スリープから復帰させてから「再読み込み」を押してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "A non-Xbox controller is connected: in Steam games that rely on Steam Input, keep the Steam overlay enabled below (or turn Steam Input off per game if the game supports it natively).",
+      "ja": "Xbox 以外のコントローラが接続されています。Steam 入力を使う Steam のゲームでは、下で Steam オーバーレイを有効なままにしてください（ゲームがコントローラに直接対応していれば、ゲームごとに Steam 入力をオフにする方法もあります）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Xbox / XInput controllers work natively in Windows and Steam without the Steam overlay (as long as Steam Input isn't required for custom remapping).",
+      "ja": "Xbox / XInput のコントローラは、Steam オーバーレイがなくても、Windows と Steam でそのまま使えます（ボタン配置の変更に Steam 入力が必要な場合を除きます）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "SERVICE DISABLED",
+      "ja": "サービス無効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "DUPLICATE GAMEINPUT",
+      "ja": "GameInput が重複",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "HEALTHY",
+      "ja": "正常",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Windows controller services",
+      "ja": "Windows のコントローラ用サービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "ZeroHook never blocks or modifies Windows controller services (XboxGipSvc, GameInputSvc) or Xbox Live sign-in services.",
+      "ja": "ZeroHook は、Windows のコントローラ用サービス（XboxGipSvc、GameInputSvc）と Xbox Live のサインイン用サービスを、ブロックも変更もしません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Not installed",
+      "ja": "未インストール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Disabled (warning!)",
+      "ja": "無効（要注意）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Running ($($s.StartType))",
+      "ja": "実行中 ($($s.StartType))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Ready ($($s.StartType), starts on demand)",
+      "ja": "待機中 ($($s.StartType)、必要なときに起動)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Warning: another tweak or debloater set a Windows controller service to Disabled. Open services.msc and set it back to Manual if your controller stops working.",
+      "ja": "警告：別の調整ツールや不要アプリ削除ツールが、Windows のコントローラ用サービスを「無効」にしています。コントローラが動かなくなったら、services.msc を開いて「手動」に戻してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "unknown version",
+      "ja": "バージョン不明",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": " and ",
+      "ja": "、",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Warning: Microsoft GameInput is installed twice ($giVers). If controllers stutter or disconnect, uninstall the older copy in Settings > Apps > Installed apps and restart.",
+      "ja": "警告：Microsoft GameInput が 2 つインストールされています ($giVers)。コントローラの動きがカクつく、または切断されるときは、「設定」→「アプリ」→「インストールされているアプリ」で古いほうをアンインストールし、再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Installed: $($svcInfo.GameInputVersionText).",
+      "ja": "インストール済み：$($svcInfo.GameInputVersionText)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "STEAM NOT FOUND",
+      "ja": "Steam なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "ALLOWED (DLLS + VULKAN)",
+      "ja": "許可（DLL＋Vulkan）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "STEAM INPUT ALLOWED",
+      "ja": "Steam 入力を許可",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "BLOCKED - NON-XBOX PAD",
+      "ja": "ブロック中・Xbox 以外のパッドあり",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "BLOCKED",
+      "ja": "ブロック中",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "ACTIVE (NOT BLOCKED)",
+      "ja": "有効（未ブロック）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "No Steam overlay hooks were found on this PC.",
+      "ja": "この PC には Steam オーバーレイのフックが見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Xbox controllers and games with Steam Input OFF work fine with the Steam overlay blocked.`n`nPlayStation, Switch and other non-Xbox controllers using Steam Input need Steam's GameOverlayRenderer DLLs.",
+      "ja": "Xbox のコントローラと、Steam 入力がオフのゲームは、Steam オーバーレイをブロックしても問題なく動きます。`n`nPlayStation、Switch など、Steam 入力を使う Xbox 以外のコントローラには、Steam の GameOverlayRenderer の DLL が必要です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Not found",
+      "ja": "見つかりません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Allowed ($($steamInputTargets.Count) on Exclusions List)",
+      "ja": "許可 (除外リストに $($steamInputTargets.Count) 件)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Blocked ($($steamInputBlocked.Count) of $($steamInputTargets.Count))",
+      "ja": "ブロック中 ($($steamInputTargets.Count) 件中 $($steamInputBlocked.Count) 件)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Active (not excluded)",
+      "ja": "有効（除外リストになし）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Steam Input DLLs (GameOverlayRenderer)",
+      "ja": "Steam 入力の DLL（GameOverlayRenderer）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Allowed ($($steamVulkanTargets.Count) on Exclusions List)",
+      "ja": "許可 (除外リストに $($steamVulkanTargets.Count) 件)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Blocked ($($steamVulkanBlocked.Count) of $($steamVulkanTargets.Count))",
+      "ja": "ブロック中 ($($steamVulkanTargets.Count) 件中 $($steamVulkanBlocked.Count) 件)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Steam Vulkan overlay (SteamOverlayVulkanLayer)",
+      "ja": "Steam の Vulkan オーバーレイ（SteamOverlayVulkanLayer）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Also keep Steam Vulkan overlay ($($steamVulkanTargets.Count) hooks - only needed for Shift+Tab or Steam Input menus in Vulkan games)",
+      "ja": "Steam の Vulkan オーバーレイも残す（フック $($steamVulkanTargets.Count) 件。Vulkan のゲームで Shift+Tab や Steam 入力のメニューを使うときだけ必要）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep Steam Input + Vulkan overlay ($(@($m.AllTargets).Count))",
+      "ja": "Steam 入力と Vulkan オーバーレイを残す ($(@($m.AllTargets).Count))",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep Steam Input DLLs ($(@($m.InputTargets).Count))",
+      "ja": "Steam 入力の DLL を残す ($(@($m.InputTargets).Count))",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep Steam Input DLLs and Steam Vulkan overlay?",
+      "ja": "Steam 入力の DLL と Steam の Vulkan オーバーレイを残しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep Steam Input DLLs (GameOverlayRenderer)?",
+      "ja": "Steam 入力の DLL（GameOverlayRenderer）を残しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This adds Steam's GameOverlayRenderer DLLs and Steam Vulkan overlay hooks ($cnt item$(if ($cnt -ne 1) { 's' })) to your Exclusions List and restores them right away, so Block Everything and Auto-Run leave them enabled.`n`nRestart Steam (and any running game) afterwards. Steam Fossilize shader recording stays blocked separately.",
+      "ja": "Steam の GameOverlayRenderer の DLL と Steam の Vulkan オーバーレイのフック（$cnt 件）を除外リストに追加し、すぐに元に戻します。これで「すべてブロック」と自動実行は、これらを有効なままにします。`n`n終わったら Steam（と実行中のゲーム）を再起動してください。Steam Fossilize のシェーダ記録は、別の項目としてブロックされたままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This adds only Steam's GameOverlayRenderer DLLs ($cnt item$(if ($cnt -ne 1) { 's' })) to your Exclusions List and restores them right away, so Steam Input works while keeping Steam's Vulkan overlay layer and Steam Fossilize blocked.`n`nRestart Steam (and any running game) afterwards. If a Vulkan game still needs Steam Input's in-game menus, you can allow the Vulkan overlay right from this card.",
+      "ja": "Steam の GameOverlayRenderer の DLL（$cnt 件）だけを除外リストに追加し、すぐに元に戻します。これで、Steam の Vulkan オーバーレイのレイヤと Steam Fossilize をブロックしたまま、Steam 入力が使えます。`n`n終わったら Steam（と実行中のゲーム）を再起動してください。Vulkan のゲームで Steam 入力のゲーム内メニューが必要なときは、このカードから Vulkan オーバーレイも許可できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep all $cnt hooks",
+      "ja": "フック $cnt 件をすべて残す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep Steam Input DLLs",
+      "ja": "Steam 入力の DLL を残す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.50",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Controllers - ZeroHook",
+      "ja": "コントローラ - ZeroHook",
+      "count": 8,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.51",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 8,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.52",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Kept on Exclusions List and restored ($($r.Restored) item$(if ($r.Restored -ne 1) { 's' })). Restart Steam to apply.",
+      "ja": "除外リストに追加し、元に戻しました ($($r.Restored) 件)。Steam を再起動すると反映されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.53",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Added to Exclusions List.",
+      "ja": "除外リストに追加しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.54",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block all Steam overlay hooks again",
+      "ja": "Steam オーバーレイのフックをすべて再びブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.55",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Steam Vulkan overlay again",
+      "ja": "Steam の Vulkan オーバーレイを再びブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.56",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Steam Input DLLs again",
+      "ja": "Steam 入力の DLL を再びブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.57",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Steam overlay / Steam Input hooks again?",
+      "ja": "Steam オーバーレイ / Steam 入力のフックを再びブロックしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.58",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This removes $($cnt) Steam hook$(if ($cnt -ne 1) { 's' }) from your Exclusions List and blocks them now (and on future Block / Auto-Run runs).`n`nXbox controllers and games with Steam Input off keep working. PlayStation, Switch and other non-Xbox controllers that rely on Steam Input may stop working in Steam games until you allow Steam Input DLLs again.",
+      "ja": "Steam のフック $($cnt) 件を除外リストから外し、今すぐブロックします（今後の「ブロック」と自動実行でもブロックします）。`n`nXbox のコントローラと、Steam 入力がオフのゲームは、引き続き使えます。PlayStation、Switch など、Steam 入力を使う Xbox 以外のコントローラは、Steam 入力の DLL を再び許可するまで、Steam のゲームで使えなくなることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.59",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block again",
+      "ja": "再びブロック",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.60",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Removed from Exclusions List and blocked ($($r.Blocked) item$(if ($r.Blocked -ne 1) { 's' })).",
+      "ja": "除外リストから外し、ブロックしました ($($r.Blocked) 件)。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.61",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Vulkan overlay only (keep Steam Input)",
+      "ja": "Vulkan オーバーレイだけブロック（Steam 入力は残す）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.62",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Also keep Vulkan overlay ($($steamVulkanTargets.Count))",
+      "ja": "Vulkan オーバーレイも残す ($($steamVulkanTargets.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.63",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Also keep Steam Vulkan overlay?",
+      "ja": "Steam の Vulkan オーバーレイも残しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.64",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This adds Steam's Vulkan overlay hooks ($cnt item$(if ($cnt -ne 1) { 's' })) to your Exclusions List and restores them right away, so Shift+Tab and Steam Input's in-game menus also appear in Vulkan games.`n`nSteam Fossilize stays blocked separately. Restart Steam afterwards.",
+      "ja": "Steam の Vulkan オーバーレイのフック（$cnt 件）を除外リストに追加し、すぐに元に戻します。これで、Vulkan のゲームでも Shift+Tab と Steam 入力のゲーム内メニューが出るようになります。`n`nSteam Fossilize は、別の項目としてブロックされたままです。終わったら Steam を再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.65",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep Vulkan overlay",
+      "ja": "Vulkan オーバーレイを残す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.66",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Steam Vulkan overlay kept on Exclusions List ($($r.Restored) restored). Restart Steam to apply.",
+      "ja": "Steam の Vulkan オーバーレイを除外リストに追加しました ($($r.Restored) 件を元に戻しました)。Steam を再起動すると反映されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.67",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Steam Vulkan overlay only?",
+      "ja": "Steam の Vulkan オーバーレイだけをブロックしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.68",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This removes Steam's Vulkan overlay hooks ($cnt item$(if ($cnt -ne 1) { 's' })) from your Exclusions List and blocks them, while keeping Steam's GameOverlayRenderer DLLs excluded for Steam Input.",
+      "ja": "Steam の Vulkan オーバーレイのフック（$cnt 件）を除外リストから外してブロックします。Steam 入力のため、Steam の GameOverlayRenderer の DLL は除外リストに残します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.69",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Vulkan overlay",
+      "ja": "Vulkan オーバーレイをブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.70",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Steam Vulkan overlay blocked ($($r.Blocked) item$(if ($r.Blocked -ne 1) { 's' })); Steam Input DLLs kept.",
+      "ja": "Steam の Vulkan オーバーレイをブロックしました ($($r.Blocked) 件)。Steam 入力の DLL は残しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.71",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Tip: even with GameOverlayRenderer kept for Steam Input, you can still turn off 'Enable the Steam Overlay while in-game' in Steam to hide the overlay UI while Steam Input keeps working. Steam Fossilize stays blocked separately.",
+      "ja": "ヒント：Steam 入力のために GameOverlayRenderer を残していても、Steam の「ゲーム中に Steam オーバーレイを有効にする」をオフにすれば、Steam 入力を使いながらオーバーレイの画面を隠せます。Steam Fossilize は、別の項目としてブロックされたままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.72",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "ALLOWED (EXCLUDED)",
+      "ja": "許可（除外リスト）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.73",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Xbox button (Xbox Game Bar shortcut)",
+      "ja": "Xbox ボタン（Xbox Game Bar のショートカット）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.74",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Separate from Game DVR recording: Block Everything stops the controller's Xbox button opening Game Bar over your game (so Steam can use the button instead), while leaving the controller, Windows Game Mode and Win+G working.",
+      "ja": "Game DVR の録画とは別の項目です。「すべてブロック」は、コントローラの Xbox ボタンでゲームの上に Game Bar が開かないようにします（代わりに Steam がボタンを使えます）。コントローラ本体、Windows のゲームモード、Win+G はそのまま使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.75",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Allowed on your Exclusions List: pressing the controller's Xbox button opens Game Bar, while background Game DVR recording stays blocked separately.",
+      "ja": "除外リストで許可しています。コントローラの Xbox ボタンを押すと Game Bar が開きます。バックグラウンドの Game DVR の録画は、別の項目としてブロックされたままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.76",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Currently blocked (UseNexusForGameBarEnabled = 0). Click below to re-enable the Xbox button opening Game Bar without turning Game DVR recording back on.",
+      "ja": "現在はブロックしています（UseNexusForGameBarEnabled = 0）。下のボタンで、Game DVR の録画をオンに戻さずに、Xbox ボタンで Game Bar が開くように戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.77",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Currently active, but not on your Exclusions List yet (Block Everything will turn it off unless you keep it below).",
+      "ja": "現在は有効ですが、まだ除外リストにありません（下で残さない限り、「すべてブロック」でオフになります）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.78",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Xbox button again",
+      "ja": "Xbox ボタンを再びブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.79",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Allow Xbox button for Game Bar",
+      "ja": "Xbox ボタンで Game Bar を開けるようにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.80",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep Xbox button on Exclusions List",
+      "ja": "Xbox ボタンを除外リストに追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.81",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Allow the controller's Xbox button to open Game Bar?",
+      "ja": "コントローラの Xbox ボタンで Game Bar を開けるようにしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.82",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This adds 'Xbox Game Bar: controller Xbox button' to your Exclusions List and restores it right away, so pressing the Xbox button opens Game Bar.`n`nBackground Game DVR recording stays blocked separately.",
+      "ja": "「Xbox Game Bar: controller Xbox button」を除外リストに追加し、すぐに元に戻します。これで、Xbox ボタンを押すと Game Bar が開きます。`n`nバックグラウンドの Game DVR の録画は、別の項目としてブロックされたままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.83",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Allow Xbox button",
+      "ja": "Xbox ボタンを許可",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.84",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Controller Xbox button allowed and restored (Game DVR stays blocked).",
+      "ja": "コントローラの Xbox ボタンを許可し、元に戻しました（Game DVR はブロックしたままです）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.85",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Controller Xbox button added to Exclusions List.",
+      "ja": "コントローラの Xbox ボタンを除外リストに追加しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.86",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block the controller's Xbox button opening Game Bar?",
+      "ja": "コントローラの Xbox ボタンで Game Bar が開かないようにブロックしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.87",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This removes 'Xbox Game Bar: controller Xbox button' from your Exclusions List and turns it off right away (Steam can use the button instead, and Win+G still opens Game Bar).",
+      "ja": "「Xbox Game Bar: controller Xbox button」を除外リストから外し、すぐにオフにします（代わりに Steam がボタンを使えます。Win+G では引き続き Game Bar が開きます）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.88",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block Xbox button",
+      "ja": "Xbox ボタンをブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.89",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Controller Xbox button removed from Exclusions List and blocked.",
+      "ja": "コントローラの Xbox ボタンを除外リストから外し、ブロックしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.90",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "INSTALLED - NOT TOUCHED",
+      "ja": "インストール済・変更なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.91",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "NONE BLOCKED",
+      "ja": "ブロック対象なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.92",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "KEPT (EXCLUDED)",
+      "ja": "維持（除外リスト）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.93",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "ACTIVE",
+      "ja": "有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.94",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Controller software (DualSense / companion apps)",
+      "ja": "コントローラのソフトウェア（DualSense / 専用アプリ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.95",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Detected on this PC: $($installedCtrlApps -join ', ').",
+      "ja": "この PC で見つかったもの：$($installedCtrlApps -join ', ')",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.96",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "ZeroHook does not block or modify these apps (they have no blocked game hooks or background services here). If a third-party companion app has a startup entry listed in the main log, use Exclusions List... to keep it starting with Windows.",
+      "ja": "ZeroHook は、これらのアプリをブロックも変更もしません（ここにはブロックするゲームのフックもバックグラウンドのサービスもありません）。他社製の専用アプリのスタートアップ項目がメインのログに出ている場合、Windows と一緒に起動させたいときは「除外リスト…」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.97",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Note: the HidHide driver itself is never blocked (only its background updater task if Block: Updaters is ticked).",
+      "ja": "注：HidHide のドライバ自体はブロックしません（「ブロック：」の「自動更新ツール」にチェックがあるときに、バックグラウンドの更新タスクだけをブロックします）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.98",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "No blockable DualSense hook DLLs or controller background services were found on this PC. Official apps like PlayStation Accessories or Xbox Accessories have no background services or game hooks, so ZeroHook leaves them untouched.",
+      "ja": "この PC には、ブロックできる DualSense のフック DLL も、コントローラのバックグラウンドサービスも見つかりませんでした。PlayStation Accessories や Xbox アクセサリなどの公式アプリには、バックグラウンドのサービスもゲームのフックもないため、ZeroHook は手を付けません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.99",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "DualSense / PlayStation software ($($swTargets.Count) item$(if ($swTargets.Count -ne 1) { 's' })) is kept on your Exclusions List for adaptive triggers, haptics and remapping.",
+      "ja": "DualSense / PlayStation のソフトウェア（$($swTargets.Count) 件）は、アダプティブトリガ、ハプティクス、ボタン配置の変更のために、除外リストに残しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.100",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "DualSense / PlayStation software found ($($swBlocked.Count) of $($swTargets.Count) item$(if ($swTargets.Count -ne 1) { 's' }) blocked). Keep it if you use adaptive triggers, haptics or firmware/remapping tools.",
+      "ja": "DualSense / PlayStation のソフトウェアが見つかりました（$($swTargets.Count) 件中 $($swBlocked.Count) 件をブロック中）。アダプティブトリガ、ハプティクス、ファームウェアやボタン配置の変更ツールを使うなら、残してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.101",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "DualSense / PlayStation software found ($($swTargets.Count) item$(if ($swTargets.Count -ne 1) { 's' }), currently active and not excluded).",
+      "ja": "DualSense / PlayStation のソフトウェアが見つかりました（$($swTargets.Count) 件。現在は有効で、除外リストにはありません）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.102",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block controller software again",
+      "ja": "コントローラのソフトウェアを再びブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.103",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep controller software",
+      "ja": "コントローラのソフトウェアを残す",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.104",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Keep DualSense / controller software?",
+      "ja": "DualSense / コントローラのソフトウェアを残しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.105",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This adds DualSense / PlayStation controller software ($cnt item$(if ($cnt -ne 1) { 's' })) to your Exclusions List and restores anything ZeroHook blocked.",
+      "ja": "DualSense / PlayStation のコントローラのソフトウェア（$cnt 件）を除外リストに追加し、ZeroHook がブロックしたものを元に戻します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.106",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Controller software kept on Exclusions List ($($r.Restored) restored).",
+      "ja": "コントローラのソフトウェアを除外リストに追加しました ($($r.Restored) 件を元に戻しました)。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.107",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Block DualSense / controller software again?",
+      "ja": "DualSense / コントローラのソフトウェアを再びブロックしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.108",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "This removes DualSense / PlayStation controller software ($cnt item$(if ($cnt -ne 1) { 's' })) from your Exclusions List and blocks it now.",
+      "ja": "DualSense / PlayStation のコントローラのソフトウェア（$cnt 件）を除外リストから外し、今すぐブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.109",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Controller software removed from Exclusions List and blocked ($($r.Blocked) item$(if ($r.Blocked -ne 1) { 's' })).",
+      "ja": "コントローラのソフトウェアを除外リストから外し、ブロックしました ($($r.Blocked) 件)。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.110",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "If a controller on a USB dock or 2.4 GHz wireless dongle stops responding, unplug and reconnect the dock/dongle or try a direct rear motherboard USB port.",
+      "ja": "USB ドックや 2.4 GHz のワイヤレスドングルにつないだコントローラが反応しなくなったら、ドックやドングルを抜き差しするか、マザーボード背面の USB ポートに直接つないでみてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.111",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "USB power-saving is currently ON in your active power plan ($($scheme.Name)). If a controller on a USB dock or 2.4 GHz dongle disconnects or stops responding, try reconnecting the dock/dongle, or turn on 'USB power-saving off' in More -> Windows tweaks.",
+      "ja": "現在の電源プラン ($($scheme.Name)) では、USB の省電力がオンです。USB ドックや 2.4 GHz のドングルにつないだコントローラが切断される、または反応しなくなるときは、ドックやドングルをつなぎ直すか、「その他：」の「Windows の調整」で「USB の省電力をオフ」をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.112",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "USB power-saving is OFF in your active power plan ($($scheme.Name)). If a controller on a USB dock or 2.4 GHz dongle stops responding, unplug and reconnect the dock/dongle or try a direct rear motherboard USB port.",
+      "ja": "現在の電源プラン ($($scheme.Name)) では、USB の省電力はオフです。USB ドックや 2.4 GHz のドングルにつないだコントローラが反応しなくなったら、ドックやドングルを抜き差しするか、マザーボード背面の USB ポートに直接つないでみてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.115",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Idle XInput polling: leaving an unused controller plugged in can make some games poll all 4 XInput slots every frame. Unplugging controllers when playing with mouse & keyboard avoids that extra CPU work.",
+      "ja": "使っていない XInput のポーリング：使わないコントローラをつないだままにすると、ゲームによっては毎フレーム 4 つの XInput スロットすべてを調べます。マウスとキーボードで遊ぶときにコントローラを外せば、この余分な CPU の処理を避けられます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.116",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Changes here stay in sync with your Exclusions List and Auto-Run.",
+      "ja": "ここでの変更は、除外リストと自動実行に反映されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.117",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Refreshed.",
+      "ja": "再読み込みしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.conn.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ConnectedControllersInfo",
+      "en": "Wireless dongle",
+      "ja": "ワイヤレスドングル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.conn.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ConnectedControllersInfo",
+      "en": "Built-in",
+      "ja": "内蔵",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.conn.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ConnectedControllersInfo",
+      "en": "USB / wireless",
+      "ja": "USB / ワイヤレス",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.x2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ControllersWindow",
+      "en": "Controllers &amp; Steam Input - ZeroHook",
+      "ja": "コントローラと Steam 入力 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl.x2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ControllersWindow",
+      "en": "Controllers &amp; Steam Input",
+      "ja": "コントローラと Steam 入力",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "Steam Input & Steam overlay",
+      "ja": "Steam 入力と Steam オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "USB docks, 2.4 GHz dongles & performance tips",
+      "ja": "USB ドック、2.4 GHz ドングル、パフォーマンスのヒント",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ctl2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ControllersWindow",
+      "en": "USB docks & wireless dongles: $usbText",
+      "ja": "USB ドックとワイヤレスドングル：$usbText",
       "count": 1,
       "status": "done",
       "note": ""
