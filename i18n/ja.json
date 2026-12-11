@@ -1950,7 +1950,7 @@
       "file": "ZeroHook.ps1",
       "scope": "xaml:Main",
       "en": "On by default. While ticked, + Exclude Folder on a library, Exclude All Libraries and + Folder on a game also exclude every .exe of each detected game in that folder, the files the game's Executables window lists, so separate DirectX 11, DirectX 12 or Vulkan versions and launchers are covered too. Defender then also doesn't scan what those games open while they run. Removing such a folder's exclusion also removes the .exe exclusions ZeroHook added for the games in it. + Add Folder... still adds only the folder.",
-      "ja": "既定ではオンです。チェックを付けている間は、ライブラリの「+ Exclude Folder」、「Exclude All Libraries」、ゲームの「+ Folder」で、そのフォルダにある検出済みのゲームの .exe（ゲームの Executables ウィンドウに表示されるファイル）もすべて除外します。DirectX 11、DirectX 12、Vulkan で .exe が分かれている場合やランチャも対象になります。それらのゲームが実行中に開くファイルも、Defender はスキャンしなくなります。フォルダの除外を削除すると、その中のゲームについて ZeroHook が追加した .exe の除外も削除します。「+ フォルダを追加…」では、これまでどおりフォルダだけを追加します。",
+      "ja": "既定ではオンです。チェックを付けている間は、ライブラリの「+ フォルダを除外」、「すべてのライブラリを除外」、ゲームの「+ フォルダ」で、そのフォルダにある検出済みのゲームの .exe（ゲームの「実行ファイル」ウィンドウに表示されるファイル）もすべて除外します。DirectX 11、DirectX 12、Vulkan で .exe が分かれている場合やランチャも対象になります。それらのゲームが実行中に開くファイルも、Defender はスキャンしなくなります。フォルダの除外を削除すると、その中のゲームについて ZeroHook が追加した .exe の除外も削除します。「+ フォルダを追加…」では、これまでどおりフォルダだけを追加します。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -9150,7 +9150,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Show-AboutInfoWindow",
       "en": "'Excluding a folder also excludes its game executables' does both at once and is on by default: + Exclude Folder on a library, Exclude All Libraries and + Folder on a game also exclude every .exe of each detected game in that folder, the files the game's Executables window lists, and removing such a folder's exclusion also removes the .exe exclusions ZeroHook added for the games in it. Untick it to exclude only folders.",
-      "ja": "「フォルダを除外するときに実行ファイルも除外する」設定は、既定でオンです。オンの場合、ライブラリの + Exclude Folder、Exclude All Libraries、ゲームの + Folder を使うと、そのフォルダにある検出済みのゲームの .exe もすべて除外します（「実行ファイル」の画面に出るファイル）。フォルダの除外を削除すると、ZeroHook が追加した .exe の除外も削除されます。フォルダだけを除外したい場合は、オフにしてください。",
+      "ja": "「フォルダを除外するときに実行ファイルも除外する」設定は、既定でオンです。オンの場合、ライブラリの「+ フォルダを除外」、「すべてのライブラリを除外」、ゲームの「+ フォルダ」を使うと、そのフォルダにある検出済みのゲームの .exe もすべて除外します（「実行ファイル」の画面に出るファイル）。フォルダの除外を削除すると、ZeroHook が追加した .exe の除外も削除されます。フォルダだけを除外したい場合は、オフにしてください。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -18001,6 +18001,1256 @@
       "scope": "func:Show-SteamFossilizeInfo",
       "en": "Steam still downloads and processes its shader pre-caches (shown as Processing Vulkan shaders). Only the recording on your PC stops.",
       "ja": "Steam は、シェーダの事前キャッシュのダウンロードと処理（「Vulkan シェーダを処理中」と表示されるもの）を引き続き行います。止まるのは、この PC での記録だけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-InstalledStoreGames",
+      "en": "Scanning: Finding your installed games ($($det.Name))...",
+      "ja": "スキャン中：インストール済みのゲームを探しています ($($det.Name))…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "Path is empty.",
+      "ja": "パスが空です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "Wildcards (* or ?) are not allowed. Choose a specific folder or executable.",
+      "ja": "ワイルドカード（* や ?）は使えません。具体的なフォルダか実行ファイルを選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "The path must be a full path (for example D:\\Games\\MyGame).",
+      "ja": "フルパスで指定してください（例：D:\\Games\\MyGame）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "Network folders can't be excluded here. Choose a folder or executable on this PC.",
+      "ja": "ネットワーク上のフォルダは、ここでは除外できません。この PC 上のフォルダか実行ファイルを選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "A whole drive ($norm) can't be excluded. Choose a game folder or game library folder instead.",
+      "ja": "ドライブ全体 ($norm) は除外できません。代わりに、ゲームまたはゲームライブラリのフォルダを選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "Windows' own folders and programs ($winRoot) can't be excluded.",
+      "ja": "Windows 自体のフォルダとプログラム ($winRoot) は除外できません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "Only .exe files can be excluded as executables.",
+      "ja": "実行ファイルとして除外できるのは .exe ファイルだけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "$norm holds Windows' Store apps, not only games, so it can't be excluded as a whole. Choose a game's own folder inside it.",
+      "ja": "$norm には、ゲームだけでなく Windows のストアアプリも入っているため、まとめては除外できません。中にあるゲームのフォルダを選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Test-DefenderExclusionPathAllowed",
+      "en": "$norm holds much more than games, so it can't be excluded as a whole. Choose a game folder or game library folder inside it.",
+      "ja": "$norm には、ゲーム以外のものも多く入っているため、まとめては除外できません。中にあるゲームまたはゲームライブラリのフォルダを選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DefenderTabTitle",
+      "en": "$Count Windows Defender exclusion$(if ($Count -ne 1) { 's' }) added through ZeroHook",
+      "ja": "ZeroHook で追加した Windows Defender の除外：$Count 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-DefenderOperationError",
+      "en": "Unknown Windows Defender error.",
+      "ja": "Windows Defender の不明なエラーです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-DefenderOperationError",
+      "en": "Windows Defender refused the change. Tamper Protection, a policy on this PC or another antivirus may be blocking it ($msg).",
+      "ja": "Windows Defender が変更を拒否しました。改ざん防止、この PC のポリシー、または別のウイルス対策ソフトが妨げている可能性があります ($msg)。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-DefenderOperationError",
+      "en": "Windows Defender isn't running, possibly because another antivirus is active ($msg).",
+      "ja": "Windows Defender が動いていません。別のウイルス対策ソフトが有効になっている可能性があります ($msg)。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderExclusionState",
+      "en": "Windows Defender's settings can't be reached on this PC: its PowerShell commands are missing.",
+      "ja": "この PC では Windows Defender の設定にアクセスできません。PowerShell のコマンドがありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderExclusionState",
+      "en": "Windows Defender's PowerShell commands are missing on this PC.",
+      "ja": "この PC には Windows Defender の PowerShell コマンドがありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderExclusionState",
+      "en": "Windows Defender is on. Its exclusions can be changed here.",
+      "ja": "Windows Defender はオンです。ここで除外を変更できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderExclusionState",
+      "en": "Windows Defender isn't the active antivirus on this PC (mode: $mode), probably because another antivirus is. Exclusions can still be changed here, but they only apply to Windows Defender.",
+      "ja": "この PC で有効なウイルス対策は Windows Defender ではありません (モード：$mode)。別のウイルス対策ソフトが有効になっているためと思われます。ここで除外は変更できますが、効くのは Windows Defender だけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderExclusionState",
+      "en": "Windows Defender's real-time protection is off. Exclusions are still saved and apply once it is back on.",
+      "ja": "Windows Defender のリアルタイム保護がオフです。除外は保存され、オンに戻ると有効になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderExclusionState",
+      "en": "Real-time protection is on. Exclusions take effect right away.",
+      "ja": "リアルタイム保護はオンです。除外はすぐに有効になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderExclusionState",
+      "en": "Windows Defender is turned off on this PC: its service is disabled, usually by a tweak tool or a custom Windows. Exclusions can still be changed here, but they do nothing while Defender is off.",
+      "ja": "この PC では Windows Defender がオフです。サービスが無効になっています（多くは調整ツールやカスタム版の Windows によるもの）。ここで除外は変更できますが、Defender がオフの間は効果がありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-DefenderExclusion",
+      "en": "Already excluded in Windows Defender.",
+      "ja": "Windows Defender ですでに除外されています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-DefenderExclusion",
+      "en": "Added to Windows Defender exclusions. ZeroHook couldn't save that it added it, so it is listed without the ZeroHook badge.",
+      "ja": "Windows Defender の除外に追加しました。ZeroHook が追加したことを保存できなかったため、ZeroHook のバッジなしで表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-DefenderExclusion",
+      "en": "Added to Windows Defender exclusions.",
+      "ja": "Windows Defender の除外に追加しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-DefenderExclusion",
+      "en": "Empty exclusion value.",
+      "ja": "除外する値が空です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-DefenderExclusion",
+      "en": "Exclusion was already removed.",
+      "ja": "除外はすでに削除されています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-DefenderExclusion",
+      "en": "Removed from Windows Defender exclusions.",
+      "ja": "Windows Defender の除外から削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-DefenderExecutableExclusion",
+      "en": "Its folder is already excluded: $coveredBy",
+      "ja": "フォルダがすでに除外されています：$coveredBy",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Select-DefenderFolderPath",
+      "en": "Choose a game folder or game library folder to exclude in Windows Defender",
+      "ja": "Windows Defender で除外する、ゲームまたはゲームライブラリのフォルダを選んでください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Select-DefenderExecutablePaths",
+      "en": "Choose the game executables to exclude in Windows Defender",
+      "ja": "Windows Defender で除外するゲームの実行ファイルを選んでください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Select-DefenderExecutablePaths",
+      "en": "Game executables (*.exe)|*.exe",
+      "ja": "ゲームの実行ファイル (*.exe)|*.exe",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-DefenderGameExecutablesInFolders",
+      "en": "Looking for game executables",
+      "ja": "ゲームの実行ファイルを探しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-DefenderGameExecutablesInFolders",
+      "en": "Excluding game executables",
+      "ja": "ゲームの実行ファイルを除外しています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderGameExecutablesText",
+      "en": ", but no game .exe was found there.",
+      "ja": "。ただし、ゲームの .exe は見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderGameExecutablesText",
+      "en": ", but none of the executables of its $($Result.GamesWithExe) game$(if ($Result.GamesWithExe -ne 1) { 's' }).",
+      "ja": "。ただし、ゲーム $($Result.GamesWithExe) 本の実行ファイルは、どれも除外できませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderGameExecutablesText",
+      "en": "$($Result.Already) excluded already",
+      "ja": "$($Result.Already) 件は除外済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderGameExecutablesText",
+      "en": "no .exe found for $($Result.NoExe) game$(if ($Result.NoExe -ne 1) { 's' })",
+      "ja": "ゲーム $($Result.NoExe) 本は .exe が見つからない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-DefenderGameExecutablesText",
+      "en": ", and $ok executable$(if ($ok -ne 1) { 's' }) of $($Result.GamesWithExe) game$(if ($Result.GamesWithExe -ne 1) { 's' })$noteText.",
+      "ja": "。あわせて、ゲーム $($Result.GamesWithExe) 本の実行ファイル $ok 件を除外しました$noteText。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Join-DefenderErrorTexts",
+      "en": "; and $($list.Count - 3) more, listed in the log",
+      "ja": "; ほか $($list.Count - 3) 件（ログに記録）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderAddFolderAction",
+      "en": "Excluded in Windows Defender: $name$exeText Not excluded: $(Join-DefenderErrorTexts $exeErrors)",
+      "ja": "Windows Defender で除外しました：$name$exeText 除外できなかったもの：$(Join-DefenderErrorTexts $exeErrors)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderAddFolderAction",
+      "en": "Already excluded in Windows Defender: $name",
+      "ja": "Windows Defender ですでに除外されています：$name",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderAddFolderAction",
+      "en": "Excluded in Windows Defender: $name$exeText",
+      "ja": "Windows Defender で除外しました：$name$exeText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderAddFolderAction",
+      "en": "Could not exclude folder: $($res.Message)",
+      "ja": "フォルダを除外できませんでした：$($res.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Remove Windows Defender Exclusion",
+      "ja": "Windows Defender の除外を削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Remove an exclusion ZeroHook didn't add?",
+      "ja": "ZeroHook が追加していない除外を削除しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "This exclusion wasn't added through ZeroHook. You or another program added it in Windows Defender:`n`n$(Get-UserNameDisplayText $Value)`n`nRemove it anyway?",
+      "ja": "この除外は ZeroHook で追加したものではありません。あなたか別のプログラムが Windows Defender に追加したものです：`n`n$(Get-UserNameDisplayText $Value)`n`nそれでも削除しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Remove",
+      "ja": "削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Could not remove exclusion: $($res.Message)",
+      "ja": "除外を削除できませんでした：$($res.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.50",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Removed from Windows Defender exclusions: $Value",
+      "ja": "Windows Defender の除外から削除しました：$Value",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.51",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Removing its game executables",
+      "ja": "中にあるゲームの実行ファイルを削除しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.52",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "game executable$(if ($inside.Count -ne 1) { 's' })",
+      "ja": "ゲームの実行ファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.53",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Removed from Windows Defender exclusions: $Value, and $($r.Removed) of the $($inside.Count) $exeWord ZeroHook had excluded in it. Not removed: $(Join-DefenderErrorTexts $r.Errors)",
+      "ja": "Windows Defender の除外から削除しました：$Value。あわせて、ZeroHook がその中で除外していた$exeWord $($inside.Count) 件中 $($r.Removed) 件を削除しました。削除できなかったもの：$(Join-DefenderErrorTexts $r.Errors)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.54",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAction",
+      "en": "Removed from Windows Defender exclusions: $Value, and the $($r.Removed) $exeWord ZeroHook had excluded in it.",
+      "ja": "Windows Defender の除外から削除しました：$Value。あわせて、ZeroHook がその中で除外していた$exeWord $($r.Removed) 件も削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.55",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Exclude All Libraries ($($unexcludedLibs.Count))",
+      "ja": "すべてのライブラリを除外 ($($unexcludedLibs.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.56",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Exclude Game Libraries",
+      "ja": "ゲームライブラリを除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.57",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Exclude $($targets.Count) game library folder$(if ($targets.Count -ne 1) { 's' })?",
+      "ja": "ゲームライブラリのフォルダ $($targets.Count) 件を除外しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.58",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Windows Defender will stop scanning these game library folders and every game installed in them:`n`n$listText$exeNote",
+      "ja": "Windows Defender は、次のゲームライブラリのフォルダと、そこにインストールされたすべてのゲームをスキャンしなくなります：`n`n$listText$exeNote",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.59",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Exclude Libraries",
+      "ja": "ライブラリを除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.60",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.61",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Excluding game libraries...",
+      "ja": "ゲームライブラリを除外しています…",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.62",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Excluding game executables in libraries...",
+      "ja": "ライブラリ内のゲームの実行ファイルを除外しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.63",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "$doneText$doneTail Not excluded: ",
+      "ja": "$doneText$doneTail 除外できなかったもの：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.64",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "$doneText in Windows Defender.",
+      "ja": "Windows Defender で、$doneText。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.65",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Refreshing Defender tab...",
+      "ja": "Defender タブを更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.66",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "GAME LIBRARY FOLDERS",
+      "ja": "ゲームライブラリのフォルダ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.67",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Unavailable",
+      "ja": "利用不可",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.68",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Remove",
+      "ja": "削除",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.69",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Excluded",
+      "ja": "除外済み",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.70",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Already excluded: it is inside $(Get-UserNameDisplayText $coveredBy)",
+      "ja": "除外済み：$(Get-UserNameDisplayText $coveredBy) の中にあります",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.71",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "+ Exclude Folder",
+      "ja": "+ フォルダを除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.72",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "LIBRARY",
+      "ja": "ライブラリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.73",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "EXCLUDED",
+      "ja": "除外済み",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.74",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "IN EXCLUDED FOLDER",
+      "ja": "除外したフォルダ内",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.75",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "1 game",
+      "ja": "ゲーム 1 本",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.76",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "$($lib.GameCount) games",
+      "ja": "ゲーム $($lib.GameCount) 本",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.77",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "1 game is",
+      "ja": "ゲーム 1 本は",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.78",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "$($grp.Count) games are",
+      "ja": "ゲーム $($grp.Count) 本は",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.79",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Each game still has its own + Folder under All Stores.",
+      "ja": "各ゲームの「+ フォルダ」は「すべてのストア」で使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.80",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Use + Folder on that game below.",
+      "ja": "下のゲームの「+ フォルダ」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.81",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Use + Folder on each of them below.",
+      "ja": "下の各ゲームの「+ フォルダ」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.82",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "in $parentShown, which holds every Store app, so it isn't offered as a library.",
+      "ja": "$parentShown にあります。このフォルダにはストアアプリがすべて入っているため、ライブラリとしては表示しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.83",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "installed straight into $parentShown, which can't be excluded as a whole, so there is no library folder to offer.",
+      "ja": "$parentShown に直接インストールされています。このフォルダはまとめて除外できないため、ライブラリのフォルダとしては表示しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.84",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": " An update gives such a game's folder a new name, so exclude it again after one.",
+      "ja": "このようなゲームは、更新するとフォルダ名が変わるため、更新後にもう一度除外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.85",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "$($grp.Store): $gamesText $whyText $useText$afterText",
+      "ja": "$($grp.Store)：$gamesText $whyText$useText$afterText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.86",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Lists these games with their most likely .exe, for you to tick the ones to exclude",
+      "ja": "これらのゲームを、最も可能性の高い .exe と一緒に一覧表示します。除外するものを選んでください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.87",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "INSTALLED GAMES ($($shownGames.Count))",
+      "ja": "インストール済みのゲーム ($($shownGames.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.88",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Choose which of this game's .exe files to exclude",
+      "ja": "このゲームの .exe ファイルから、除外するものを選びます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.89",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "+ Folder",
+      "ja": "+ フォルダ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.90",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Exclude this game's install folder in Windows Defender",
+      "ja": "このゲームのインストールフォルダを Windows Defender で除外します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.91",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "No detected games or libraries match your current filter.",
+      "ja": "今の絞り込みに一致する、検出したゲームやライブラリはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.92",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "No games were detected yet. Click Rescan Games, or use + Add Folder... or + Add Executable (.exe)... above for any game.",
+      "ja": "まだゲームを検出していません。「ゲームを再スキャン」をクリックするか、上の「+ フォルダを追加…」か「+ 実行ファイル (.exe) を追加…」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.93",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": ".",
+      "ja": "。",
+      "count": 1,
+      "status": "done",
+      "note": "除外できなかったものがあるときのバナーで、文末に付ける句点"
+    },
+    {
+      "id": "def.p2.94",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "Windows Defender is not available on this PC.",
+      "ja": "この PC では Windows Defender を使用できません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.95",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "Windows Defender has no folder, file or executable exclusions on this PC.",
+      "ja": "この PC の Windows Defender には、フォルダ、ファイル、実行ファイルの除外がありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.96",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "No active exclusions match your filter.",
+      "ja": "絞り込みに一致する有効な除外はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.97",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "Remove",
+      "ja": "削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.98",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "FOLDER",
+      "ja": "フォルダ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.99",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "FILE",
+      "ja": "ファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.100",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "PROCESS",
+      "ja": "プロセス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.101",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "MISSING",
+      "ja": "見つからない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.102",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.103",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Windows Defender has no exclusions that were added through ZeroHook.",
+      "ja": "Windows Defender には、ZeroHook で追加した除外がありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.104",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "  ... and $($total - 25) more",
+      "ja": "  …ほか $($total - 25) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.105",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Remove ZeroHook Defender Exclusions",
+      "ja": "ZeroHook の Defender 除外を削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.106",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Remove the $total Windows Defender exclusion$(if ($total -ne 1) { 's' }) added through ZeroHook?",
+      "ja": "ZeroHook で追加した Windows Defender の除外 $total 件を削除しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.107",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Only exclusions added through ZeroHook are removed. Exclusions you added yourself are left alone:`n`n$($preview -join \"`n\")",
+      "ja": "削除するのは ZeroHook で追加した除外だけです。自分で追加した除外はそのまま残ります：`n`n$($preview -join \"`n\")",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.108",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Remove all ($total)",
+      "ja": "すべて削除 ($total)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.109",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.110",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Removing ZeroHook's exclusions",
+      "ja": "ZeroHook の除外を削除しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.111",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Removed $($r.Removed) of $($r.Total) exclusions. Not removed: $(Join-DefenderErrorTexts $r.Errors)",
+      "ja": "$($r.Total) 件中 $($r.Removed) 件の除外を削除しました。削除できなかったもの：$(Join-DefenderErrorTexts $r.Errors)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.112",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderRemoveAllManaged",
+      "en": "Removed $($r.Removed) Windows Defender exclusion$(if ($r.Removed -ne 1) { 's' }) added through ZeroHook.",
+      "ja": "ZeroHook で追加した Windows Defender の除外を $($r.Removed) 件削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.113",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": " ($($res.OfflineDrives) exclusion(s) on disconnected drive(s) were left alone.)",
+      "ja": "（接続されていないドライブ上の除外 $($res.OfflineDrives) 件は、そのままにしました）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.114",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "All ZeroHook Defender exclusions still exist on disk.$offNote",
+      "ja": "ZeroHook の Defender 除外は、すべてディスク上にまだあります。$offNote",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.115",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "  ... and $($stale.Count - 25) more",
+      "ja": "  …ほか $($stale.Count - 25) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.116",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "Clean Up Uninstalled Games",
+      "ja": "アンインストールしたゲームを整理",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.117",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "Remove $($stale.Count) stale ZeroHook Defender exclusion$(if ($stale.Count -ne 1) { 's' })?",
+      "ja": "不要になった ZeroHook の Defender 除外 $($stale.Count) 件を削除しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.118",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "These folders or game executables were added through ZeroHook and no longer exist on disk:$offNote`n`n$($preview -join \"`n\")",
+      "ja": "次のフォルダやゲームの実行ファイルは、ZeroHook で追加したもので、ディスク上にもうありません：$offNote`n`n$($preview -join \"`n\")",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.119",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "Remove ($($stale.Count))",
+      "ja": "削除 ($($stale.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.120",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.121",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "Cleaning up uninstalled Defender exclusions",
+      "ja": "アンインストールしたゲームの Defender 除外を整理しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.122",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "Removed $($r.Removed) of $($r.Total) stale exclusions. Not removed: $(Join-DefenderErrorTexts $r.Errors)",
+      "ja": "不要になった除外 $($r.Total) 件中 $($r.Removed) 件を削除しました。削除できなかったもの：$(Join-DefenderErrorTexts $r.Errors)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.123",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-DefenderCleanStaleManaged",
+      "en": "Removed $($r.Removed) stale Windows Defender exclusion$(if ($r.Removed -ne 1) { 's' }) for uninstalled games.$offNote",
+      "ja": "アンインストールしたゲームの、不要になった Windows Defender の除外を $($r.Removed) 件削除しました。$offNote",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.124",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "`n`nEvery .exe of the $gameCount detected game$(if ($gameCount -ne 1) { 's' }) in them is excluded too, so Defender also doesn't scan what those games open while they run. To exclude only the folders, untick 'Excluding a folder also excludes its game executables' first.",
+      "ja": "`n`nその中で検出したゲーム $gameCount 本の .exe もすべて除外するので、それらのゲームが実行中に開くファイルも Defender はスキャンしなくなります。フォルダだけを除外したい場合は、先に「フォルダを除外するとき、ゲームの実行ファイルも除外」のチェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "def.p2.125",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Excluded $added game library folder$(if ($added -ne 1) { 's' })",
+      "ja": "ゲームライブラリのフォルダを $added 件除外しました",
       "count": 1,
       "status": "done",
       "note": ""

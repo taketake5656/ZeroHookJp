@@ -191,6 +191,54 @@
       "replace": "[string]$cmbCat.SelectedItem.Tag }",
       "count": 1,
       "reason": "ch.catItems と対で、選んだ項目の英語名（Tag）で絞り込むため"
+    },
+    {
+      "id": "def.statusLabel",
+      "file": "ZeroHook.ps1",
+      "find": "$TxtDefStatus.Text = $state.StatusLabel",
+      "replace": "$TxtDefStatus.Text = $(switch ($state.StatusLabel) { \"ACTIVE\" { \"有効\" } \"UNAVAILABLE\" { \"使用不可\" } \"ANOTHER ANTIVIRUS\" { \"別のウイルス対策\" } \"REAL-TIME OFF\" { \"リアルタイム保護オフ\" } \"TURNED OFF\" { \"オフ\" } default { $state.StatusLabel } })",
+      "count": 1,
+      "reason": "StatusLabel はバグ報告とシステムスキャンの要約にも入るため、辞書では訳さず、Defender タブの表示だけを日本語にする"
+    },
+    {
+      "id": "def.storeItems",
+      "file": "ZeroHook.ps1",
+      "find": "[void]$CmbDefStoreFilter.Items.Add($sf)",
+      "replace": "$sItem = New-Object System.Windows.Controls.ComboBoxItem; $sItem.Tag = $sf; $sItem.Content = $(switch ($sf) { \"All Stores\" { \"すべてのストア\" } \"Libraries Only\" { \"ライブラリのみ\" } default { $sf } }); [void]$CmbDefStoreFilter.Items.Add($sItem)",
+      "count": 1,
+      "reason": "ストアの絞り込みの値は照合に使うため、表示だけを日本語にして、照合には Tag の英語名を使う"
+    },
+    {
+      "id": "def.storeSelected",
+      "file": "ZeroHook.ps1",
+      "find": "[string]$CmbDefStoreFilter.SelectedItem }",
+      "replace": "[string]$CmbDefStoreFilter.SelectedItem.Tag }",
+      "count": 1,
+      "reason": "def.storeItems と対で、選んだ項目の英語名（Tag）で絞り込むため"
+    },
+    {
+      "id": "def.activeItems",
+      "file": "ZeroHook.ps1",
+      "find": "[void]$CmbDefActiveFilter.Items.Add($af)",
+      "replace": "$aItem = New-Object System.Windows.Controls.ComboBoxItem; $aItem.Tag = $af; $aItem.Content = $(switch ($af) { \"All Exclusions\" { \"すべての除外\" } \"Added by ZeroHook\" { \"ZeroHook が追加\" } \"Folders\" { \"フォルダ\" } \"Files\" { \"ファイル\" } \"Executables (Process)\" { \"実行ファイル（プロセス）\" } \"Missing on Disk\" { \"ディスクにない\" } default { $af } }); [void]$CmbDefActiveFilter.Items.Add($aItem)",
+      "count": 1,
+      "reason": "有効な除外の絞り込みの値は switch の照合に使うため、表示だけを日本語にして、照合には Tag の英語名を使う"
+    },
+    {
+      "id": "def.activeSelected",
+      "file": "ZeroHook.ps1",
+      "find": "[string]$CmbDefActiveFilter.SelectedItem }",
+      "replace": "[string]$CmbDefActiveFilter.SelectedItem.Tag }",
+      "count": 1,
+      "reason": "def.activeItems と対で、選んだ項目の英語名（Tag）で絞り込むため"
+    },
+    {
+      "id": "def.removeExeFailed",
+      "file": "ZeroHook.ps1",
+      "find": "\"Removed from Windows Defender exclusions: $Value. The $exeWord ZeroHook had excluded in it $(if ($inside.Count -ne 1) { \"weren't\" } else { \"wasn't\" }) removed: $($r.Message)\"",
+      "replace": "\"Windows Defender の除外から削除しました：$Value。ただし、ZeroHook がその中で除外していた$exeWordは削除できませんでした：$($r.Message)\"",
+      "count": 1,
+      "reason": "単数・複数で語を切り替えるコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
     }
   ]
 }
