@@ -13674,6 +13674,1036 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "oc.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OcGpuToolsWindow",
+      "en": "OC / UV &amp; GPU tools - ZeroHook",
+      "ja": "OC / UV と GPU ツール - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OcGpuToolsWindow",
+      "en": "OPT-IN",
+      "ja": "任意",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OcGpuToolsWindow",
+      "en": "OC / UV &amp; GPU tools",
+      "ja": "OC / UV と GPU ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OcGpuToolsWindow",
+      "en": "Keep GPU/CPU undervolts and overclocks active with less background polling",
+      "ja": "GPU / CPU の低電圧化とオーバークロックを、バックグラウンドの監視を減らして有効なままにします",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OcGpuToolsWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OcGpuToolsWindow",
+      "en": "Save",
+      "ja": "保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OcGpuToolsWindow",
+      "en": "Checkboxes save right away. Click Save after changing the minimum wait seconds.",
+      "ja": "チェックボックスはすぐに保存されます。最低待ち時間（秒）を変えたら「保存」を押してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "AUTO-CLOSE ON",
+      "ja": "自動終了オン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "OPT-IN",
+      "ja": "任意",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Multiple GPU / hardware monitors are running right now ($($activeMonTools -join ', ')). Running two tools together contends on NVAPI/I2C/SMBus sensor locks and causes heavier 1% / 0.1% low hitches - keep only one open while gaming.",
+      "ja": "いま複数の GPU / ハードウェアの監視ツールが実行中です ($($activeMonTools -join ', '))。2 つのツールを同時に動かすと、NVAPI / I2C / SMBus のセンサのロックを取り合い、1% / 0.1% lows のカクつきが大きくなります。ゲーム中は 1 つだけ開いておいてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Auto-Run is currently off. Sign-in auto-close runs as part of Auto-Run (~60 s after sign-in), so turn Auto-Run on as well.",
+      "ja": "現在、自動実行はオフです。サインイン時の自動終了は自動実行の一部として（サインインの約 60 秒後に）行われるので、自動実行もオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "HOW SIGN-IN AUTO-CLOSE WORKS",
+      "ja": "サインイン時の自動終了のしくみ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Passive and reversible: ZeroHook never disables your tuning tool's own Windows startup task or shortcut, and never closes it when you open it manually later or click Block Everything.",
+      "ja": "控えめで、元に戻せます。ZeroHook は、調整ツール自身の Windows のスタートアップのタスクやショートカットを無効にしません。後で手動で開いたときや、「すべてブロック」を押したときに閉じることもありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "During Auto-Run (~60 s after sign-in), any ticked tool below is closed once it has been running for at least the chosen wait seconds so applied clocks, undervolt curves and power limits stay active with zero polling overhead.",
+      "ja": "自動実行（サインインの約 60 秒後）の間に、下でチェックしたツールが、選んだ待ち時間（秒）以上動いていれば一度だけ閉じます。適用したクロック、低電圧化のカーブ、電力制限は、監視の負荷なしで有効なままになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Keep in mind: OSD and software fan curves stop once closed (fans revert to your GPU's built-in BIOS curve), and waking from Sleep can reset clocks back to stock on some GPUs.",
+      "ja": "注意：閉じると、OSD とソフトウェアのファンカーブは止まります（ファンは GPU の BIOS に組み込まれたカーブに戻ります）。また、GPU によっては、スリープからの復帰でクロックが標準に戻ることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "AUTO-CLOSE AFTER SIGN-IN (OPT-IN)",
+      "ja": "サインイン後の自動終了（任意）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "RUNNING",
+      "ja": "実行中",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "INSTALLED",
+      "ja": "インストール済",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "NOT FOUND",
+      "ja": "見つからない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Min wait",
+      "ja": "最低待ち時間",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Minimum seconds the app must have been running before Auto-Run closes it ($OcAutoCloseMinWait to $OcAutoCloseMaxWait).",
+      "ja": "自動実行がアプリを閉じるまでに、アプリが動いている必要がある最低の秒数です ($OcAutoCloseMinWait ～ $OcAutoCloseMaxWait)。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "s",
+      "ja": "秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Startup check: no Windows startup task or shortcut detected for $Title yet - enable 'Start with Windows' inside the app if you want it to apply at boot.",
+      "ja": "スタートアップの確認：$Title の Windows のスタートアップのタスクやショートカットが、まだ見つかりません。起動時に適用したい場合は、アプリの中で「Windows と一緒に起動」をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "POWER % ON",
+      "ja": "POWER % オン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "POWER % OFF",
+      "ja": "POWER % オフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "SW FAN CURVE",
+      "ja": "SW ファンカーブ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Heads up: SwAutoFanControl=1 is enabled in Profiles\\MSIAfterburner.cfg. Closing Afterburner stops its software fan curve and hands fan control back to your GPU's BIOS curve.",
+      "ja": "注意：Profiles\\MSIAfterburner.cfg で SwAutoFanControl=1 が有効です。Afterburner を閉じると、ソフトウェアのファンカーブが止まり、ファンの制御は GPU の BIOS のカーブに戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Closes MSIAfterburner.exe once during Auto-Run after sign-in so your overclock, undervolt or power limit stays active with zero background polling. Leaves \\MSIAfterburner startup, RTSS and manual opens untouched.",
+      "ja": "サインイン後の自動実行の間に、MSIAfterburner.exe を一度だけ閉じます。オーバークロック、低電圧化、電力制限は、バックグラウンドの監視なしで有効なままになります。\\MSIAfterburner のスタートアップ、RTSS、手動で開いた場合には手を付けません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Disable GPU Power percent polling",
+      "ja": "GPU の Power percent の監視を無効化",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Active: $($cur.PowerPercentOn -join ', ') (can add 10+ ms GPU driver stalls).",
+      "ja": "有効：$($cur.PowerPercentOn -join ', ')（GPU ドライバが 10 ミリ秒以上止まることがあります）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Restore GPU Power percent polling",
+      "ja": "GPU の Power percent の監視を元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Disabled by ZeroHook ($($cur.DisabledByZeroHook -join ', ')).",
+      "ja": "ZeroHook が無効化しました ($($cur.DisabledByZeroHook -join ', '))。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "GPU Power percent polling is off.",
+      "ja": "GPU の Power percent の監視はオフです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Turn off Power percent polling?",
+      "ja": "Power percent の監視をオフにしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "ZeroHook will briefly close MSI Afterburner (if running), untick ONLY Power percent ($($cur.PowerPercentOn -join ', ')) in Profiles\\MSIAfterburner.cfg, and reopen it if it was running.`n`nOverclocks, fan curves and Power (W) stay untouched. Continue?",
+      "ja": "ZeroHook は、MSI Afterburner を（実行中なら）いったん閉じ、Profiles\\MSIAfterburner.cfg の Power percent ($($cur.PowerPercentOn -join ', ')) だけのチェックを外して、実行中だった場合は開き直します。`n`nオーバークロック、ファンカーブ、Power (W) はそのままです。続けますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Disable",
+      "ja": "無効化",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 6,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Could not update MSI Afterburner",
+      "ja": "MSI Afterburner を更新できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Disabled Power percent polling in Profiles\\MSIAfterburner.cfg.",
+      "ja": "Profiles\\MSIAfterburner.cfg の Power percent の監視を無効にしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Restore Power percent polling?",
+      "ja": "Power percent の監視を元に戻しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "ZeroHook will re-enable $($cur.DisabledByZeroHook -join ', ') in Profiles\\MSIAfterburner.cfg (briefly closing and reopening Afterburner if it is running). Continue?",
+      "ja": "ZeroHook は、Profiles\\MSIAfterburner.cfg の $($cur.DisabledByZeroHook -join ', ') を再び有効にします（Afterburner が実行中なら、いったん閉じて開き直します）。続けますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Restore",
+      "ja": "元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Could not restore MSI Afterburner",
+      "ja": "MSI Afterburner を元に戻せませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Restored Power percent polling in Profiles\\MSIAfterburner.cfg.",
+      "ja": "Profiles\\MSIAfterburner.cfg の Power percent の監視を元に戻しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "PIN SAFETY NOTE",
+      "ja": "ピン保護の注意",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Closes GPU Tweak III.exe and its GPUTweakIII helpers (ProfilingEngineEXE, checkVGAinfo, ASUSGPUFanService) once during Auto-Run after sign-in so applied clocks/undervolt stay active with zero polling. Only enable if you use GPU Tweak III purely for OC/UV.",
+      "ja": "サインイン後の自動実行の間に、GPU Tweak III.exe と GPUTweakIII の補助プロセス（ProfilingEngineEXE、checkVGAinfo、ASUSGPUFanService）を一度だけ閉じます。適用したクロックや低電圧化は、監視なしで有効なままになります。GPU Tweak III を OC / UV のためだけに使っている場合にだけ、オンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Power Detector+ & OSD note: Closing GPU Tweak III stops live Power Detector+ per-pin power alerts (on supported ASUS GPUs) and custom software fan curves (the card's onboard red pin LED still works). If you keep it open for pin safety, turn OSD OFF inside GPU Tweak III so GTIII-OSD64.dll stays out of games (also detected in Live DLL Hooks).",
+      "ja": "Power Detector+ と OSD の注意：GPU Tweak III を閉じると、Power Detector+ のピンごとの電力の警告（対応する ASUS の GPU）と、ソフトウェアのカスタムファンカーブが止まります（カードに付いている赤いピンの LED は引き続き使えます）。ピンの保護のために開いたままにするなら、GPU Tweak III の中で OSD をオフにして、GTIII-OSD64.dll がゲームに読み込まれないようにしてください（ライブ DLL フックでも検出します）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Closes PrecisionX_x64.exe once during Auto-Run after sign-in so your overclock, undervolt or power limit stays active with zero background polling. Leaves Precision X1's own startup entry untouched (ZeroHook already blocks Precision X1's overlay hook separately). Turn off Hardware Monitor (HWM) inside Precision X1 if you keep it open for a custom fan curve.",
+      "ja": "サインイン後の自動実行の間に、PrecisionX_x64.exe を一度だけ閉じます。オーバークロック、低電圧化、電力制限は、バックグラウンドの監視なしで有効なままになります。Precision X1 自身のスタートアップの項目には手を付けません（Precision X1 のオーバーレイのフックは、ZeroHook がすでに別にブロックしています）。カスタムファンカーブのために開いたままにするなら、Precision X1 の中で Hardware Monitor（HWM）をオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "PROFILES / DCC NOTE",
+      "ja": "プロファイル等の注意",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Closes NV-UV-Play.exe once during Auto-Run after sign-in so your static NVIDIA undervolt / frequency curve stays applied in the driver with zero background process. Leaves \\NVUVPlayCurveLabAutostart untouched.",
+      "ja": "サインイン後の自動実行の間に、NV-UV-Play.exe を一度だけ閉じます。NVIDIA の固定の低電圧化 / 周波数カーブは、バックグラウンドのプロセスなしでドライバに適用されたままになります。\\NVUVPlayCurveLabAutostart には手を付けません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Live features note: Closing NV-UV Play turns off UV Pilot (per-game auto-profiles), Dynamic Clock Capping (DCC), Stabilizer, custom software fan curves and its built-in overlay. Only enable this if you use a single static curve.",
+      "ja": "常駐機能の注意：NV-UV Play を閉じると、UV Pilot（ゲームごとの自動プロファイル）、Dynamic Clock Capping（DCC）、Stabilizer、ソフトウェアのカスタムファンカーブ、内蔵のオーバーレイがオフになります。固定のカーブを 1 つだけ使う場合にだけ、オンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "MSI Afterburner auto-close",
+      "ja": "MSI Afterburner の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Close MSI Afterburner automatically after sign-in?",
+      "ja": "サインイン後に MSI Afterburner を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Enable",
+      "ja": "オンにする",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: MSI Afterburner will be closed automatically after sign-in (Auto-Run).",
+      "ja": "保存しました：サインイン後に MSI Afterburner を自動で閉じます（自動実行）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: MSI Afterburner auto-close at sign-in turned off.",
+      "ja": "保存しました：サインイン時の MSI Afterburner の自動終了をオフにしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.50",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "ASUS GPU Tweak III auto-close",
+      "ja": "ASUS GPU Tweak III の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.51",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Close ASUS GPU Tweak III automatically after sign-in?",
+      "ja": "サインイン後に ASUS GPU Tweak III を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.52",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: ASUS GPU Tweak III will be closed automatically after sign-in (Auto-Run).",
+      "ja": "保存しました：サインイン後に ASUS GPU Tweak III を自動で閉じます（自動実行）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.53",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: ASUS GPU Tweak III auto-close at sign-in turned off.",
+      "ja": "保存しました：サインイン時の ASUS GPU Tweak III の自動終了をオフにしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.54",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "EVGA Precision X1 auto-close",
+      "ja": "EVGA Precision X1 の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.55",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Close EVGA Precision X1 automatically after sign-in?",
+      "ja": "サインイン後に EVGA Precision X1 を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.56",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: EVGA Precision X1 will be closed automatically after sign-in (Auto-Run).",
+      "ja": "保存しました：サインイン後に EVGA Precision X1 を自動で閉じます（自動実行）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.57",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: EVGA Precision X1 auto-close at sign-in turned off.",
+      "ja": "保存しました：サインイン時の EVGA Precision X1 の自動終了をオフにしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.58",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "NV-UV Play auto-close",
+      "ja": "NV-UV Play の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.59",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Close NV-UV Play automatically after sign-in?",
+      "ja": "サインイン後に NV-UV Play を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.60",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: NV-UV Play will be closed automatically after sign-in (Auto-Run).",
+      "ja": "保存しました：サインイン後に NV-UV Play を自動で閉じます（自動実行）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.61",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved: NV-UV Play auto-close at sign-in turned off.",
+      "ja": "保存しました：サインイン時の NV-UV Play の自動終了をオフにしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.62",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "BUILT-IN EXIT OR KEEP RUNNING",
+      "ja": "アプリ自身の終了機能、または常駐のまま",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.63",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "BUILT-IN",
+      "ja": "内蔵",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.64",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Has its own native apply-and-exit: enable Settings > General > 'Apply startup profile, then exit'. If you want a custom fan curve too, switch Fan Curve Editor > Controller from 'mVolt' to 'GPU' (hardware fan curve) first - otherwise mVolt+ won't let you enable apply-and-exit.",
+      "ja": "アプリ自身に「適用して終了」の機能があります。「Settings」→「General」→「Apply startup profile, then exit」をオンにしてください。カスタムファンカーブも使いたいなら、先に「Fan Curve Editor」→「Controller」を「mVolt」から「GPU」（ハードウェアのファンカーブ）に切り替えてください。そうしないと、mVolt+ は「適用して終了」をオンにさせてくれません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.65",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "NOT NEEDED",
+      "ja": "不要",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.66",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Ryzen Master doesn't start with Windows, so you don't need to close it after every boot. BIOS changes (PBO, Curve Optimizer, Eco Mode) stay saved permanently after a restart and never need the app open again; manual software profiles stay active until restart. Just close it when you're done using it so it isn't polling CPU sensors while you play.",
+      "ja": "Ryzen Master は Windows と一緒に起動しないので、起動のたびに閉じる必要はありません。BIOS の変更（PBO、Curve Optimizer、Eco Mode）は再起動後もずっと保存され、アプリを開き直す必要はありません。手動のソフトウェアのプロファイルは、再起動まで有効です。ゲーム中に CPU のセンサを監視しないよう、使い終わったら閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.67",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "KEEP SERVICE",
+      "ja": "サービスは残す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.68",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Intel XTU's background service (XTU3SERVICE) applies your CPU profile at boot without keeping the UI window open; ZeroHook leaves it untouched. Applying CPU clocks and voltage directly in BIOS removes the need for XTU altogether.",
+      "ja": "Intel XTU のバックグラウンドのサービス（XTU3SERVICE）が、UI のウィンドウを開いたままにしなくても、起動時に CPU のプロファイルを適用します。ZeroHook は手を付けません。CPU のクロックと電圧を BIOS で直接設定すれば、XTU 自体が不要になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.69",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "KEEP RUNNING",
+      "ja": "常駐のまま",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.70",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Actively control case, AIO and GPU fans in software; ZeroHook never blocks or closes them. Disable unused GPU Power or drive S.M.A.R.T. sensors and avoid running another hardware monitor alongside them to minimize sensor polling.",
+      "ja": "ケース、簡易水冷、GPU のファンをソフトウェアで制御し続けるアプリです。ZeroHook はブロックも終了もしません。センサの監視を減らすため、使わない GPU Power やドライブの S.M.A.R.T. のセンサを無効にし、ほかのハードウェア監視ツールを同時に動かさないでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.71",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Lightweight CPU undervolt and power-limit tool meant to stay minimized in the tray so voltage offsets, PL1/PL2 limits and Speed Shift re-apply after Sleep/Hibernate or power-plan changes. ZeroHook leaves it untouched.",
+      "ja": "軽量な CPU の低電圧化と電力制限のツールです。タスク トレイに最小化したまま置いておき、スリープ / 休止状態からの復帰や電源プランの変更の後に、電圧オフセット、PL1 / PL2 の制限、Speed Shift を再適用するためのものです。ZeroHook は手を付けません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.72",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "CLOSE FOR GAMING",
+      "ja": "ゲーム中は閉じる",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.73",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Automated NVIDIA GPU V/F curve optimizer (Stressced Software). After applying a profile or exporting your curve to MSI Afterburner, close Silicon Tuner (and SiliconTunerHelper) before playing so live telemetry polling stays off; ZeroHook never blocks it.",
+      "ja": "NVIDIA の GPU の V/F カーブを自動で最適化するツールです（Stressced Software）。プロファイルを適用するか、カーブを MSI Afterburner に書き出したら、ゲームの前に Silicon Tuner（と SiliconTunerHelper）を閉じて、ライブのテレメトリの監視を止めてください。ZeroHook はブロックしません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.74",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Best closed while playing, or disable GPU Power sensors and raise the polling interval (2000-5000 ms). If you keep HWiNFO64 open for safety alerts (such as GPU temperatures or 12V-2x6 per-pin current on supported cards), disable the sensors you don't need and set an alert threshold.",
+      "ja": "ゲーム中は閉じておくのが最善です。開いておくなら、GPU Power のセンサを無効にし、監視の間隔を長く（2000～5000 ミリ秒）してください。安全のための警告（GPU の温度や、対応するカードの 12V-2x6 のピンごとの電流など）のために HWiNFO64 を開いたままにするなら、不要なセンサを無効にして、警告のしきい値を設定してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.75",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OcGpuToolsWindow",
+      "en": "Saved minimum wait times ($($savedMsgs -join ', ')).",
+      "ja": "最低待ち時間を保存しました ($($savedMsgs -join ', '))。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.ab.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AfterburnerAutoClosePromptInfo",
+      "en": "During Auto-Run (~60 seconds after you sign in), ZeroHook will close MSI Afterburner once it has been running for at least ${waitSec} seconds, so your overclock, undervolt or power limit stays applied with zero background polling.",
+      "ja": "自動実行（サインインの約 60 秒後）の間に、MSI Afterburner が ${waitSec} 秒以上動いていれば、ZeroHook が閉じます。オーバークロック、低電圧化、電力制限は、バックグラウンドの監視なしで適用されたままになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.ab.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AfterburnerAutoClosePromptInfo",
+      "en": "ZeroHook never touches MSI Afterburner's own startup task or shortcut, and never closes Afterburner when you open it manually later or click Block Everything.",
+      "ja": "ZeroHook は、MSI Afterburner 自身のスタートアップのタスクやショートカットには手を付けません。後で手動で開いたときや、「すべてブロック」を押したときに Afterburner を閉じることもありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.ab.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AfterburnerAutoClosePromptInfo",
+      "en": "WARNING: MSI Afterburner currently has 'Enable user defined software automatic fan control' turned ON in Profiles\\MSIAfterburner.cfg. Closing Afterburner stops its software fan curve and hands fan control back to your GPU's built-in BIOS curve.",
+      "ja": "警告：現在、Profiles\\MSIAfterburner.cfg で MSI Afterburner の「Enable user defined software automatic fan control」がオンです。Afterburner を閉じると、ソフトウェアのファンカーブが止まり、ファンの制御は GPU の BIOS に組み込まれたカーブに戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.ab.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AfterburnerAutoClosePromptInfo",
+      "en": "Keep in mind: Afterburner's OSD and software fan curves stop while it is closed (fans fall back to the GPU's built-in BIOS curve), and waking from Sleep can reset clocks back to stock on some GPUs if Afterburner isn't running.",
+      "ja": "注意：Afterburner を閉じている間は、OSD とソフトウェアのファンカーブが止まります（ファンは GPU の BIOS に組み込まれたカーブに戻ります）。また、GPU によっては、Afterburner が動いていないと、スリープからの復帰でクロックが標準に戻ることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.ab.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AfterburnerAutoClosePromptInfo",
+      "en": "Note: Auto-Run is currently off - turn Auto-Run on for this to run after sign-in.",
+      "ja": "注：現在、自動実行はオフです。サインイン後にこれを行うには、自動実行をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.ab.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AfterburnerAutoClosePromptInfo",
+      "en": "Note: MSI Afterburner doesn't appear to start with Windows yet - turn on 'Start with Windows' and 'Apply overclocking at system startup' inside MSI Afterburner first.",
+      "ja": "注：MSI Afterburner は、まだ Windows と一緒に起動しない設定のようです。先に MSI Afterburner の中で「Start with Windows」と「Apply overclocking at system startup」をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.gt.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-GpuTweakAutoClosePromptInfo",
+      "en": "During Auto-Run (~60 seconds after you sign in), ZeroHook will close ASUS GPU Tweak III (and its helper processes in GPUTweakIII) once it has been running for at least ${waitSec} seconds, so your overclock or undervolt stays applied with zero background polling.",
+      "ja": "自動実行（サインインの約 60 秒後）の間に、ASUS GPU Tweak III（と GPUTweakIII の補助プロセス）が ${waitSec} 秒以上動いていれば、ZeroHook が閉じます。オーバークロックや低電圧化は、バックグラウンドの監視なしで適用されたままになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.gt.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-GpuTweakAutoClosePromptInfo",
+      "en": "ZeroHook never touches GPU Tweak III's own startup task or shortcut, and never closes it when you open it manually later or click Block Everything.",
+      "ja": "ZeroHook は、GPU Tweak III 自身のスタートアップのタスクやショートカットには手を付けません。後で手動で開いたときや、「すべてブロック」を押したときに閉じることもありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.gt.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-GpuTweakAutoClosePromptInfo",
+      "en": "IMPORTANT (Power Detector+ & custom fan curves): Closing GPU Tweak III stops live Power Detector+ per-pin power alerts (on supported ASUS GPUs), OSD, and custom software fan curves (ASUSGPUFanService). Your card's onboard hardware pin LED and built-in BIOS fan curve stay active, but leave this OFF if you rely on GPU Tweak III's live pin warnings or custom fan curves (just turn OSD off inside GPU Tweak III instead).",
+      "ja": "重要（Power Detector+ とカスタムファンカーブ）：GPU Tweak III を閉じると、Power Detector+ のピンごとの電力の警告（対応する ASUS の GPU）、OSD、ソフトウェアのカスタムファンカーブ（ASUSGPUFanService）が止まります。カードに付いているハードウェアのピンの LED と、BIOS に組み込まれたファンカーブは有効なままです。GPU Tweak III のピンの警告やカスタムファンカーブに頼っているなら、これはオフのままにしてください（代わりに GPU Tweak III の中で OSD だけをオフにしてください）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.gt.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-GpuTweakAutoClosePromptInfo",
+      "en": "Note: Auto-Run is currently off - turn Auto-Run on for this to run after sign-in.",
+      "ja": "注：現在、自動実行はオフです。サインイン後にこれを行うには、自動実行をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.gt.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-GpuTweakAutoClosePromptInfo",
+      "en": "Note: GPU Tweak III doesn't appear to start with Windows yet - turn on 'Start with Windows' and 'Apply settings at Windows startup' inside GPU Tweak III first.",
+      "ja": "注：GPU Tweak III は、まだ Windows と一緒に起動しない設定のようです。先に GPU Tweak III の中で「Start with Windows」と「Apply settings at Windows startup」をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.px.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PrecisionX1AutoClosePromptInfo",
+      "en": "During Auto-Run (~60 seconds after you sign in), ZeroHook will close EVGA Precision X1 (PrecisionX_x64.exe) once it has been running for at least ${waitSec} seconds, so your overclock, undervolt or power limit stays applied with zero background polling.",
+      "ja": "自動実行（サインインの約 60 秒後）の間に、EVGA Precision X1（PrecisionX_x64.exe）が ${waitSec} 秒以上動いていれば、ZeroHook が閉じます。オーバークロック、低電圧化、電力制限は、バックグラウンドの監視なしで適用されたままになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.px.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PrecisionX1AutoClosePromptInfo",
+      "en": "ZeroHook never touches Precision X1's own startup entry, and never closes it when you open it manually later or click Block Everything. (ZeroHook already blocks Precision X1's overlay hook separately.)",
+      "ja": "ZeroHook は、Precision X1 自身のスタートアップの項目には手を付けません。後で手動で開いたときや、「すべてブロック」を押したときに閉じることもありません（Precision X1 のオーバーレイのフックは、ZeroHook がすでに別にブロックしています）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.px.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PrecisionX1AutoClosePromptInfo",
+      "en": "Keep in mind: custom software fan curves stop while Precision X1 is closed (fans fall back to your GPU's built-in BIOS curve), and waking from Sleep can reset clocks back to stock on some GPUs.",
+      "ja": "注意：Precision X1 を閉じている間は、ソフトウェアのカスタムファンカーブが止まります（ファンは GPU の BIOS に組み込まれたカーブに戻ります）。また、GPU によっては、スリープからの復帰でクロックが標準に戻ることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.px.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PrecisionX1AutoClosePromptInfo",
+      "en": "Note: Auto-Run is currently off - turn Auto-Run on for this to run after sign-in.",
+      "ja": "注：現在、自動実行はオフです。サインイン後にこれを行うには、自動実行をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.px.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PrecisionX1AutoClosePromptInfo",
+      "en": "Note: EVGA Precision X1 doesn't appear to start with Windows yet - turn on 'Start Up' inside Precision X1 first.",
+      "ja": "注：EVGA Precision X1 は、まだ Windows と一緒に起動しない設定のようです。先に Precision X1 の中で「Start Up」をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.nv.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-NvUvPlayAutoClosePromptInfo",
+      "en": "During Auto-Run (~60 seconds after you sign in), ZeroHook will close NV-UV Play (NV-UV-Play.exe) once it has been running for at least ${waitSec} seconds, so your static NVIDIA undervolt / frequency curve stays applied in the driver with zero background process.",
+      "ja": "自動実行（サインインの約 60 秒後）の間に、NV-UV Play（NV-UV-Play.exe）が ${waitSec} 秒以上動いていれば、ZeroHook が閉じます。NVIDIA の固定の低電圧化 / 周波数カーブは、バックグラウンドのプロセスなしでドライバに適用されたままになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.nv.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-NvUvPlayAutoClosePromptInfo",
+      "en": "ZeroHook never touches NV-UV Play's own startup task (\\NVUVPlayCurveLabAutostart), and never closes it when you open it manually later or click Block Everything.",
+      "ja": "ZeroHook は、NV-UV Play 自身のスタートアップのタスク（\\NVUVPlayCurveLabAutostart）には手を付けません。後で手動で開いたときや、「すべてブロック」を押したときに閉じることもありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.nv.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-NvUvPlayAutoClosePromptInfo",
+      "en": "Important: closing NV-UV Play turns off UV Pilot (automatic per-game profile switching), Dynamic Clock Capping (DCC), Stabilizer, custom software fan curves, and its built-in overlay. Only enable this if you use a single static curve (and note waking from Sleep can reset clocks back to stock on some GPUs).",
+      "ja": "重要：NV-UV Play を閉じると、UV Pilot（ゲームごとのプロファイルの自動切り替え）、Dynamic Clock Capping（DCC）、Stabilizer、ソフトウェアのカスタムファンカーブ、内蔵のオーバーレイがオフになります。固定のカーブを 1 つだけ使う場合にだけ、オンにしてください（GPU によっては、スリープからの復帰でクロックが標準に戻ることがあります）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.nv.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-NvUvPlayAutoClosePromptInfo",
+      "en": "Note: Auto-Run is currently off - turn Auto-Run on for this to run after sign-in.",
+      "ja": "注：現在、自動実行はオフです。サインイン後にこれを行うには、自動実行をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "oc.nv.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-NvUvPlayAutoClosePromptInfo",
+      "en": "Note: NV-UV Play doesn't appear to have its Windows autostart task enabled yet - enable autostart inside NV-UV Play first.",
+      "ja": "注：NV-UV Play は、まだ Windows の自動起動のタスクが有効になっていないようです。先に NV-UV Play の中で自動起動を有効にしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
