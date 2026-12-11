@@ -55,6 +55,14 @@
       "replace": "$DefaultCheckForUpdates = $false",
       "count": 1,
       "reason": "起動時の更新確認を既定で無効にする（DESIGN.md 8.1）"
+    },
+    {
+      "id": "hook.stopWatching",
+      "file": "ZeroHook.ps1",
+      "find": "$BtnToggleLiveMonitor.Content = \"Stop watching\"",
+      "replace": "$BtnToggleLiveMonitor.Content = \"監視を停止\"",
+      "count": 2,
+      "reason": "同じ範囲に診断ログ用の \"Stop watching\" があり、辞書で訳すとログまで変わるため、ボタンの表示だけを変える"
     }
   ]
 }

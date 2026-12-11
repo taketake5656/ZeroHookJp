@@ -274,6 +274,3006 @@
       "count": 1,
       "status": "done",
       "note": "起動後に XAML の値を上書きするコード側の文字列"
+    },
+    {
+      "id": "main.overlayAppFpsCost",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Overlay &amp; app FPS cost",
+      "ja": "オーバーレイとアプリの FPS への影響",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.seeHowMuchKeepingEach",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "See how much keeping each overlay or background app typically costs in FPS, frame time and 1% lows",
+      "ja": "オーバーレイや常駐アプリを残すと、FPS、フレームタイム、1% lows に通常どのくらい影響するかを表示します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.startMenuShortcut",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Start menu shortcut",
+      "ja": "スタートメニューのショートカット",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.addZerohookToYourStart",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Add ZeroHook to your Start menu, to open it from there and pin it to Start or the taskbar like other apps. The shortcut starts ZeroHook's own copy in C:\\ProgramData\\ZeroHook, which only administrators can change and ZeroHook keeps up to date, so it keeps working after the file you ran is deleted. It asks for administrator rights straight away: one UAC prompt. Untick to remove it.",
+      "ja": "ZeroHook をスタートメニューに追加します。ほかのアプリと同じように、そこから開いたり、スタートやタスクバーにピン留めしたりできます。ショートカットは C:\\ProgramData\\ZeroHook にある ZeroHook 自身のコピーを起動します。このコピーは管理者だけが変更でき、ZeroHook が最新の状態に保つので、最初に実行したファイルを削除しても使えます。起動するとすぐに管理者権限を求めます（UAC の確認が 1 回）。チェックを外すと、ショートカットを削除します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.checkForUpdatesOnStart",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Check for updates on start",
+      "ja": "起動時に更新を確認",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.whenZerohookOpensAskGithub",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "When ZeroHook opens, ask GitHub whether a newer version exists (nothing about you or your PC is sent). Untick to never contact GitHub unless you click 'Check for updates' at the top.",
+      "ja": "ZeroHook を開いたときに、新しいバージョンがあるかを GitHub に確認します（利用者やこの PC の情報は送信しません）。チェックを外すと、上部の「更新を確認」をクリックしない限り GitHub に接続しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.installUpdatesAutomatically",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Install updates automatically",
+      "ja": "更新を自動でインストール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.whenZerohookOpensAndA",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "When ZeroHook opens and a newer version is on GitHub, install it and restart without asking. Auto-Run also keeps its own copy up to date at sign-in (checked at most every 12 hours), so new blocks apply even if you don't open ZeroHook. Off by default: ZeroHook shows 'Update available' and asks first.",
+      "ja": "ZeroHook を開いたときに GitHub に新しいバージョンがあれば、確認せずにインストールして再起動します。自動実行も、サインイン時に自身のコピーを最新にします（確認は最大で 12 時間に 1 回）。そのため、ZeroHook を開かなくても新しいブロックが適用されます。既定ではオフで、ZeroHook は「更新があります」と表示して先に確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.howZerohookWorksAndEverything",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "How ZeroHook works and everything it can block",
+      "ja": "ZeroHook の仕組みと、ブロックできるものの一覧です",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.saveAnAnonymizedScanOf",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Save an anonymized scan of your PC for GS (services, programs, tasks, startup entries, apps, drivers, Vulkan layers and recent crashes), so new bloat and hooks can be added",
+      "ja": "この PC を匿名でスキャンした結果を、GS に送るために保存します（サービス、プログラム、タスク、スタートアップの項目、アプリ、ドライバ、Vulkan レイヤ、最近のクラッシュ）。新しい不要アプリやフックへの対応に使われます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.bugReportsLogsDebugMode",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Bug reports, logs, debug mode, profile backup, shader cache cleaner and change history",
+      "ja": "バグ報告、ログ、デバッグモード、プロファイルのバックアップ、シェーダキャッシュクリーナ、変更履歴",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.bugReports",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "BUG REPORTS",
+      "ja": "バグ報告",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.forBugReportsGsMay",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "For bug reports. GS may ask you for these.",
+      "ja": "バグ報告用です。GS から提出を頼まれることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.saveTheBugReportAs",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Save the bug report as a .txt file to attach in Discord or email (long pastes get cut off)",
+      "ja": "バグ報告を .txt ファイルに保存します。Discord やメールに添付できます（長い文章を貼り付けると途中で切れるため）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.debugMode",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Debug Mode",
+      "ja": "デバッグモード",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.profileBackup",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "PROFILE BACKUP",
+      "ja": "プロファイルのバックアップ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.exportProfile",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Export Profile...",
+      "ja": "プロファイルを書き出す…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.saveYourZerohookOptionsWindows",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Save your ZeroHook options, Windows tweaks, Game launchers, RGB protector, OC / UV tools and Exclusions List to a JSON file",
+      "ja": "ZeroHook のオプション、Windows の調整、ゲームランチャ、RGB プロテクタ、OC / UV ツール、除外リストを JSON ファイルに保存します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.importProfile",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Import Profile...",
+      "ja": "プロファイルを読み込む…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.loadASavedZerohookProfile",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Load a saved ZeroHook profile JSON (skips apps not installed on this PC)",
+      "ja": "保存した ZeroHook のプロファイル（JSON）を読み込みます（この PC に入っていないアプリは飛ばします）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.tools",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "TOOLS",
+      "ja": "ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.shaderCacheCleaner",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Shader Cache Cleaner...",
+      "ja": "シェーダキャッシュクリーナ…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.scanAndSafelyClearStale",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Scan and safely clear stale DirectX, NVIDIA, AMD, Intel or Steam shader caches after driver or game updates",
+      "ja": "ドライバやゲームの更新後に、古くなった DirectX、NVIDIA、AMD、Intel、Steam のシェーダキャッシュを調べて安全に消去します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.changeHistory",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Change History...",
+      "ja": "変更履歴…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.browseEverythingZerohookBlockedRestored",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Browse everything ZeroHook blocked, restored, updated or cleaned (from zerohook-changes.log)",
+      "ja": "ZeroHook がブロック、元に戻す、更新、消去した内容をすべて確認できます（zerohook-changes.log の内容）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.checkGithubForANewer",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Check GitHub for a newer ZeroHook",
+      "ja": "ZeroHook の新しいバージョンがあるかを GitHub で確認します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.bloatAndOverlayBlockerWith",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Bloat and overlay blocker with live game DLL hook detection",
+      "ja": "不要アプリとオーバーレイをブロックし、ゲームに読み込まれる DLL フックをリアルタイムで検出します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.total",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "TOTAL",
+      "ja": "合計",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.scanning",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "SCANNING...",
+      "ja": "スキャン中…",
+      "count": 7,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.startupAutoBlock",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "STARTUP AUTO-BLOCK",
+      "ja": "起動時の自動ブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.clickForTaskDetails",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Click for task details",
+      "ja": "クリックするとタスクの詳細を表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.overlayCaptureHooks",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "OVERLAY &amp; CAPTURE HOOKS",
+      "ja": "オーバーレイとキャプチャのフック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.steamDiscordNvidiaObsGame",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Steam, Discord, NVIDIA, OBS, Game DVR...",
+      "ja": "Steam、Discord、NVIDIA、OBS、Game DVR など",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.vulkanLayers",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "VULKAN LAYERS",
+      "ja": "Vulkan レイヤ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.implicitLayersLoadedIntoVulkan",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Implicit layers loaded into Vulkan games",
+      "ja": "Vulkan ゲームに読み込まれる暗黙のレイヤ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.reapply",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "&#x21BB; Reapply",
+      "ja": "&#x21BB; 再適用",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.turnTheVulkanLayersOff",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Turn the Vulkan layers off again now. Steam, Epic and GOG Galaxy can turn their layers back on when they start; Auto-Run turns them off again a minute after sign-in and 20 seconds after those launchers start, and this button does it right away.",
+      "ja": "Vulkan レイヤを今すぐオフに戻します。Steam、Epic、GOG Galaxy は、起動時に自分のレイヤをオンに戻すことがあります。自動実行は、サインインの 1 分後と、これらのランチャが起動した 20 秒後にオフに戻しますが、このボタンならすぐに実行できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.rgbUtilityAiServices",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "RGB, UTILITY &amp; AI SERVICES",
+      "ja": "RGB・ユーティリティ・AI サービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.msiAsusCorsairRazerClaude",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "MSI, ASUS, Corsair, Razer, Claude, ChatGPT...",
+      "ja": "MSI、ASUS、Corsair、Razer、Claude、ChatGPT など",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.startupAppsTasks",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "STARTUP APPS &amp; TASKS",
+      "ja": "スタートアップ アプリとタスク",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.runKeysShortcutsAndTasks",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Run keys, shortcuts and tasks",
+      "ja": "Run キー、ショートカット、タスク",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.windowsBrowserSettings",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "WINDOWS &amp; BROWSER SETTINGS",
+      "ja": "Windows とブラウザの設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.policiesSteamWebViewsAnd",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Policies, Steam web views and tweaks",
+      "ja": "ポリシー、Steam の Web 表示、調整",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.recommendedOnFirstLaunchBlocks",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Recommended on first launch. Blocks all overlay hooks, services, startup items and tasks (respects the Exclusions List). Restart Windows afterwards and check your RGB and peripherals; anything can be undone with Restore Selected.",
+      "ja": "初回の起動時におすすめです。すべてのオーバーレイのフック、サービス、スタートアップの項目、タスクをブロックします（除外リストの項目は除く）。終わったら Windows を再起動し、RGB や周辺機器の動作を確認してください。「選んで元に戻す」で、どれでも元に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockOnlyOverlayDllsVulkan",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block only overlay DLLs, Vulkan layers and Game Bar/DVR (respects the Exclusions List). Auto-Run then re-applies only these at sign-in, until you click Block Everything.",
+      "ja": "オーバーレイの DLL、Vulkan レイヤ、Game Bar / DVR だけをブロックします（除外リストの項目は除く）。以後は「すべてブロック」をクリックするまで、自動実行もサインイン時にこれらだけを再適用します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.chooseSpecificDllsVulkanLayers",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose specific DLLs, Vulkan layers, services, startup items, tasks or settings that are still active, and block just those. Items on the Exclusions List aren't listed, and Auto-Run isn't turned on.",
+      "ja": "まだ有効な DLL、Vulkan レイヤ、サービス、スタートアップの項目、タスク、設定の中から選んで、それだけをブロックします。除外リストの項目は表示されません。自動実行はオンになりません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.putEverythingZerohookBlockedBack",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Put everything ZeroHook blocked back the way it was before, and turn Auto-Run off. What was already off before ZeroHook stays off, unless you tick the box in the window that follows.",
+      "ja": "ZeroHook がブロックしたものをすべて元の状態に戻し、自動実行をオフにします。ZeroHook を使う前からオフだったものは、次に開くウィンドウでチェックを付けない限り、オフのままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.chooseSpecificBlockedDllsVulkan",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose specific blocked DLLs, Vulkan layers, services, startup items, tasks or settings to put back the way they were",
+      "ja": "ブロック済みの DLL、Vulkan レイヤ、サービス、スタートアップの項目、タスク、設定の中から選んで、元の状態に戻します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.block",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block:",
+      "ja": "ブロック：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.steamFossilize",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Steam Fossilize",
+      "ja": "Steam Fossilize",
+      "count": 1,
+      "status": "skip",
+      "note": "製品名・機能名なので訳さない"
+    },
+    {
+      "id": "main.blockSteamFossilizeBlocksSteam",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Steam Fossilize: blocks Steam's shader-recording add-on in Vulkan games. In some launches Steam makes it run thousands of times every frame, which hurts 1% lows. Recommended. Click ? to learn more.",
+      "ja": "Steam Fossilize をブロック：Vulkan ゲームでシェーダを記録する Steam のアドオンをブロックします。起動のしかたによっては、Steam がこれを毎フレーム何千回も実行し、1% lows が悪化します。おすすめです。詳しくは「?」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.whatIsSteamFossilize",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "What is Steam Fossilize?",
+      "ja": "Steam Fossilize とは",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.steamWebHelper",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Steam web helper",
+      "ja": "Steam Web ヘルパ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.steamWebHelperTurnsOff",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Steam web helper: turns off GPU accelerated rendering, hardware video decoding and smooth scrolling in Steam's Chromium web views (HKCU\\Software\\Valve\\Steam). Stops steamwebhelper.exe from doing background GPU work during games (about 0.24 ms per game frame in a test). Steam's Store and Library may scroll slightly less smoothly on software rendering. Takes effect after restarting Steam. Shown only on PCs with Steam. On by default.",
+      "ja": "Steam Web ヘルパ：Steam の Chromium ベースの Web 表示で、GPU アクセラレーション、動画のハードウェアデコード、スムーズスクロールをオフにします（HKCU\\Software\\Valve\\Steam）。ゲーム中に steamwebhelper.exe が裏で GPU を使うのを止めます（あるテストでは 1 フレームあたり約 0.24 ms）。ソフトウェア描画になるため、Steam のストアやライブラリのスクロールが少し滑らかでなくなることがあります。Steam の再起動後に有効になります。Steam がある PC にだけ表示されます。既定ではオンです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.aiServices",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "AI services",
+      "ja": "AI サービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockAiAssistantServicesSets",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block AI assistant services: sets the background services of the Claude and ChatGPT desktop apps (CoworkVMService, CodexSandboxService) and Windows' own AI service (Windows AI Components Host, for Recall and Click to Do) to Manual, stops the Claude, ChatGPT (Codex), Gemini and Microsoft Copilot apps starting with Windows, turns off Office Actions Server, and sets Windows 11's documented AI policies to turn off Recall, Click To Do, the Settings AI agent, Paint AI, Notepad AI and Windows Copilot (23H2 policy). Chat and Office keep working; the Claude and ChatGPT apps' local agent workspace or sandbox may stop working until you untick this. On by default.",
+      "ja": "AI アシスタントのサービスをブロック：Claude と ChatGPT のデスクトップアプリのバックグラウンドサービス（CoworkVMService、CodexSandboxService）と、Windows 自身の AI サービス（リコールと Click to Do 用の Windows AI Components Host）を手動に設定します。Claude、ChatGPT（Codex）、Gemini、Microsoft Copilot の各アプリが Windows と一緒に起動するのを止め、Office Actions Server をオフにします。さらに、Windows 11 の公開されている AI ポリシーを設定し、リコール、Click To Do、設定の AI エージェント、ペイントの AI、メモ帳の AI、Windows Copilot（23H2 のポリシー）をオフにします。チャットと Office は引き続き使えます。Claude と ChatGPT のアプリのローカルエージェント用ワークスペースやサンドボックスは、チェックを外すまで動かなくなることがあります。既定ではオンです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.telemetry",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Telemetry",
+      "ja": "テレメトリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockTelemetryTurnsOffThings",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block telemetry: turns off things that only send usage data: Firefox's Default Browser Agent, Chrome's usage metrics helper, Office, Visual Studio CEIP/surveys and NVIDIA telemetry tasks and opt-outs, HP Insights Analytics, Canon's printer Extended Survey Program, Lenovo's Universal Device Client (set to Manual), the AMD User Experience Program, Intel Telemetry and Computing Improvement Program, AppsFlyer tracking IDs, and Windows' own CEIP, Feedback, FeatureConfig usage telemetry (UsageDataReporting, GovernedFeatureUsageProcessing, UsageDataFlushing, UsageDataReceiver), SustainabilityTelemetry, MRT, PerfTrack, Application Impact Telemetry and compatibility inventory collectors plus tips and promotions. For your account it also turns off suggested apps, Start/Settings/lock-screen suggestions, Windows 'Suggested' promotional toast notifications, Start and Settings account/OneDrive nags, File Explorer OneDrive/M365 banners, suggested apps in Windows Share, and the 'finish setting up your device' and welcome screens after updates. Nothing else changes. On by default.",
+      "ja": "テレメトリをブロック：使用状況のデータを送るだけのものをオフにします。対象は、Firefox の Default Browser Agent、Chrome の使用状況の統計ヘルパ、Office、Visual Studio の CEIP とアンケート、NVIDIA のテレメトリのタスクとオプトアウト、HP Insights Analytics、Canon プリンタの Extended Survey Program、Lenovo の Universal Device Client（手動に設定）、AMD User Experience Program、Intel のテレメトリと Computing Improvement Program、AppsFlyer のトラッキング ID、Windows 自身の CEIP、フィードバック、FeatureConfig の使用状況テレメトリ（UsageDataReporting、GovernedFeatureUsageProcessing、UsageDataFlushing、UsageDataReceiver）、SustainabilityTelemetry、MRT、PerfTrack、Application Impact Telemetry、互換性インベントリの収集、ヒントと宣伝です。また、このアカウントについて、おすすめアプリ、スタート・設定・ロック画面の提案、Windows の「おすすめ」の宣伝通知、スタートと設定のアカウントや OneDrive の勧誘、エクスプローラーの OneDrive / M365 のバナー、Windows の共有のおすすめアプリ、更新後の「デバイスのセットアップを完了しましょう」とようこそ画面もオフにします。ほかは何も変わりません。既定ではオンです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.windowsExtras",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Windows extras",
+      "ja": "Windows の追加機能",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockWindowsExtrasTurnsOff",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Windows extras: turns off the Windows telemetry service (DiagTrack), its DiagTrack ETW boot loggers, and the compatibility and disk data tasks, sets Downloaded Maps Manager to Manual, turns off the Widgets board, lock-screen widgets and news feed (with local Group Policy fallback on newer Windows 11 Pro/Enterprise builds) and keeps Widgets board and service from running in the background, turns off Phone Link and Cross-Device Resume in the background, stops Microsoft Teams, Microsoft 365 Companions, Microsoft 365 Copilot (Office Hub), Power Automate and the Microsoft Start feed app starting with Windows, and turns off Bing web results, cloud search, search highlights and Microsoft Edge WebView2 processes in Windows Search (Windows 11). Widgets, Phone Link and search changes take effect after you sign out, the WebView2 processes and ETW boot loggers after a restart. On by default; updating from an earlier version keeps your setting.",
+      "ja": "Windows の追加機能をブロック：Windows のテレメトリサービス（DiagTrack）、その DiagTrack ETW ブートロガー、互換性とディスクのデータ収集タスクをオフにし、Downloaded Maps Manager を手動に設定します。ウィジェットボード、ロック画面のウィジェット、ニュースフィードをオフにし（新しい Windows 11 Pro / Enterprise のビルドではローカルグループポリシーも使用）、ウィジェットボードとそのサービスがバックグラウンドで動かないようにします。スマートフォン連携とクロスデバイス再開のバックグラウンド動作をオフにします。Microsoft Teams、Microsoft 365 Companions、Microsoft 365 Copilot（Office Hub）、Power Automate、Microsoft Start フィードの各アプリが Windows と一緒に起動するのを止めます。Windows Search の Bing の Web 検索結果、クラウド検索、検索のハイライト、Microsoft Edge WebView2 のプロセスをオフにします（Windows 11）。ウィジェット、スマートフォン連携、検索の変更はサインアウト後に、WebView2 のプロセスと ETW ブートロガーの変更は再起動後に有効になります。既定ではオンです。以前のバージョンから更新した場合は、それまでの設定を引き継ぎます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.updaters",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Updaters",
+      "ja": "自動更新ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockBackgroundUpdatersTurnsOff",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block background updaters: turns off background updaters: Edge, Google and Brave updaters, Firefox's and Zen Browser's background update, Opera GX autoupdate, Ubisoft Connect's daily update, Brother's update notifier, NordVPN, NVIDIA App, Zoom, Perplexity Comet, Vivaldi, Visual Studio, Java, HidHide, FxSound, Gyazo and Corel updaters, Intel Driver &amp; Support Assistant, GIGABYTE's OnFly X3D installer, Alienware Command Center's weekly update, and AMD Install Manager's update checks, plus Office feature updates and update checks, OneDrive's, Cloudflare WARP's and Dell Update's services and Autodesk Access. Also turns off Windows Update Delivery Optimization peer-to-peer sharing (updates still download directly from Microsoft), stops the motherboard's BIOS installing apps such as GIGABYTE Update Service or Armoury Crate at every start (WPBT, from the next restart; leave this off on a laptop with anti-theft software), and stops Windows installing companion apps by itself when you plug in a device (drivers still install). Off by default.",
+      "ja": "バックグラウンドの自動更新ツールをブロック：次のものをオフにします。Edge、Google、Brave の更新ツール、Firefox と Zen Browser のバックグラウンド更新、Opera GX の自動更新、Ubisoft Connect の毎日の更新、Brother の更新通知、NordVPN、NVIDIA App、Zoom、Perplexity Comet、Vivaldi、Visual Studio、Java、HidHide、FxSound、Gyazo、Corel の更新ツール、Intel Driver &amp; Support Assistant、GIGABYTE の OnFly X3D のインストーラ、Alienware Command Center の毎週の更新、AMD Install Manager の更新確認、Office の機能更新と更新確認、OneDrive・Cloudflare WARP・Dell Update のサービス、Autodesk Access。さらに、Windows Update の配信の最適化による PC 間の共有をオフにします（更新は引き続き Microsoft から直接ダウンロードされます）。また、GIGABYTE Update Service や Armoury Crate などのアプリを、マザーボードの BIOS が起動のたびにインストールするのを止めます（WPBT。次の再起動から有効。盗難対策ソフトが入ったノート PC ではオフのままにしてください）。デバイスをつないだときに Windows が付属アプリを勝手にインストールするのも止めます（ドライバは引き続きインストールされます）。既定ではオフです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.browserAiModels",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Browser AI models",
+      "ja": "ブラウザの AI モデル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockBrowserAiModelDownloads",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block browser AI model downloads: stops Chrome downloading Google's on-device AI model (Gemini Nano, about 4 GB, downloaded again if you delete it) and Microsoft Edge its own, removes a model already downloaded, and turns off both browsers' built-in on-device AI web APIs (BuiltInAIAPIsEnabled = 0). Chrome's writing help and on-device scam detection stop working, and Chrome and Edge show they are managed by your organization while this is on (ZeroHook keeps their Secure DNS on automatic, the browsers' default). Off by default.",
+      "ja": "ブラウザの AI モデルのダウンロードをブロック：Chrome が Google のオンデバイス AI モデル（Gemini Nano、約 4 GB。削除しても再びダウンロードされます）を、Microsoft Edge が独自のモデルをダウンロードするのを止め、ダウンロード済みのモデルを削除します。両ブラウザに内蔵されたオンデバイス AI の Web API もオフにします（BuiltInAIAPIsEnabled = 0）。Chrome の文章作成支援とデバイス上の詐欺検出は使えなくなります。オンの間、Chrome と Edge には「組織によって管理されています」と表示されます（セキュア DNS は、ブラウザの既定である自動のまま保ちます）。既定ではオフです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.privacy",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Privacy",
+      "ja": "プライバシー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.privacyTurnsOffDataWindows",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Privacy: turns off data Windows and Microsoft Edge send about you: optional diagnostic data (only the required data is sent), inking/typing linguistic telemetry, diagnostic log and crash dump collection sent to Microsoft, the advertising ID, tailored experiences, feedback requests, activity history, Start app-launch tracking, cross-device cloud clipboard sync (keeps local Win+V history), websites accessing your Windows language list, Windows Settings online tips/help cards, and Edge's optional diagnostic data, ad personalization, third-party search telemetry, Spotlight/feature recommendations, Shopping assistant and failed-URL web suggestions. Unticking gives back your own choices. It doesn't make games faster. Windows Settings and Edge show the policy items as managed by your organization, and Windows Insiders should leave this off. Off by default.",
+      "ja": "プライバシー：Windows と Microsoft Edge が送信する利用者のデータをオフにします。対象は、オプションの診断データ（必須のデータだけを送信）、手描き入力とタイピングの言語テレメトリ、Microsoft に送られる診断ログとクラッシュダンプの収集、広告 ID、カスタマイズされたエクスペリエンス、フィードバックの依頼、アクティビティの履歴、スタートのアプリ起動の追跡、デバイス間のクラウドクリップボードの同期（ローカルの Win+V の履歴は残ります）、Web サイトによる Windows の言語リストへのアクセス、Windows の設定のオンラインのヒントとヘルプ、Edge のオプションの診断データ、広告のカスタマイズ、他社の検索のテレメトリ、スポットライトと機能のおすすめ、ショッピングアシスタント、開けなかった URL の Web 候補です。チェックを外すと、元の設定に戻ります。ゲームは速くなりません。Windows の設定と Edge では、ポリシーの項目が「組織によって管理されています」と表示されます。Windows Insider の参加者はオフのままにしてください。既定ではオフです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.gameBarBackground",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Game Bar background",
+      "ja": "Game Bar の常駐",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockGameBarInThe",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Game Bar in the background: keeps Xbox Game Bar (and Windows 11's Edge Game Assist in-game widget) from running in the background when you're not using it, so it doesn't start on its own and stay in memory. Win+G still opens it; pinned widgets, party chat and Xbox notifications stop while it's closed. Takes effect after you sign out or restart. Game Bar's recording and the controller's Xbox button are already off with Block Everything, so this saves memory, not frames. Off by default.",
+      "ja": "Game Bar の常駐をブロック：使っていないときに Xbox Game Bar（および Windows 11 の Edge のゲーム内ウィジェット Game Assist）がバックグラウンドで動かないようにします。勝手に起動してメモリに残ることがなくなります。Win+G では引き続き開けます。閉じている間は、ピン留めしたウィジェット、パーティチャット、Xbox の通知が止まります。サインアウトまたは再起動後に有効になります。Game Bar の録画とコントローラの Xbox ボタンは「すべてブロック」ですでにオフになるため、これで節約できるのはメモリで、フレームレートは変わりません。既定ではオフです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.nvidiaTelemetry",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "NVIDIA telemetry",
+      "ja": "NVIDIA テレメトリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockNvidiaTelemetryInGames",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block NVIDIA telemetry in games: blocks NVIDIA's telemetry library (NvTelemetryAPI64.dll and its bridge), which DLSS loads into your games. Only programs you start (games, launchers) are blocked; NVIDIA's own background services can still load it, because its LocalSystem Container service keeps crashing without it. DLSS keeps working. Close running games afterwards. The NVIDIA app and GeForce Experience need the library and won't open while it's blocked. Untick it to use them again: ZeroHook restarts NVIDIA's background service, so they open right away.",
+      "ja": "ゲーム内の NVIDIA テレメトリをブロック：DLSS がゲームに読み込む NVIDIA のテレメトリライブラリ（NvTelemetryAPI64.dll とそのブリッジ）をブロックします。ブロックするのは、自分で起動するプログラム（ゲーム、ランチャ）だけです。NVIDIA のバックグラウンドサービスは引き続き読み込めます。LocalSystem Container サービスが、これがないとクラッシュし続けるためです。DLSS は引き続き使えます。設定後は、実行中のゲームを閉じてください。NVIDIA app と GeForce Experience はこのライブラリが必要なので、ブロック中は開けません。使うときはチェックを外してください。ZeroHook が NVIDIA のバックグラウンドサービスを再起動するので、すぐに開けるようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.rtxDynamicVibrance",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "RTX Dynamic Vibrance",
+      "ja": "RTX Dynamic Vibrance",
+      "count": 1,
+      "status": "skip",
+      "note": "製品名・機能名なので訳さない"
+    },
+    {
+      "id": "main.blockRtxDynamicVibranceBlocks",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block RTX Dynamic Vibrance: blocks NVIDIA's AI colour filter plugin (DeepDVC), which games load together with DLSS even when the effect is off: the copy your NVIDIA driver downloads and the sl.deepdvc.dll copies games ship. DLSS, Frame Generation and Reflex should keep working; RTX Dynamic Vibrance stops working in games. It also helps when Windows Errors shows games crashing in the plugin: a broken NVIDIA update of it can crash games that never use the effect. Restart the game afterwards. Using Steam's file verification may re-download a blocked .dll in the game folder; Block Everything and Auto-Run block it again. If a game shows an error or won't start, untick it.",
+      "ja": "RTX Dynamic Vibrance をブロック：NVIDIA の AI カラーフィルタのプラグイン（DeepDVC）をブロックします。これは、効果がオフでも、ゲームが DLSS と一緒に読み込みます。対象は、NVIDIA ドライバがダウンロードするコピーと、ゲームに付属する sl.deepdvc.dll です。DLSS、フレーム生成、Reflex は引き続き使えるはずですが、ゲーム内の RTX Dynamic Vibrance は使えなくなります。「Windows のエラー」にこのプラグインでゲームがクラッシュした記録があるときにも役立ちます。NVIDIA の更新に不具合があると、この効果を使わないゲームでもクラッシュすることがあるためです。設定後はゲームを再起動してください。Steam のファイルの整合性確認を行うと、ゲームフォルダ内のブロックした .dll が再ダウンロードされることがありますが、「すべてブロック」と自動実行が再びブロックします。ゲームにエラーが出る、または起動しないときは、チェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.amdOverlay",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "AMD overlay",
+      "ja": "AMD オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockAmdOverlayBlocksAmd",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block AMD overlay: blocks AMD's overlay hook (amdihk64.dll / amdihk32.dll) so it can't load into your games, the same way ZeroHook blocks NVIDIA's capture DLL. AMD Software keeps running with its tuning and per-game settings; its in-game overlay, metrics overlay and recording stop working. Restart Windows afterwards. On by default on a PC whose only AMD graphics is the one built into the CPU, next to an NVIDIA or Intel card, where your games run on that card. Not tested yet.",
+      "ja": "AMD オーバーレイをブロック：AMD のオーバーレイのフック（amdihk64.dll / amdihk32.dll）がゲームに読み込まれないようにします。ZeroHook が NVIDIA のキャプチャ DLL をブロックするのと同じ方法です。AMD Software のチューニングとゲームごとの設定は引き続き使えますが、ゲーム内オーバーレイ、メトリクスのオーバーレイ、録画は使えなくなります。設定後は Windows を再起動してください。AMD のグラフィックスが CPU 内蔵のものだけで、NVIDIA か Intel のグラフィックスカードがあり、ゲームがそのカードで動く PC では、既定でオンです。まだテストされていません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.amdSoftware",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "AMD Software",
+      "ja": "AMD Software",
+      "count": 1,
+      "status": "skip",
+      "note": "製品名・機能名なので訳さない"
+    },
+    {
+      "id": "main.blockAmdSoftwareAtStartup",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block AMD Software at startup: stops AMD Software (Adrenalin) starting with Windows, so its background programs (AMDRSServ.exe, amdow.exe) don't load AMD's overlay hook (amdihk64.dll) into your games. AMD's In-Game Overlay switch only hides the overlay. Also stops AMD Noise Suppression (microphone filter) starting with Windows and the CPU metrics task. Your graphics driver keeps working; AMD's metrics overlay, recording, Instant Replay and per-game controls work again once you open AMD Software yourself. If you undervolt or overclock your graphics card in AMD Software, leave this unticked: your tuning may not be applied at sign-in. Takes effect after a restart. On by default on a PC whose only AMD graphics is the one built into the CPU, next to an NVIDIA or Intel card, where your games run on that card. Not tested yet.",
+      "ja": "AMD Software の自動起動をブロック：AMD Software（Adrenalin）が Windows と一緒に起動するのを止め、バックグラウンドのプログラム（AMDRSServ.exe、amdow.exe）が AMD のオーバーレイのフック（amdihk64.dll）をゲームに読み込まないようにします。AMD の「ゲーム内オーバーレイ」のスイッチは、オーバーレイを隠すだけです。AMD Noise Suppression（マイクのフィルタ）の自動起動と、CPU メトリクスのタスクも止めます。グラフィックスドライバは引き続き動きます。AMD のメトリクスのオーバーレイ、録画、インスタントリプレイ、ゲームごとの設定は、AMD Software を自分で開けばまた使えます。AMD Software でグラフィックスカードの低電圧化やオーバークロックをしている場合は、チェックを付けないでください。サインイン時に設定が適用されないことがあります。再起動後に有効になります。AMD のグラフィックスが CPU 内蔵のものだけで、NVIDIA か Intel のグラフィックスカードがあり、ゲームがそのカードで動く PC では、既定でオンです。まだテストされていません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.amdExternalEvents",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "AMD External Events",
+      "ja": "AMD External Events",
+      "count": 1,
+      "status": "skip",
+      "note": "製品名・機能名なので訳さない"
+    },
+    {
+      "id": "main.blockAmdExternalEventsUtility",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block AMD External Events Utility: sets this service of AMD's display driver to Manual and stops it, with the client it starts in your account (atieclxx.exe), which reads your mouse input in the background. Shown only on a desktop whose only AMD graphics is the one built into the CPU, next to an NVIDIA or Intel card, while no screen is connected to the AMD graphics: your screens' FreeSync or G-SYNC is then run by that card. ZeroHook looks at your screens at every launch and sign-in, and sets the service back to Automatic as soon as one is connected to the AMD graphics, where FreeSync in borderless windowed games needs it. Never on laptops, handhelds or all-in-ones. Restart Windows afterwards. On by default where it's shown.",
+      "ja": "AMD External Events Utility をブロック：AMD のディスプレイドライバのこのサービスを手動に設定して停止します。あわせて、このサービスが利用者のアカウントで起動し、裏でマウスの入力を読み取るクライアント（atieclxx.exe）も止めます。AMD のグラフィックスが CPU 内蔵のものだけで、NVIDIA か Intel のグラフィックスカードがあるデスクトップ PC で、AMD のグラフィックスに画面がつながっていないときだけ表示されます。この場合、画面の FreeSync や G-SYNC はそのカードが処理します。ZeroHook は起動時とサインイン時に毎回画面を確認し、AMD のグラフィックスに画面がつながると、すぐにサービスを自動に戻します。ボーダーレスウィンドウのゲームで FreeSync を使うには、このサービスが必要なためです。ノート PC、携帯型ゲーム機、一体型 PC では表示されません。設定後は Windows を再起動してください。表示される PC では、既定でオンです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.bonjour",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Bonjour",
+      "ja": "Bonjour",
+      "count": 1,
+      "status": "skip",
+      "note": "製品名・機能名なので訳さない"
+    },
+    {
+      "id": "main.blockBonjourBlocksBonjourS",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Bonjour: blocks Bonjour's network name lookup add-on (mdnsNSP.dll). Apple's Bonjour has Windows load it into every program that looks up a network name, your games included. It only answers names that end in .local, so it costs games nothing; tick this if you want it out of them anyway. iTunes, iCloud and Bonjour printing keep working, because they talk to the Bonjour service directly, and other programs look up .local names with Windows' own resolver. Restart your games afterwards. Shown only on PCs with Bonjour.",
+      "ja": "Bonjour をブロック：Bonjour のネットワーク名を調べるアドオン（mdnsNSP.dll）をブロックします。Apple の Bonjour は、ネットワーク名を調べるすべてのプログラムに、ゲームも含めて、これを Windows に読み込ませます。応答するのは .local で終わる名前だけなので、ゲームの負荷にはなりません。それでもゲームに読み込ませたくない場合に、チェックを付けてください。iTunes、iCloud、Bonjour 印刷は Bonjour のサービスと直接通信するので、引き続き使えます。ほかのプログラムは、Windows 自身の機能で .local の名前を調べます。設定後はゲームを再起動してください。Bonjour がある PC にだけ表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.officePush",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Office push",
+      "ja": "Office のプッシュ通知",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.blockOfficeBackgroundPushTurns",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Office background push: turns off Microsoft Office's Office Background Push Maintenance scheduled task (opushutil.exe), which runs at sign-in and daily to keep Office's push notification channel active. Word, Excel and PowerPoint keep working; Office and Outlook desktop push notifications (such as live document comments or alerts) may stop until you untick this. Shown only on PCs with Microsoft Office. Off by default.",
+      "ja": "Office のバックグラウンドプッシュをブロック：Microsoft Office のタスク「Office Background Push Maintenance」（opushutil.exe）をオフにします。これは、サインイン時と毎日、Office のプッシュ通知の接続を保つために動きます。Word、Excel、PowerPoint は引き続き使えます。Office と Outlook のデスクトップのプッシュ通知（文書へのリアルタイムのコメントやアラートなど）は、チェックを外すまで止まることがあります。Microsoft Office がある PC にだけ表示されます。既定ではオフです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.more",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "More:",
+      "ja": "その他：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.rgbProtectorOff",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "RGB protector: Off",
+      "ja": "RGB プロテクタ：Off",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.experimentalKeepsYourRgbLighting",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Experimental. Keeps your RGB lighting while your RGB apps stay blocked: about a minute after you sign in, Auto-Run starts your RGB apps (MSI Mystic Light, SignalRGB, Corsair iCUE, ASUS Armoury Crate / Aura, OpenRGB, Gigabyte RGB Fusion / Control Center), lets them set your lighting, then closes them again. Click to turn it on, choose apps and test it.",
+      "ja": "実験的な機能です。RGB アプリをブロックしたまま、RGB の光り方を保ちます。サインインの約 1 分後に、自動実行が RGB アプリ（MSI Mystic Light、SignalRGB、Corsair iCUE、ASUS Armoury Crate / Aura、OpenRGB、Gigabyte RGB Fusion / Control Center）を起動し、光り方を設定させてから、再び閉じます。クリックすると、オンにする、アプリを選ぶ、テストする、の操作ができます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.windowsTweaksOff",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Windows tweaks: Off",
+      "ja": "Windows の調整：Off",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.optionalReversibleWindowsTweaksAll",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Optional, reversible Windows tweaks (all off by default): Fault Tolerant Heap (FTH) off, Sleep Study diagnostics off, MMCSS CPU reserve (20% -> 10%), Windows Dynamic Lighting off, network adapter (NIC) power-saving off, USB Selective Suspend &amp; USB 3 LPM off (AC, desktops), PCIe ASPM off (AC, desktops), Windows Fast Startup off, File Explorer preloading off (Win11), Win32 Long Paths enabled, Taskbar 'End task' button (Win11 23H2+), Startup app delay off (SSDs), Snipping Tool background running off (Win11), Communications audio ducking off, and SysMain off (SSDs only, mostly 8-16 GB RAM). Click to view explanations and choose any you want.",
+      "ja": "元に戻せる、任意の Windows の調整です（既定ではすべてオフ）。フォールトトレラントヒープ（FTH）オフ、Sleep Study の診断オフ、MMCSS の CPU 予約（20% → 10%）、Windows の動的ライティングオフ、ネットワークアダプタ（NIC）の省電力オフ、USB のセレクティブサスペンドと USB 3 LPM オフ（AC 電源、デスクトップ）、PCIe ASPM オフ（AC 電源、デスクトップ）、Windows の高速スタートアップオフ、エクスプローラーの事前読み込みオフ（Win11）、Win32 の長いパスを有効化、タスクバーの「タスクを終了する」ボタン（Win11 23H2 以降）、スタートアップ アプリの遅延オフ（SSD）、Snipping Tool のバックグラウンド動作オフ（Win11）、通話時の音量の自動調整オフ、SysMain オフ（SSD のみ。主にメモリ 8～16 GB の PC 向け）。クリックすると、説明を見て選べます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.gameModeList",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Game Mode list",
+      "ja": "ゲームモード一覧",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.windowsTurnsGameModeOn",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Windows turns Game Mode on only for the games on its own list. This window shows which of your games are on it and adds the ones that aren't, one at a time or all at once, the same way as 'Remember this is a game' in Game Bar. Remove takes a game off again. Game Mode's own switch in Windows Settings isn't changed. Worth it most on a Ryzen 9 with two CCDs (7900X3D, 7950X3D, 9900X, 9950X, 9900X3D, 9950X3D, 9950X3D2, 7945HX3D), where AMD's driver keeps a game on one CCD only in Game Mode. On other CPUs the gain is small. Add games only, not tools or launchers.",
+      "ja": "Windows は、自身の一覧にあるゲームでだけゲームモードをオンにします。このウィンドウでは、どのゲームが一覧にあるかを確認し、ないものを 1 つずつ、またはまとめて追加できます。Game Bar の「これをゲームとして記憶する」と同じ方法です。「削除」で一覧から外せます。Windows の設定のゲームモードのスイッチは変わりません。効果が大きいのは、CCD が 2 つある Ryzen 9（7900X3D、7950X3D、9900X、9950X、9900X3D、9950X3D、9950X3D2、7945HX3D）です。これらでは、AMD のドライバがゲームモードのときだけゲームを 1 つの CCD に留めます。ほかの CPU では効果はわずかです。追加するのはゲームだけにして、ツールやランチャは追加しないでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.gameLaunchersOff",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Game launchers: Off",
+      "ja": "ゲームランチャ：Off",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.chooseWhichGameLaunchersSteam",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose which game launchers (Steam, EA app, Epic, GOG Galaxy, Ubisoft Connect, Riot Client, Battle.net, Rockstar, Xbox app, Playnite, Discord) may not start with Windows. Games still open their launcher when you start them. With Auto-Run on, Steam, Epic, GOG Galaxy, EA app, Ubisoft Connect and Discord overlay and Vulkan layer blocks are still re-applied 20 seconds after they start.",
+      "ja": "Windows と一緒に起動させないゲームランチャを選びます（Steam、EA app、Epic、GOG Galaxy、Ubisoft Connect、Riot Client、Battle.net、Rockstar、Xbox app、Playnite、Discord）。ゲームを起動すれば、ランチャは引き続き開きます。自動実行がオンなら、Steam、Epic、GOG Galaxy、EA app、Ubisoft Connect、Discord のオーバーレイと Vulkan レイヤのブロックは、これらが起動した 20 秒後に引き続き再適用されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.controllers",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Controllers",
+      "ja": "コントローラ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.checkConnectedGameControllersVerify",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Check connected game controllers, verify Windows controller services (XboxGipSvc and GameInput, which ZeroHook never touches), toggle Steam overlay / Steam Input support or DualSense software with one click, and troubleshoot USB dock or 2.4 GHz dongle disconnects.",
+      "ja": "接続中のゲームコントローラを確認します。Windows のコントローラ用サービス（XboxGipSvc と GameInput。ZeroHook は変更しません）の確認、Steam オーバーレイ / Steam 入力や DualSense 用ソフトの切り替え（1 クリック）、USB ドックや 2.4 GHz ドングルの切断の原因調査ができます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.ocUvGpuTools",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "OC / UV &amp; GPU tools",
+      "ja": "OC / UV と GPU ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.manageGpuCpuOverclockingUndervolting",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Manage GPU/CPU overclocking, undervolting and monitoring tools: MSI Afterburner Power percent fix and opt-in sign-in auto-close, ASUS GPU Tweak III, EVGA Precision X1 and NV-UV Play opt-in sign-in auto-close, mVolt+, Silicon Tuner, Ryzen Master, Intel XTU, FanControl, ThrottleStop and HWiNFO.",
+      "ja": "GPU / CPU のオーバークロック、低電圧化、監視のツールを管理します。MSI Afterburner の Power percent の修正とサインイン時の自動終了（任意）、ASUS GPU Tweak III、EVGA Precision X1、NV-UV Play のサインイン時の自動終了（任意）、mVolt+、Silicon Tuner、Ryzen Master、Intel XTU、FanControl、ThrottleStop、HWiNFO に対応しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.runningApps0",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Running apps (0)",
+      "ja": "実行中のアプリ (0)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.watchedAppsCurrentlyOpenLaunchers",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Watched apps currently open (launchers, overlays, RGB, GPU tuning tools, hardware monitors) with tips. ZeroHook never closes open apps on its own.",
+      "ja": "監視対象のうち、今開いているアプリ（ランチャ、オーバーレイ、RGB、GPU 調整ツール、ハードウェアモニタ）とヒントを表示します。ZeroHook が、開いているアプリを勝手に閉じることはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.overlayStatus",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Overlay status",
+      "ja": "オーバーレイの状態",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.seeWhichOverlayDllsWere",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "See which overlay DLLs were found, blocked or not found for each app, and Xbox Game Bar's state: recording, running in the background and running now",
+      "ja": "アプリごとに、オーバーレイの DLL が見つかったか、ブロック済みか、見つからなかったかを表示します。Xbox Game Bar の状態（録画、バックグラウンド動作、現在実行中か）も確認できます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.autoRun",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Auto-Run: ?",
+      "ja": "自動実行：?",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.turnTheZerohookAutoblockScheduled",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Turn the ZeroHook_AutoBlock scheduled task on or off (it re-applies your blocks 60 s after each sign-in)",
+      "ja": "スケジュールされたタスク ZeroHook_AutoBlock をオンまたはオフにします（サインインのたびに 60 秒後にブロックを再適用します）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.activityScanLogAllApps",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "ACTIVITY &amp; SCAN LOG - ALL APPS &amp; ITEMS",
+      "ja": "",
+      "count": 1,
+      "status": "skip",
+      "note": "起動後にコードが上書きする。コード側の見出しはバグ報告の題名にも使われるため、フェーズ3で検討する"
+    },
+    {
+      "id": "main.filterItemsByKeywordE",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Filter items by keyword (e.g. copilot, steam, xbox, nv, widgets)",
+      "ja": "キーワードで項目を絞り込みます（例：copilot、steam、xbox、nv、widgets）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.searchItems",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Search items...",
+      "ja": "項目を検索…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.appFilter",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "App filter",
+      "ja": "アプリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.fullRescan",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Full Rescan",
+      "ja": "すべて再スキャン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.reScanInstalledStoreGames",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Re-scan installed store games, DLLs, services, startup entries, and running processes",
+      "ja": "インストール済みのストアゲーム、DLL、サービス、スタートアップの項目、実行中のプロセスを再スキャンします",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.resetView",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Reset View",
+      "ja": "表示をリセット",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.resetSearchCategoryAndApp",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Reset search, category and app filters back to All, and collapse fully blocked apps again",
+      "ja": "検索、カテゴリ、アプリの絞り込みを「すべて」に戻し、すべてブロック済みのアプリを再び折りたたみます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.targetProcess",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Target process",
+      "ja": "対象のプロセス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.pickGameWindow3s",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Pick game window (3s)",
+      "ja": "ゲーム画面を選ぶ（3 秒）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.clickThenSwitchToYour",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Click, then switch to your game within 3 seconds: the window in front becomes the target.",
+      "ja": "クリックしてから 3 秒以内にゲームに切り替えてください。手前にあるウィンドウが対象になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.reloadProcesses",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Reload Processes",
+      "ja": "プロセスを再読み込み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.reloadTheListOfPrograms",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Reload the list of programs that have a window",
+      "ja": "ウィンドウを持つプログラムの一覧を再読み込みします",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.startWatching",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Start watching",
+      "ja": "監視を開始",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.keepCheckingTheTargetWhile",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Keep checking the target while you play: DLLs that load or unload are listed under WHILE WATCHING, with the time. The Game Mode card then also shows whether Windows turns Game Mode on while the game is in front. Click again to stop.",
+      "ja": "プレイ中、対象を確認し続けます。読み込まれた、または解放された DLL を、時刻とともに WHILE WATCHING の下に表示します。ゲームが手前にある間に Windows がゲームモードをオンにしているかも、「ゲームモード」のカードに表示されます。もう一度クリックすると停止します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.scanOnce",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Scan once",
+      "ja": "1 回スキャン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.checkOnceWhichDllsThe",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Check once which DLLs the target has loaded",
+      "ja": "対象が読み込んでいる DLL を 1 回だけ確認します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.emptyTheHookLogBelow",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Empty the hook log below",
+      "ja": "下のフックのログを消去します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.clearHookLog",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Clear Hook Log",
+      "ja": "フックのログを消去",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.copySummary",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Copy summary",
+      "ja": "概要をコピー",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.copyACleanMaskedSummary",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Copy a clean masked summary (game, graphics API, DLSS/FSR/Reflex, Game Mode, FTH, active hooks) to the clipboard",
+      "ja": "個人情報を隠した概要（ゲーム、グラフィックス API、DLSS/FSR/Reflex、ゲームモード、FTH、有効なフック）をクリップボードにコピーします",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.defenderExclude",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Defender Exclude...",
+      "ja": "Defender から除外…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.addTheSelectedGameS",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Add the selected game's folder or executable to Windows Defender exclusions",
+      "ja": "選んだゲームのフォルダまたは実行ファイルを、Windows Defender の除外に追加します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.autoAttachToGames",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Auto-attach to games",
+      "ja": "ゲームを自動で監視",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.startWatchingAutomaticallyWhenA",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Start watching automatically when a game from a detected store folder (Steam, Epic, GOG, EA, Ubisoft, Battle.net, Rockstar, Xbox) opens its window",
+      "ja": "検出したストア（Steam、Epic、GOG、EA、Ubisoft、Battle.net、Rockstar、Xbox）のフォルダにあるゲームがウィンドウを開いたら、自動で監視を始めます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.interval",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Interval",
+      "ja": "間隔",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.idleChooseAGameOr",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "IDLE - Choose a game, or click Pick game window (3s)",
+      "ja": "待機中 - ゲームを選ぶか「ゲーム画面を選ぶ（3 秒）」をクリック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.overlaysModsAndOtherDlls",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Overlays, mods and other DLLs from outside the game or program. Its own components are not counted.",
+      "ja": "ゲームやプログラムの外から読み込まれた、オーバーレイや MOD などの DLL です。本体の部品は数えません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.outsideHooksLoaded",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "OUTSIDE HOOKS LOADED",
+      "ja": "外部から読み込まれたフック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.everyDllLoadedInThe",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Every DLL loaded in the process, including Windows' own. A big number is normal.",
+      "ja": "プロセスに読み込まれているすべての DLL です。Windows 自身のものも含みます。数が大きくても正常です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.dllsLoaded",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "DLLS LOADED",
+      "ja": "読み込まれた DLL",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.xboxGameBarSRecord",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Xbox Game Bar's 'Record what happened': Windows keeps recording the last minutes of gameplay in the background, which costs some performance. Off is best for gaming. Block Overlay Hooks Only turns it off by turning off Game Bar's capture, so this shows OFF even while the 'Record what happened' setting itself is still on.",
+      "ja": "Xbox Game Bar の「発生した内容を記録する」：Windows が直前数分間のプレイを裏で録画し続けるため、性能が少し落ちます。ゲームではオフが最適です。「オーバーレイのフックだけブロック」は Game Bar のキャプチャをオフにして、これを止めます。そのため、「発生した内容を記録する」の設定自体がオンでも、ここには OFF と表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.windowsBackgroundRecording",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "WINDOWS BACKGROUND RECORDING",
+      "ja": "Windows のバックグラウンド録画",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.whetherWindowsTurnsGameMode",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Whether Windows turns Game Mode on for this program. ON THE LIST and NOT ON THE LIST say where it stands on Windows' own list of games: only programs on that list get Game Mode. ON means Windows was in Game Mode with the game in front, with the time ZeroHook last saw it. Windows turns Game Mode on only while the game is the window in front, so ZeroHook can see it only while Start watching runs and you are in the game, or at the moment Pick game window takes the window. The [GAME MODE] line in the log says more, with [Add] for a program that isn't on the list.",
+      "ja": "このプログラムで Windows がゲームモードをオンにするかどうかです。ON THE LIST と NOT ON THE LIST は、Windows 自身のゲームの一覧にあるかどうかを表します。ゲームモードになるのは、この一覧にあるプログラムだけです。ON は、ゲームが手前にあるときに Windows がゲームモードだったことを表し、ZeroHook が最後に確認した時刻も表示します。Windows がゲームモードをオンにするのは、ゲームが手前のウィンドウである間だけです。そのため ZeroHook が確認できるのは、「監視を開始」で監視しながらゲームをしている間か、「ゲーム画面を選ぶ」でウィンドウを取得した瞬間だけです。ログの [GAME MODE] の行に詳しい内容が表示され、一覧にないプログラムには [Add] が付きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.gameMode",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "GAME MODE",
+      "ja": "ゲームモード",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.excludingAGameCanImprove",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Excluding a game can improve its frame pacing and 1% lows. For security, exclude only the games you play now and remove the rest: Defender doesn't check an excluded folder, mods and downloads included.",
+      "ja": "ゲームを除外すると、フレームの安定性と 1% lows が改善することがあります。安全のため、除外するのは今遊んでいるゲームだけにして、ほかは除外をやめてください。除外したフォルダは、MOD やダウンロードしたファイルも含めて、Defender が検査しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.excludingBothAGameS",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Excluding both a game's folder and its .exe covers the most: the .exe adds what the game opens outside its folder while it runs, such as shader caches and DLSS files the NVIDIA driver keeps elsewhere.",
+      "ja": "ゲームのフォルダと .exe の両方を除外すると、最も広い範囲に効きます。.exe を除外すると、シェーダキャッシュや、NVIDIA ドライバが別の場所に置く DLSS のファイルなど、実行中のゲームがフォルダの外で開くものも対象になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.whetherWindowsDefenderIsProtecting",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Whether Windows Defender is protecting this PC, and whether its exclusions can be changed here.",
+      "ja": "Windows Defender がこの PC を保護しているか、ここで除外を変更できるかを表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.windowsDefenderStatus",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "WINDOWS DEFENDER STATUS",
+      "ja": "Windows Defender の状態",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.loading",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "LOADING...",
+      "ja": "読み込み中…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.checkingWindowsDefender",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Checking Windows Defender...",
+      "ja": "Windows Defender を確認しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.foldersAndSingleFilesThat",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Folders and single files that Windows Defender doesn't scan.",
+      "ja": "Windows Defender がスキャンしないフォルダとファイルです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.excludedFoldersFiles",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "EXCLUDED FOLDERS &amp; FILES",
+      "ja": "除外したフォルダとファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.foldersAndFilesDefenderDoesn",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Folders and files Defender doesn't scan",
+      "ja": "Defender がスキャンしないフォルダとファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.gameExecutablesExcludedAsProcesses",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Game executables excluded as processes: Defender doesn't scan the files such a game opens while it runs, such as shader caches.",
+      "ja": "プロセスとして除外したゲームの実行ファイルです。そのゲームが実行中に開くファイル（シェーダキャッシュなど）を、Defender はスキャンしません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.excludedExecutablesProcess",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "EXCLUDED EXECUTABLES (PROCESS)",
+      "ja": "除外した実行ファイル（プロセス）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.excludedAsProcesses",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Excluded as processes",
+      "ja": "プロセスとして除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.addFolder",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "+ Add Folder...",
+      "ja": "+ フォルダを追加…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.chooseAnyGameFolderOr",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose any game folder or game library folder that Windows Defender should stop scanning",
+      "ja": "Windows Defender のスキャンから外す、ゲームまたはゲームライブラリのフォルダを選びます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.addExecutableExe",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "+ Add Executable (.exe)...",
+      "ja": "+ 実行ファイル (.exe) を追加…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.chooseOneOrMoreGame",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose one or more game .exe files to exclude in Windows Defender",
+      "ja": "Windows Defender から除外するゲームの .exe ファイルを選びます（複数可）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.pickRunningGame",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "+ Pick Running Game...",
+      "ja": "+ 実行中のゲームを選ぶ…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.chooseAGameThatIs",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose a game that is running now and exclude its folder, its executable, or both",
+      "ja": "今実行中のゲームを選び、フォルダ、実行ファイル、またはその両方を除外します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.refresh",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Refresh",
+      "ja": "再読み込み",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.readWindowsDefenderSExclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Read Windows Defender's exclusions and the detected games again",
+      "ja": "Windows Defender の除外と、検出したゲームを読み込み直します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.removeZerohookExclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Remove ZeroHook Exclusions",
+      "ja": "ZeroHook の除外を削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.removesEveryWindowsDefenderExclusion",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Removes every Windows Defender exclusion that was added through ZeroHook. Exclusions you added yourself are left alone.",
+      "ja": "ZeroHook で追加した Windows Defender の除外をすべて削除します。自分で追加した除外はそのまま残ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.cleanUpUninstalled",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Clean up uninstalled",
+      "ja": "アンインストール済みを整理",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.findAndRemoveZerohookDefender",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Find and remove ZeroHook Defender exclusions whose game folder or executable no longer exists on disk",
+      "ja": "ZeroHook が追加した Defender の除外のうち、ゲームのフォルダや実行ファイルがディスク上にもうないものを探して削除します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.removeSelected",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Remove Selected...",
+      "ja": "選んで削除…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.chooseWhichWindowsDefenderExclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose which Windows Defender exclusions to remove",
+      "ja": "削除する Windows Defender の除外を選びます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.alsoExcludeTheExeFile",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Also exclude the .exe file itself",
+      "ja": ".exe ファイル自体も除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.excludingAGameExecutableMakes",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Excluding a game executable makes Defender skip the files the game opens while it runs, but not the .exe file itself. With this ticked, the .exe file is excluded too, unless its folder already is.",
+      "ja": "ゲームの実行ファイルを除外すると、Defender はそのゲームが実行中に開くファイルをスキャンしなくなりますが、.exe ファイル自体はスキャンします。これにチェックを付けると、フォルダがすでに除外されている場合を除き、.exe ファイルも除外します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.restoreEverythingAlsoRemovesThe",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Restore Everything also removes the exclusions ZeroHook added",
+      "ja": "「すべて元に戻す」で ZeroHook が追加した除外も削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.whenTickedRestoreEverythingOn",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "When ticked, Restore Everything on the first tab also removes the Windows Defender exclusions that were added through ZeroHook. Exclusions you added yourself are never removed.",
+      "ja": "チェックを付けると、最初のタブの「すべて元に戻す」で、ZeroHook が追加した Windows Defender の除外も削除します。自分で追加した除外は削除しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.excludingAFolderAlsoExcludes",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Excluding a folder also excludes its game executables",
+      "ja": "フォルダを除外するとき、ゲームの実行ファイルも除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.onByDefaultWhileTicked",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "On by default. While ticked, + Exclude Folder on a library, Exclude All Libraries and + Folder on a game also exclude every .exe of each detected game in that folder, the files the game's Executables window lists, so separate DirectX 11, DirectX 12 or Vulkan versions and launchers are covered too. Defender then also doesn't scan what those games open while they run. Removing such a folder's exclusion also removes the .exe exclusions ZeroHook added for the games in it. + Add Folder... still adds only the folder.",
+      "ja": "既定ではオンです。チェックを付けている間は、ライブラリの「+ Exclude Folder」、「Exclude All Libraries」、ゲームの「+ Folder」で、そのフォルダにある検出済みのゲームの .exe（ゲームの Executables ウィンドウに表示されるファイル）もすべて除外します。DirectX 11、DirectX 12、Vulkan で .exe が分かれている場合やランチャも対象になります。それらのゲームが実行中に開くファイルも、Defender はスキャンしなくなります。フォルダの除外を削除すると、その中のゲームについて ZeroHook が追加した .exe の除外も削除します。「+ フォルダを追加…」では、これまでどおりフォルダだけを追加します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.dismiss",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Dismiss",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.rescanGames",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Rescan Games",
+      "ja": "ゲームを再スキャン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.lookForInstalledSteamEpic",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Look for installed Steam, Epic, GOG, EA, Ubisoft, Battle.net, Rockstar and Xbox games again",
+      "ja": "インストール済みの Steam、Epic、GOG、EA、Ubisoft、Battle.net、Rockstar、Xbox のゲームを探し直します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.detectedGamesLibraries",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "DETECTED GAMES &amp; LIBRARIES",
+      "ja": "検出したゲームとライブラリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.searchDetectedGamesOrLibraries",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Search detected games or libraries...",
+      "ja": "検出したゲームやライブラリを検索…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.activeWindowsDefenderExclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "ACTIVE WINDOWS DEFENDER EXCLUSIONS",
+      "ja": "有効な Windows Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.filterActiveExclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Filter active exclusions...",
+      "ja": "有効な除外を絞り込む…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.pcHealthCheck",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "PC Health Check",
+      "ja": "PC の健全性チェック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.dpcLatencyCheck",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "DPC &amp; Latency Check",
+      "ja": "DPC と遅延のチェック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.msiModeInterrupts",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "MSI Mode &amp; Interrupts",
+      "ja": "MSI モードと割り込み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.readOnlyHardwareOsChecks",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Read-only hardware &amp; OS checks - ZeroHook changes nothing here",
+      "ja": "ハードウェアと OS を読み取って確認するだけです。ZeroHook は何も変更しません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.openPcDiagnosticsToRun",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Open PC Diagnostics to run check...",
+      "ja": "「PC 診断」を開くとチェックを実行します…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.checksRamSpeedXmpExpo",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Checks RAM speed (XMP/EXPO), monitor Hz, ReBAR, HAGS, GPU &amp; NVMe PCIe links, Windowed/VRR, Game Mode, Power Plan, Core isolation, FTH, WerSvc, Page file and Drive health.",
+      "ja": "メモリの速度（XMP/EXPO）、モニタの Hz、ReBAR、HAGS、GPU と NVMe の PCIe 接続、ウィンドウ表示 / VRR、ゲームモード、電源プラン、コア分離、FTH、WerSvc、ページファイル、ドライブの健全性を確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.startCheck",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Start check",
+      "ja": "チェックを開始",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.duration",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Duration:",
+      "ja": "時間：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.copyReport",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Copy report",
+      "ja": "レポートをコピー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.saveReportTxt",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Save report (.txt)...",
+      "ja": "レポートを保存 (.txt)…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.clear",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Clear",
+      "ja": "クリア",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.clearTheCurrentLatencyReport",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Clear the current latency report and reset the summary cards",
+      "ja": "今の遅延のレポートを消去し、概要のカードをリセットします",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.readyLeaveYourPcIdle",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Ready. Leave your PC idle (hands off mouse/keyboard) for a clean baseline.",
+      "ja": "準備ができました。正確な基準を測るため、マウスやキーボードに触れず、PC を放置してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.saveAsBaseline",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Save as baseline",
+      "ja": "基準として保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.saveThisRunAsYour",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Save this run as your baseline so future runs show a side-by-side comparison (for example before and after a GPU driver update)",
+      "ja": "今回の結果を基準として保存し、以後の結果と並べて比較できるようにします（例：GPU ドライバの更新の前後）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.clearBaseline",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Clear baseline",
+      "ja": "基準を消去",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.removeTheSavedDpcBaseline",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Remove the saved DPC baseline",
+      "ja": "保存した DPC の基準を削除します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.baselineNoneSavedRunA",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Baseline: none saved (run a check, then click 'Save as baseline' before changing drivers)",
+      "ja": "基準：未保存（ドライバを変更する前に、チェックを実行して「基準として保存」をクリックしてください）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.timerJitter99Worst",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "TIMER JITTER (99% / WORST)",
+      "ja": "タイマの揺らぎ（99% / 最悪）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.worstDriverDpcIsr",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "WORST DRIVER DPC / ISR",
+      "ja": "最も遅いドライバの DPC / ISR",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.busiestCpuInterrupts",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "BUSIEST CPU (INTERRUPTS)",
+      "ja": "最も忙しい CPU（割り込み）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.clickStartCheckToMeasure",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Click 'Start check' to measure timer wake-up latency, per-CPU interrupt/DPC balance,&#13;&#10;and per-driver DPC/ISR times using Windows' built-in kernel trace (no third-party driver).&#13;&#10;&#13;&#10;How to test:&#13;&#10;  - Leave your PC idle (hands off mouse/keyboard) for a clean baseline.&#13;&#10;  - Hunting an in-game stutter? Run a second check while the game is running.&#13;&#10;&#13;&#10;Microsoft driver guidelines:&#13;&#10;  - A single DPC should stay under 100 us (0.1 ms)&#13;&#10;  - A single ISR should stay under 25 us&#13;&#10;&#13;&#10;Tip:&#13;&#10;  - After you're done, click 'Copy report' and paste it into any AI for a plain-English&#13;&#10;    explanation of any spiking drivers and what to try.",
+      "ja": "「チェックを開始」をクリックすると、タイマの復帰の遅延、CPU ごとの割り込みと DPC の偏り、&#13;&#10;ドライバごとの DPC/ISR の時間を、Windows 標準のカーネルトレースで測定します（他社製のドライバは使いません）。&#13;&#10;&#13;&#10;測定のしかた：&#13;&#10;  - 正確な基準を測るには、マウスやキーボードに触れず、PC を放置してください。&#13;&#10;  - ゲーム中のカクつきを調べるには、ゲームの実行中に 2 回目のチェックを行ってください。&#13;&#10;&#13;&#10;Microsoft のドライバの目安：&#13;&#10;  - 1 回の DPC は 100 us（0.1 ms）未満&#13;&#10;  - 1 回の ISR は 25 us 未満&#13;&#10;&#13;&#10;ヒント：&#13;&#10;  - 終わったら「レポートをコピー」をクリックして AI に貼り付けると、時間のかかっているドライバと&#13;&#10;    試すべき対策を、分かりやすく説明してもらえます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.readingPciDevices",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Reading PCI devices...",
+      "ja": "PCI デバイスを読み取っています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.pciGpuNetworkStorageUsb",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "PCI GPU, network, storage, USB and audio controllers: Message-Signaled Interrupts (MSI) vs legacy shared line IRQs and CPU affinity policy.",
+      "ja": "PCI の GPU、ネットワーク、ストレージ、USB、オーディオの各コントローラについて、MSI（Message-Signaled Interrupts）か従来の共有ライン IRQ か、また CPU アフィニティのポリシーを表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.crashesFreezesAndDriverErrors",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Crashes, freezes and driver errors",
+      "ja": "クラッシュ、フリーズ、ドライバのエラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.readingWindowsEventViewer",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Reading Windows Event Viewer...",
+      "ja": "Windows のイベント ビューアーを読み取っています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.copyAll",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Copy All",
+      "ja": "すべてコピー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.openEventViewer",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Open Event Viewer",
+      "ja": "イベント ビューアーを開く",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.readFromWindowsEventViewer",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Read from Windows Event Viewer. ZeroHook only reads these logs; it never clears or changes them.",
+      "ja": "Windows のイベント ビューアーから読み取ります。ZeroHook はログを読むだけで、消去や変更はしません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.zerohook",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "ZeroHook",
+      "ja": "",
+      "count": 2,
+      "status": "skip",
+      "note": "アプリ名"
+    },
+    {
+      "id": "code.debugOnDebuglog",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DebugModeButton",
+      "en": "Debug: ON (-DebugLog)",
+      "ja": "デバッグ：ON (-DebugLog)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.debugOnUntilTostringHh",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DebugModeButton",
+      "en": "Debug: ON until $($Script:DebugExpiresUtc.ToLocalTime().ToString('HH:mm'))",
+      "ja": "デバッグ：$($Script:DebugExpiresUtc.ToLocalTime().ToString('HH:mm')) まで ON",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.detailedLoggingIsOnFor",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DebugModeButton",
+      "en": "Detailed logging is on for this session, new sessions and the Auto-Run task. Click to switch it off.",
+      "ja": "このセッション、次回以降のセッション、自動実行のタスクで、詳しいログを記録しています。クリックするとオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.debugMode",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DebugModeButton",
+      "en": "Debug Mode",
+      "ja": "デバッグモード",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.turnOnDetailedLoggingFor",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DebugModeButton",
+      "en": "Turn on detailed logging for $DebugModeHours hours (also used by the Auto-Run task). No restart needed.",
+      "ja": "詳しいログの記録を $DebugModeHours 時間オンにします（自動実行のタスクにも適用）。再起動は不要です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.autoRunOn",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "Auto-Run: ON",
+      "ja": "自動実行：ON",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.theOverlayHooksAreBlocked",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "The overlay hooks are blocked again 60 s after each sign-in (this Windows account's ZeroHook_AutoBlock scheduled task). Your last Block was Block Overlay Hooks Only, so services, startup apps and tasks are left alone; Block Everything makes it re-apply everything. Click to turn it off.",
+      "ja": "オーバーレイのフックを、サインインのたびに 60 秒後に再びブロックします（この Windows アカウントのタスク ZeroHook_AutoBlock）。最後に使ったのが「オーバーレイのフックだけブロック」なので、サービス、スタートアップ アプリ、タスクは変更しません。「すべてブロック」を使うと、すべてを再適用するようになります。クリックするとオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.itemIs",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "item is",
+      "ja": "項目",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.itemsAre",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "items are",
+      "ja": "項目",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.onlyYourArselcountSelectedArselword",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "Only your $arSelCount selected $arSelWord re-applied 60 s after each sign-in (this Windows account's ZeroHook_AutoBlock scheduled task). Unselected items are left alone; Block Selected... and Restore Selected... update this list automatically, and Block Everything switches back to everything. Click to turn it off.",
+      "ja": "サインインのたびに 60 秒後に、選んだ $arSelCount 個の $arSelWord だけを再適用します（この Windows アカウントのタスク ZeroHook_AutoBlock）。選んでいない項目は変更しません。「選んでブロック…」と「選んで元に戻す…」を使うと、この一覧も自動で更新されます。「すべてブロック」を使うと、すべてを再適用する設定に戻ります。クリックするとオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.yourBlocksAreReApplied",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "Your blocks are re-applied 60 s after each sign-in (this Windows account's ZeroHook_AutoBlock scheduled task). Click to turn it off.",
+      "ja": "サインインのたびに 60 秒後に、ブロックを再適用します（この Windows アカウントのタスク ZeroHook_AutoBlock）。クリックするとオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.autoRunOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "Auto-Run: OFF",
+      "ja": "自動実行：OFF",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.autoRunIsOffSo",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunToggleButton",
+      "en": "Auto-Run is off, so Steam and app updates can turn some blocks back on. Click to re-apply your blocks 60 s after each sign-in.",
+      "ja": "自動実行がオフなので、Steam やアプリの更新によって、一部のブロックが解除されることがあります。クリックすると、サインインのたびに 60 秒後にブロックを再適用するようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.gameMode",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-HookGameMode",
+      "en": "GAME MODE - $($view.Hint)",
+      "ja": "ゲームモード - $($view.Hint)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.gameMode2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-HookGameMode",
+      "en": "GAME MODE",
+      "ja": "ゲームモード",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.startWatching",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Start watching",
+      "ja": "監視を開始",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.checkForUpdates",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-PendingUpdateCheck",
+      "en": "Check for updates",
+      "ja": "更新を確認",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.checkingForUpdates",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Start-UpdateCheck",
+      "en": "Checking for updates...",
+      "ja": "更新を確認中…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.checkForUpdates2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Start-UpdateCheck",
+      "en": "Check for updates",
+      "ja": "更新を確認",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.checkForUpdates3",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "Check for updates",
+      "ja": "更新を確認",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.checkForUpdates4",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-StartupUpdateCheck",
+      "en": "Check for updates",
+      "ja": "更新を確認",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.youHaveTheLatestVersion",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "You have the latest version (checked $(Get-Date -Format 'HH:mm'))",
+      "ja": "最新バージョンです（$(Get-Date -Format 'HH:mm') に確認）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.updateAvailableVLabel",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "Update available: v$label",
+      "ja": "更新があります：v$label",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.updateAvailableVLabel2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Update available: v$label",
+      "ja": "更新があります：v$label",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.updateAvailableVLabeltext",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Update available: v$LabelText",
+      "ja": "更新があります：v$LabelText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.clickToSeeWhatS",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "Click to see what's new and install it",
+      "ja": "クリックすると、変更点を確認してインストールできます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.downloadingVLabel",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Downloading v$label...",
+      "ja": "v$label をダウンロード中…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.installingV",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Installing v$($State.Label)...",
+      "ja": "v$($State.Label) をインストール中…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.updatedToVAppdisplayversionJust",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-StartupUpdateCheck",
+      "en": "Updated to v$AppDisplayVersion just now",
+      "ja": "v$AppDisplayVersion に更新しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.readingWindowsEventViewer",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "Reading Windows Event Viewer...",
+      "ja": "Windows のイベント ビューアーを読み取っています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.copiedToClipboard",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Copied to clipboard.",
+      "ja": "クリップボードにコピーしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.couldNotCopy",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-WindowsErrorsTab",
+      "en": "Could not copy.",
+      "ja": "コピーできませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.checkingHardwareAndWindowsGaming",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-PcHealthCheckTab",
+      "en": "Checking hardware and Windows gaming settings...",
+      "ja": "ハードウェアと Windows のゲーム設定を確認しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.goodcntGoodWarncntWorthChecking",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-PcHealthCheckTab",
+      "en": "$goodCnt good   |   $warnCnt worth checking   |   $infoCnt info",
+      "ja": "良好 $goodCnt   |   要確認 $warnCnt   |   情報 $infoCnt",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.baselineSavedDrvSFuture",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DpcBaselineUi",
+      "en": "Baseline saved: $drv ($($base.Timestamp), $($base.Seconds)s) - future runs compare against it",
+      "ja": "基準を保存済み：$drv ($($base.Timestamp), $($base.Seconds)s) - 以後の結果をこれと比較します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.baselineNoneSavedRunA",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DpcBaselineUi",
+      "en": "Baseline: none saved (run a check, then click 'Save as baseline' before changing drivers)",
+      "ja": "基準：未保存（ドライバを変更する前に、チェックを実行して「基準として保存」をクリックしてください）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.startCheck",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-DpcLatencyCapture",
+      "en": "Start check",
+      "ja": "チェックを開始",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.readingPciDevices",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "Reading PCI devices...",
+      "ja": "PCI デバイスを読み取っています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.pciDevicesMsioncntUsingMsi",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "$($devs.Count) PCI devices   |   $msiOnCnt using MSI   |   $irqCnt using legacy Line IRQ",
+      "ja": "PCI デバイス $($devs.Count)   |   MSI 使用 $msiOnCnt   |   従来のライン IRQ 使用 $irqCnt",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.notSet",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-TaskStatus",
+      "en": "NOT SET",
+      "ja": "未設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.enabledTaskstatename",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-TaskStatus",
+      "en": "ENABLED ($taskStateName)",
+      "ja": "有効 ($taskStateName)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.ocUvGpuToolsOn",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "OC / UV & GPU tools: On",
+      "ja": "OC / UV と GPU ツール：On",
+      "count": 8,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.ocUvGpuTools",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "OC / UV & GPU tools",
+      "ja": "OC / UV と GPU ツール",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.ocUvGpuToolsOn2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OcGpuToolsButton",
+      "en": "OC / UV & GPU tools: On",
+      "ja": "OC / UV と GPU ツール：On",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.ocUvGpuTools2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OcGpuToolsButton",
+      "en": "OC / UV & GPU tools",
+      "ja": "OC / UV と GPU ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.noun",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "$($part.Total) $noun",
+      "ja": "$noun $($part.Total)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.ofNoun",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "$($part.Blocked) of $($part.Total) $noun",
+      "ja": "$noun $($part.Blocked) / $($part.Total)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.gameDvrStillOn",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "Game DVR still on",
+      "ja": "Game DVR は有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.nothingFound",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "NOTHING FOUND",
+      "ja": "見つかりませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.blockedTotalBlocked",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "$blocked / $total BLOCKED",
+      "ja": "$blocked / $total ブロック済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.blockedTotalBlockedStillonStill",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "$blocked / $total BLOCKED - $stillOn STILL ON",
+      "ja": "$blocked / $total ブロック済 - $stillOn 件は有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.keptKeptExclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "$Kept kept (Exclusions)",
+      "ja": "除外リストにより $Kept 件を残す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.noDllsDvrDvrtext",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "NO DLLS + DVR $dvrText",
+      "ja": "DLL なし + DVR $dvrText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.blockeddllsTotaldllsBlockedDvrDvrtext",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "$BlockedDlls / $TotalDlls BLOCKED + DVR $dvrText",
+      "ja": "$BlockedDlls / $TotalDlls ブロック済 + DVR $dvrText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.noneFound",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "NONE FOUND",
+      "ja": "なし",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.disabledlayersTotallayersOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "$DisabledLayers / $TotalLayers OFF",
+      "ja": "$DisabledLayers / $TotalLayers オフ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.manualsvcsTotalsvcsManual",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "$ManualSvcs / $TotalSvcs MANUAL",
+      "ja": "$ManualSvcs / $TotalSvcs 手動",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.enabled",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "ENABLED ($(Get-ScheduledTaskStateName $Task.State))",
+      "ja": "有効 ($(Get-ScheduledTaskStateName $Task.State))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.notSet2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "NOT SET",
+      "ja": "未設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.totaldisabledstartupTotalstartupOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "$TotalDisabledStartup / $TotalStartup OFF",
+      "ja": "$TotalDisabledStartup / $TotalStartup オフ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.noneSelected",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "NONE SELECTED",
+      "ja": "選択なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.polblockedPolcountedOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "$PolBlocked / $PolCounted OFF",
+      "ja": "$PolBlocked / $PolCounted オフ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.hook",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "hook",
+      "ja": "フック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.hooks",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "hooks",
+      "ja": "フック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.vulkanLayer",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "Vulkan layer",
+      "ja": "Vulkan レイヤ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.vulkanLayers",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "Vulkan layers",
+      "ja": "Vulkan レイヤ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.service",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "service",
+      "ja": "サービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.services",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "services",
+      "ja": "サービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.startupAppOrTask",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "startup app or task",
+      "ja": "スタートアップ アプリとタスク",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.startupAppsAndTasks",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "startup apps and tasks",
+      "ja": "スタートアップ アプリとタスク",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.windowsOrBrowserSetting",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "Windows or browser setting",
+      "ja": "Windows とブラウザの設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.windowsAndBrowserSettings",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "Windows and browser settings",
+      "ja": "Windows とブラウザの設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.runningAppsApps",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Set-RunningCardText",
+      "en": "Running apps ($apps)",
+      "ja": "実行中のアプリ ($apps)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.noWatchedAppsAreOpen",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Set-RunningCardText",
+      "en": "No watched apps are open right now. Click to check. ZeroHook never closes open apps on its own.",
+      "ja": "監視対象のアプリは、今は開いていません。クリックすると確認します。ZeroHook が、開いているアプリを勝手に閉じることはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.gameModeListNAdded",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-GameModeButton",
+      "en": "Game Mode list: $n added",
+      "ja": "ゲームモード一覧：$n 件追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.gameModeList",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-GameModeButton",
+      "en": "Game Mode list",
+      "ja": "ゲームモード一覧",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.gameLaunchersNOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-GameLaunchersButton",
+      "en": "Game launchers: $n off",
+      "ja": "ゲームランチャ：$n 件オフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.gameLaunchersOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-GameLaunchersButton",
+      "en": "Game launchers: Off",
+      "ja": "ゲームランチャ：Off",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.windowsTweaksNOn",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-WindowsTweaksButton",
+      "en": "Windows tweaks: $n on",
+      "ja": "Windows の調整：$n 件オン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.windowsTweaksOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-WindowsTweaksButton",
+      "en": "Windows tweaks: Off",
+      "ja": "Windows の調整：Off",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.rgbProtectorOnElseOff",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-RgbProtectorButton",
+      "en": "RGB protector: $(if ($on) { 'On' } else { 'Off' })",
+      "ja": "RGB プロテクタ：$(if ($on) { 'On' } else { 'Off' })",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.detectedGamesLibrariesLibrariesGames",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "DETECTED GAMES & LIBRARIES ($($shownLibs.Count) libraries, $($shownGames.Count) games)",
+      "ja": "検出したゲームとライブラリ（ライブラリ $($shownLibs.Count)、ゲーム $($shownGames.Count)）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.activeWindowsDefenderExclusionsUnavailable",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "ACTIVE WINDOWS DEFENDER EXCLUSIONS (UNAVAILABLE)",
+      "ja": "有効な Windows Defender の除外（利用不可）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.activeWindowsDefenderExclusionsOf",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderActivePanel",
+      "en": "ACTIVE WINDOWS DEFENDER EXCLUSIONS ($($shown.Count) of $($all.Count))",
+      "ja": "有効な Windows Defender の除外 ($($shown.Count) / $($all.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.excluded",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "$($state.Paths.Count) excluded",
+      "ja": "$($state.Paths.Count) 件を除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.addedByZerohook",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "$($state.ManagedProcessCount) added by ZeroHook",
+      "ja": "ZeroHook が追加：$($state.ManagedProcessCount)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.windowsDefenderUnavailable",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "Windows Defender unavailable",
+      "ja": "Windows Defender を利用できません",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.removeZerohookExclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "Remove ZeroHook Exclusions ($($state.ManagedTotalCount))",
+      "ja": "ZeroHook の除外を削除 ($($state.ManagedTotalCount))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.removeZerohookExclusions2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "Remove ZeroHook Exclusions",
+      "ja": "ZeroHook の除外を削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.cleanUpUninstalledCount",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "Clean up uninstalled ($(@($staleInfo.Stale).Count))",
+      "ja": "アンインストール済みを整理 ($(@($staleInfo.Stale).Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.cleanUpUninstalled",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "Clean up uninstalled",
+      "ja": "アンインストール済みを整理",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.enabled2",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "ENABLED ($(Get-ScheduledTaskStateName $nowTask.State))",
+      "ja": "有効 ($(Get-ScheduledTaskStateName $nowTask.State))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.notSet3",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "NOT SET",
+      "ja": "未設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.copiedToClipboard2",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Copied to clipboard.",
+      "ja": "クリップボードにコピーしました。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "code.couldNotCopy2",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Could not copy.",
+      "ja": "コピーできませんでした。",
+      "count": 2,
+      "status": "done",
+      "note": ""
     }
   ]
 }
