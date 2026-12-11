@@ -21394,6 +21394,336 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "dpc.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-DpcLatencyCapture",
+      "en": "Stopping trace and analyzing drivers...",
+      "ja": "トレースを停止して、ドライバを分析しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-DpcLatencyCapture",
+      "en": "Clean (< 100 us)",
+      "ja": "問題なし (< 100 us)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-DpcLatencyCapture",
+      "en": "No kernel trace",
+      "ja": "カーネルトレースなし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-DpcLatencyCapture",
+      "en": "Done. Click 'Save as baseline' before changing drivers, or 'Copy report' to paste into any AI.",
+      "ja": "完了しました。ドライバを変更する前に「基準として保存」をクリックするか、「レポートをコピー」で AI に貼り付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-DpcLatencyCapture",
+      "en": "Failed: $($_.Exception.Message)",
+      "ja": "失敗しました：$($_.Exception.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-DpcLatencyCapture",
+      "en": "DPC & Latency Check failed: $($_.Exception.Message)",
+      "ja": "DPC と遅延のチェックに失敗しました：$($_.Exception.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Start-DpcLatencyMeasurement",
+      "en": "Starting kernel trace - leave your PC idle...",
+      "ja": "カーネルトレースを開始しています。PC を放置してください…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Start-DpcLatencyMeasurement",
+      "en": "Could not start: $($_.Exception.Message)",
+      "ja": "開始できませんでした：$($_.Exception.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "$secOpt seconds",
+      "ja": "$secOpt 秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Hands off mouse & keyboard... starting in ${secLeft}s",
+      "ja": "マウスとキーボードから手を離してください… ${secLeft} 秒後に開始",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Preparing native latency sampler...",
+      "ja": "遅延の測定を準備しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Hands off mouse & keyboard... starting in 3s",
+      "ja": "マウスとキーボードから手を離してください… 3 秒後に開始",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Could not start: $($_.Exception.Message)",
+      "ja": "開始できませんでした：$($_.Exception.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Report copied to clipboard.",
+      "ja": "レポートをクリップボードにコピーしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Saved baseline ($($ctx.LastSnapshot.GpuSummary)). Run a check after changing your driver to compare.",
+      "ja": "基準を保存しました ($($ctx.LastSnapshot.GpuSummary))。ドライバを変更したあとにチェックを実行すると、比較できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Could not save DPC baseline.",
+      "ja": "DPC の基準を保存できませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Saved DPC baseline cleared.",
+      "ja": "保存した DPC の基準を消去しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Save DPC & Latency Report",
+      "ja": "DPC と遅延のレポートを保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Text files (*.txt)|*.txt",
+      "ja": "テキストファイル (*.txt)|*.txt",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Saved to $(Hide-Username $dlg.FileName)",
+      "ja": "保存しました：$(Hide-Username $dlg.FileName)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Save report",
+      "ja": "レポートを保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpc.p2.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Initialize-DpcLatencyTab",
+      "en": "Could not save file",
+      "ja": "ファイルを保存できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-MsiInterruptFindings",
+      "en": "$($legacyCapable.Count) device(s) use legacy Line IRQ even though hardware supports MSI/MSI-X ($names). Switching MSI-capable GPU, audio, NIC or USB controllers to MSI avoids shared IRQ stalls.",
+      "ja": "$($legacyCapable.Count) 個のデバイスが、ハードウェアは MSI/MSI-X に対応しているのに、従来の Line IRQ を使っています ($names)。MSI に対応した GPU、オーディオ、NIC、USB のコントローラを MSI に切り替えると、IRQ の共有による停止を防げます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-MsiInterruptFindings",
+      "en": "$($legacyAny.Count) controllers use legacy Line IRQ, which can share interrupt lines and add DPC/ISR contention.",
+      "ja": "$($legacyAny.Count) 個のコントローラが、従来の Line IRQ を使っています。割り込み線を共有することがあり、DPC/ISR の競合が増える原因になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-MsiInterruptFindings",
+      "en": "Multiple high-bandwidth controllers are manually pinned to CPU ${cKey}: $($singleCoreGroups[$cKey] -join ', '). Spread GPU, NIC and USB interrupts across separate cores.",
+      "ja": "帯域の大きい複数のコントローラが、手動で CPU ${cKey} に固定されています：$($singleCoreGroups[$cKey] -join ', ')。GPU、NIC、USB の割り込みは、別々のコアに分けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "No PCI GPU, network, storage, USB or audio controllers could be enumerated.",
+      "ja": "PCI の GPU、ネットワーク、ストレージ、USB、オーディオのコントローラを列挙できませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "WORTH CHECKING (READ-ONLY)",
+      "ja": "確認をおすすめ（読み取りのみ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "PC Diagnostics is read-only - ZeroHook never modifies PCI interrupt settings.",
+      "ja": "PC 診断は読み取りのみです。ZeroHook が PCI の割り込みの設定を変えることはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "All MSI-capable GPU, network, storage, USB and audio controllers are using Message-Signaled Interrupts with no single-core affinity conflicts.",
+      "ja": "MSI に対応した GPU、ネットワーク、ストレージ、USB、オーディオのコントローラは、すべて MSI（Message-Signaled Interrupts）を使っていて、1 つのコアへの固定による競合もありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "TYPE",
+      "ja": "種類",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "DEVICE",
+      "ja": "デバイス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "MSI MODE",
+      "ja": "MSI モード",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "msi.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-MsiAffinityTab",
+      "en": "INTERRUPT AFFINITY",
+      "ja": "割り込みのアフィニティ",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }

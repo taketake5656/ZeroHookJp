@@ -399,6 +399,30 @@
       "replace": "\"Snipping Tool のコピーを $($Result.Closed) 個終了しました$(if ($Result.MB -gt 0) { \"（$($Result.MB) MB を解放）\" })。\"",
       "count": 1,
       "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "msi.category",
+      "file": "ZeroHook.ps1",
+      "find": "$catTxt.Text = $d.Category",
+      "replace": "$catTxt.Text = $(switch ($d.Category) { \"Network\" { \"ネットワーク\" } \"Storage\" { \"ストレージ\" } \"Audio\" { \"オーディオ\" } default { $d.Category } })",
+      "count": 1,
+      "reason": "Category は照合とレポートにも使うため、MSI の一覧の表示だけを日本語にする"
+    },
+    {
+      "id": "dpc.measuring.sec",
+      "file": "ZeroHook.ps1",
+      "find": "\"Measuring... ${sec}s left - leave your PC idle$(if ($ctx.TraceTool) { \" (kernel trace: $($ctx.TraceTool))\" })\"",
+      "replace": "\"測定中… 残り ${sec} 秒。PC を放置してください$(if ($ctx.TraceTool) { \"（カーネルトレース：$($ctx.TraceTool)）\" })\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "dpc.measuring.rem",
+      "file": "ZeroHook.ps1",
+      "find": "\"Measuring... ${rem}s left - leave your PC idle$(if ($ctx.TraceTool) { \" (kernel trace: $($ctx.TraceTool))\" })\"",
+      "replace": "\"測定中… 残り ${rem} 秒。PC を放置してください$(if ($ctx.TraceTool) { \"（カーネルトレース：$($ctx.TraceTool)）\" })\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
     }
   ]
 }
