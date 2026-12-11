@@ -21724,6 +21724,416 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "hook.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "SELECTED: $($target.Name) (PID $($target.Id))",
+      "ja": "選択中：$($target.Name) (PID $($target.Id))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "SWITCH TO GAME WINDOW NOW... {0:N1}s",
+      "ja": "今すぐゲーム画面に切り替えてください… {0:N1} 秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "LOCK FAILED - No external foreground window detected",
+      "ja": "固定に失敗：前面にある外部のウィンドウが見つかりません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "IGNORED FOREGROUND: $pName (PID $fgPid)",
+      "ja": "無視した前面のプログラム：$pName (PID $fgPid)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "$($targetObj.Name) (PID $($targetObj.Id)) [Locked]",
+      "ja": "$($targetObj.Name) (PID $($targetObj.Id)) [固定]",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "LOCK ERROR - Could not inspect foreground process",
+      "ja": "固定エラー：前面のプロセスを調べられませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "SWITCH TO GAME WINDOW NOW... 3.0s",
+      "ja": "今すぐゲーム画面に切り替えてください… 3.0 秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "PAUSED: $($Script:LiveHookTarget.Name) (PID $($Script:LiveHookTarget.Id))",
+      "ja": "一時停止中：$($Script:LiveHookTarget.Name) (PID $($Script:LiveHookTarget.Id))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "STOPPED",
+      "ja": "停止中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "CHOOSE A GAME FIRST - or click Pick game window (3s)",
+      "ja": "先にゲームを選んでください（または「ゲーム画面を選ぶ（3 秒）」をクリック）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Defender Exclusions",
+      "ja": "Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.12",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Choose a game first",
+      "ja": "先にゲームを選んでください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.13",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Choose a game from the list, or click 'Pick game window (3s)' and switch to the game. Then click 'Defender Exclude...' again.",
+      "ja": "一覧からゲームを選ぶか、「ゲーム画面を選ぶ（3 秒）」をクリックしてゲームに切り替えてください。そのあと、もう一度「Defender から除外…」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-HookProcessList",
+      "en": "SELECTED: $($t.Name) (PID $($t.Id)) - running game",
+      "ja": "選択中：$($t.Name) (PID $($t.Id))（実行中のゲーム）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-HookProcessList",
+      "en": "Choose a game or program...",
+      "ja": "ゲームかプログラムを選んでください…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-HookGroupSummary",
+      "en": "no hooks found",
+      "ja": "フックは見つかりませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-HookGroupSummary",
+      "en": "$($c.Overlay) overlay$(if ($c.Overlay -ne 1) { 's' })",
+      "ja": "オーバーレイ $($c.Overlay)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-HookGroupSummary",
+      "en": "$($c.Mod) mod$(if ($c.Mod -ne 1) { 's' })",
+      "ja": "Mod $($c.Mod)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-HookGroupSummary",
+      "en": "$($c.Game) game component$(if ($c.Game -ne 1) { 's' })",
+      "ja": "ゲームの部品 $($c.Game)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-HookGroupSummary",
+      "en": "$total group$(if ($total -ne 1) { 's' }): $($parts -join ', ')",
+      "ja": "$total グループ：$($parts -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookFthLine",
+      "en": "Could not clear the FTH list",
+      "ja": "FTH の一覧をクリアできませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "Windows will treat this program as a game and turn Game Mode on while it is in front:`n`n  $(Get-UserNameDisplayText $Path)",
+      "ja": "Windows はこのプログラムをゲームとして扱い、前面にある間はゲームモードをオンにします：`n`n  $(Get-UserNameDisplayText $Path)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "`n`nIt is the program that is running now. Windows may read its game list only when a game starts, so restart the game afterwards if Game Mode doesn't turn on.",
+      "ja": "`n`nこれは今実行中のプログラムです。Windows はゲームの一覧をゲームの起動時にしか読まないことがあるため、ゲームモードがオンにならない場合は、あとでゲームを再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "`n`nRemove in the Game Mode list window (first tab) takes it off again, and so does Restore Everything.",
+      "ja": "`n`n最初のタブの「ゲームモードの一覧」ウィンドウの「削除」で外せます。「すべて元に戻す」でも外れます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "Game Mode list",
+      "ja": "ゲームモードの一覧",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "Add $exeName to Windows' game list?",
+      "ja": "$exeName を Windows のゲームの一覧に追加しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "$exeName wasn't added",
+      "ja": "$exeName は追加されませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Start-HookMonitorStepAsync",
+      "en": "SCANNING $($target.Name) (checking $($uncached.Count) DLL signature$(if ($uncached.Count -ne 1) { 's' }))...",
+      "ja": "スキャン中：$($target.Name)（DLL の署名を $($uncached.Count) 件確認中）…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "NO VALID TARGET - Pick a process or lock onto foreground window",
+      "ja": "対象がありません。プロセスを選ぶか、前面のウィンドウに固定してください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "TARGET EXITED: $($target.Name) (PID $($target.Id))",
+      "ja": "対象が終了しました：$($target.Name) (PID $($target.Id))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "NONE",
+      "ja": "なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "$($grp.Overlay) OVERLAY$(if ($grp.Overlay -ne 1) { 'S' })",
+      "ja": "オーバーレイ $($grp.Overlay)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "$($grp.Mod) MOD$(if ($grp.Mod -ne 1) { 'S' }) / THIRD-PARTY",
+      "ja": "Mod / 他社製 $($grp.Mod)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "OFF (WINDOWS DEFAULT)",
+      "ja": "オフ（Windows の既定）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "PROTECTED BY $($acName.ToUpper()): $($target.Name) (PID $($target.Id))",
+      "ja": "$($acName.ToUpper()) で保護：$($target.Name) (PID $($target.Id))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "INCONCLUSIVE: $($target.Name) (PID $($target.Id))",
+      "ja": "判定できません：$($target.Name) (PID $($target.Id))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": " | live events",
+      "ja": " | ライブイベント",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "WATCHING",
+      "ja": "監視中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "SCANNED",
+      "ja": "スキャン済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-CopyLiveHookSummary",
+      "en": "Copy summary",
+      "ja": "概要をコピー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "hook.p2.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-CopyLiveHookSummary",
+      "en": "Could not copy to clipboard",
+      "ja": "クリップボードにコピーできませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
