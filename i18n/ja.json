@@ -8240,7 +8240,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Show-AboutInfoWindow",
       "en": "NOT ON THE LIST means you haven't played the game yet, or Windows doesn't recognise it. LAUNCHER LISTED next to it means only a program that starts the game is on the list, such as an Unreal Engine game's starter, and Windows turns Game Mode on per program. Add takes the game's program that is running now, otherwise its most likely one (a launcher only when the game's folder has nothing else), and shows it before anything is added. Add all does the same for every game that isn't listed, and shows all the programs first. Add a program (.exe)... is for any other game. Remove takes a game off the list again, Remove all added every game ZeroHook added. NOT INSTALLED marks a program that is still on Windows' list but no longer on your PC, because Windows keeps a game on its list after it is uninstalled; Remove not installed takes all of those off.",
-      "ja": "NOT ON THE LIST は、まだ遊んでいないか、Windows が認識していないゲームです。その隣の LAUNCHER LISTED は、Unreal Engine のゲームの起動用プログラムなど、ゲームを起動するプログラムだけが一覧にあるという意味です（ゲームモードはプログラムごとにオンになります）。Add は、いま実行中のゲームのプログラムか、最も可能性の高いプログラムを、確認してから追加します（ランチャを選ぶのは、ゲームのフォルダにほかのプログラムがない場合だけ）。Add all は、一覧にないすべてのゲームをまとめて確認してから追加します。Add a program (.exe)... は、それ以外のゲーム用です。Remove は 1 つを一覧から外し、Remove all added は ZeroHook が追加したゲームをすべて外します。NOT INSTALLED は、PC にはもうないのに Windows の一覧に残っているプログラムです（アンインストールしても残ります）。Remove not installed で、まとめて外せます。",
+      "ja": "「一覧になし」は、まだ遊んでいないか、Windows が認識していないゲームです。その隣の 「ランチャのみ登録」は、Unreal Engine のゲームの起動用プログラムなど、ゲームを起動するプログラムだけが一覧にあるという意味です（ゲームモードはプログラムごとにオンになります）。「追加」は、いま実行中のゲームのプログラムか、最も可能性の高いプログラムを、確認してから追加します（ランチャを選ぶのは、ゲームのフォルダにほかのプログラムがない場合だけ）。「すべて追加」は、一覧にないすべてのゲームをまとめて確認してから追加します。「プログラム (.exe) を追加…」は、それ以外のゲーム用です。「削除」は 1 つを一覧から外し、「追加分をすべて削除」は ZeroHook が追加したゲームをすべて外します。「未インストール」は、PC にはもうないのに Windows の一覧に残っているプログラムです（アンインストールしても残ります）。「未インストールを削除」で、まとめて外せます。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -10091,6 +10091,1416 @@
       "scope": "top",
       "en": "MSI Mystic Light: MSI's LEDKeeper2 sets your saved lighting at sign-in and then keeps running in the background (about 120 MB). Block Everything turns it off like the other RGB apps; keep MSI Mystic Light ticked here so your lighting is still set at sign-in. None of MSI Center's other services or startup entries need to run (or stay on your Exclusions List) for RGB protector to set your lighting - open MSI Center only when you want to change it or use its other features.",
       "ja": "MSI の LEDKeeper2 は、サインイン時に保存済みのライティングを設定し、そのままバックグラウンドで動き続けます（約 120 MB）。「すべてブロック」を使うと、ほかの RGB アプリと同じようにオフになります。サインイン時にライティングを設定するには、RGB プロテクタで MSI Mystic Light にチェックを付けたままにしてください。MSI Center のほかのサービスやスタートアップの項目は、動かしておく必要も、除外リストに入れる必要もありません。MSI Center は、ライティングを変えるときや、ほかの機能を使うときだけ開いてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Game Mode list - ZeroHook",
+      "ja": "ゲームモード一覧 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Windows' Game Mode list",
+      "ja": "Windows のゲームモード一覧",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Windows turns Game Mode on only for the games on its own list. A game gets on it when Windows recognises it the first time you play it, or when you tick 'Remember this is a game' in Game Bar. Add puts a game on the list the same way, and Remove takes it off again.",
+      "ja": "Windows は、自分の一覧にあるゲームだけでゲームモードをオンにします。初めて遊んだときに Windows が認識するか、Game Bar で「これをゲームとして記憶する」をオンにすると、一覧に入ります。「追加」も同じ方法で一覧に入れます。「削除」で一覧から外せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "NOT ON THE LIST means you haven't played the game yet, or Windows doesn't recognise it. Add puts one game on the list, Add all every game that isn't on it yet.",
+      "ja": "「一覧になし」は、まだ遊んでいないか、Windows が認識していないゲームです。「追加」は 1 つ、「すべて追加」は一覧にないゲームをすべて追加します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "NOT INSTALLED means the program is still on Windows' list but no longer on your PC: Windows keeps a game on its list after it is uninstalled. Those entries do nothing, and Remove not installed takes them all off.",
+      "ja": "「未インストール」は、PC にはもうないのに、Windows の一覧に残っているプログラムです（アンインストールしても残ります）。残っていても影響はありません。「未インストールを削除」で、まとめて外せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "LAUNCHER LISTED means only a program that starts the game is on Windows' list, such as an Unreal Engine game's starter, not the program the game runs as. Windows turns Game Mode on per program, so Add puts the game's own program on the list.",
+      "ja": "「ランチャのみ登録」は、Unreal Engine のゲームの起動用プログラムなど、ゲームを起動するプログラムだけが一覧にあるという意味です。ゲームモードはプログラムごとにオンになるので、「追加」でゲーム本体を一覧に入れてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "When it helps: ",
+      "ja": "効果がある場合：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Worth it most on a Ryzen 9 with two CCDs (7900X3D, 7950X3D, 9900X, 9950X, 9900X3D, 9950X3D, 9950X3D2, 7945HX3D): AMD's driver keeps a game on one CCD only while Game Mode is on for it, so add all your games. On other CPUs the gain is small: steadier 1% lows when Discord or a browser runs beside the game, and no driver installs or restart prompts mid-game. A few CPU-heavy games lose a little with it, so remove one that feels slower. Add games only, not tools or launchers: Game Mode follows the window in front.",
+      "ja": "CCD が 2 つある Ryzen 9（7900X3D、7950X3D、9900X、9950X、9900X3D、9950X3D、9950X3D2、7945HX3D）で、最も効果があります。AMD のドライバは、ゲームモードがオンのゲームだけを 1 つの CCD に割り当てるので、すべてのゲームを追加してください。ほかの CPU では効果は小さめです（Discord やブラウザと同時に動かすときの 1% lows の安定や、プレイ中のドライバのインストールや再起動の要求の防止）。CPU 負荷の高いゲームの一部は少し遅くなるので、遅く感じたら外してください。追加するのはゲームだけにしてください（ツールやランチャは不可）。ゲームモードは手前のウィンドウに従います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.09",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Search games...",
+      "ja": "ゲームを検索…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.10",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Add a program (.exe)...",
+      "ja": "プログラム (.exe) を追加…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.11",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Put any program on Windows' game list: a game ZeroHook didn't detect, or one that runs as another program than the one Add picks",
+      "ja": "好きなプログラムを Windows のゲームモード一覧に追加します。ZeroHook が検出しなかったゲームや、「追加」で選ばれるものとは別のプログラムで動くゲームに使います",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.12",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Add all",
+      "ja": "すべて追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.13",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Put every game marked NOT ON THE LIST on Windows' game list in one go. ZeroHook looks for each game's program, the way Add does, and shows them all before anything is added. With something in the search box, only the games shown are added.",
+      "ja": "「一覧になし」のゲームを、まとめて Windows のゲームモード一覧に追加します。「追加」と同じようにゲームごとのプログラムを探し、追加する前にすべて表示します。検索中は、表示されているゲームだけが対象です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.14",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Remove all added",
+      "ja": "追加分をすべて削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.15",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Take every game ZeroHook added off Windows' game list again. Games Windows listed itself and games added by hand stay. With something in the search box, only the games shown are removed.",
+      "ja": "ZeroHook が追加したゲームを、すべて Windows のゲームモード一覧から外します。Windows が登録したものと、手動で追加したものは残ります。検索中は、表示されているゲームだけが対象です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.16",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Remove not installed",
+      "ja": "未インストールを削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.17",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Take every program marked NOT INSTALLED off Windows' game list in one go, after showing them. Windows keeps a game on its list after it is uninstalled, and those entries do nothing. With something in the search box, only the ones shown are removed.",
+      "ja": "「未インストール」のプログラムを、確認してからまとめて一覧から外します。アンインストールしても Windows の一覧には残りますが、影響はありません。検索中は、表示されているものだけが対象です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.x.18",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameModeListWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Game Mode is switched off in Windows (Settings > Gaming > Game Mode), so this list does nothing until you switch it on.",
+      "ja": "Windows でゲームモードがオフになっているので（設定 > ゲーム > ゲーム モード）、オンにするまでこの一覧は効果がありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": ", $notInstalled NOT INSTALLED",
+      "ja": "、未インストール $notInstalled 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "$($rows.Count) GAMES AND PROGRAMS: $onList ON WINDOWS' LIST ($byZeroHook ADDED BY ZEROHOOK$goneText), $notListed NOT ON THE LIST",
+      "ja": "ゲームとプログラム $($rows.Count) 件：Windows の一覧にあり $onList 件（うち ZeroHook が追加 $byZeroHook 件$goneText）、一覧になし $notListed 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "No game matches your search.",
+      "ja": "検索に一致するゲームはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "No games were detected. Use Add a program (.exe)... below for any game.",
+      "ja": "ゲームが見つかりませんでした。下の「プログラム (.exe) を追加…」で追加できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Add",
+      "ja": "追加",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Put this game on Windows' game list. ZeroHook shows the program first and asks.",
+      "ja": "このゲームを Windows のゲームモード一覧に追加します。追加する前に、プログラムを表示して確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove",
+      "ja": "削除",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Take the program ZeroHook added off Windows' game list again",
+      "ja": "ZeroHook が追加したプログラムを、Windows のゲームモード一覧から外します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Take this program off Windows' game list. ZeroHook didn't add it, so it asks first.",
+      "ja": "このプログラムを Windows のゲームモード一覧から外します。ZeroHook が追加したものではないので、先に確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "ADDED BY ZEROHOOK",
+      "ja": "ZeroHook が追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "ZeroHook put this game on Windows' game list. Remove takes it off again.",
+      "ja": "ZeroHook が Windows のゲームモード一覧に追加したゲームです。「削除」で外せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "NOT ON THE LIST",
+      "ja": "一覧になし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows hasn't listed this game: you haven't played it yet, or Windows doesn't recognise it. A game it doesn't recognise gets no Game Mode.",
+      "ja": "Windows の一覧にないゲームです。まだ遊んでいないか、Windows が認識していません。認識されないゲームでは、ゲームモードがオンになりません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "ADDED BY HAND",
+      "ja": "手動で追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Put on Windows' game list with 'Remember this is a game' in Game Bar or by another tool, not by ZeroHook.",
+      "ja": "ZeroHook ではなく、Game Bar の「これをゲームとして記憶する」か、ほかのツールで追加されたものです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "ON WINDOWS' LIST",
+      "ja": "Windows の一覧にあり",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows recognised this game by itself, so it gets Game Mode.",
+      "ja": "Windows が自動で認識したゲームなので、ゲームモードの対象になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "XBOX APP GAME",
+      "ja": "Xbox アプリのゲーム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Installed through the Xbox app. Windows knows those games from the app, so they don't need an entry here.",
+      "ja": "Xbox アプリでインストールしたゲームです。Windows がアプリから認識するので、ここに追加する必要はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "NOT INSTALLED",
+      "ja": "未インストール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "No longer on your PC. Windows keeps a game on its list after it is uninstalled, and the entry does nothing while the program is gone. Remove takes it off, and Remove not installed takes off all of them.",
+      "ja": "この PC にはもうありません。アンインストールしても Windows の一覧には残りますが、影響はありません。「削除」で外せます。「未インストールを削除」で、まとめて外すこともできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "LAUNCHER LISTED",
+      "ja": "ランチャのみ登録",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows' list has $launcherNames from this game's folder, but that only starts the game, which runs as another program. Windows turns Game Mode on per program, so Add puts the game's own program on the list.",
+      "ja": "Windows の一覧には、このゲームのフォルダの $launcherNames がありますが、これはゲームを起動するだけで、ゲーム本体は別のプログラムです。ゲームモードはプログラムごとにオンになるので、「追加」でゲーム本体を一覧に入れてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "$(@($r.Entries).Count) PROGRAMS",
+      "ja": "$(@($r.Entries).Count) 個のプログラム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Added $What to Windows' game list. Game Mode picks it up the next time the game starts.",
+      "ja": "$What を Windows のゲームモード一覧に追加しました。次にゲームを起動したときから有効です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "No program (.exe) was found in the folder of $($Row.Name). Start the game and click Add again, or use Add a program (.exe)...",
+      "ja": "$($Row.Name) のフォルダに、プログラム (.exe) が見つかりませんでした。ゲームを起動してからもう一度「追加」をクリックするか、「プログラム (.exe) を追加…」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows will treat this program as a game and turn Game Mode on while it is in front:`n`n  $(Get-UserNameDisplayText $exe)",
+      "ja": "Windows はこのプログラムをゲームとして扱い、手前に表示している間、ゲームモードをオンにします。`n`n  $(Get-UserNameDisplayText $exe)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nWindows' list has only $(Join-NameList @($Row.Launchers | ForEach-Object { [System.IO.Path]::GetFileName([string]$_.ExePath) })) from this game's folder, which only starts the game.",
+      "ja": "`n`nWindows の一覧には、このゲームのフォルダの $(Join-NameList @($Row.Launchers | ForEach-Object { [System.IO.Path]::GetFileName([string]$_.ExePath) })) だけがあります。これはゲームを起動するだけのプログラムです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nIt is running right now from this game's folder.",
+      "ja": "`n`nこのゲームのフォルダから、いま実行中のプログラムです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nIt is the most likely of the $($pick.Found) programs in this game's folder. If the game runs as another one, start the game and click Add again: ZeroHook then takes the program that is running.",
+      "ja": "`n`nこのゲームのフォルダにある $($pick.Found) 個のプログラムのうち、最も可能性の高いものです。別のプログラムで動く場合は、ゲームを起動してからもう一度「追加」をクリックしてください。実行中のプログラムを追加します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nWindows' own list has a game with this file name, so it may list this game by itself the first time you play it.",
+      "ja": "`n`n同じファイル名のゲームを Windows が知っているので、初めて遊んだときに自動で一覧に入る可能性があります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nRemove takes it off again.",
+      "ja": "`n`n「削除」でいつでも外せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Game Mode list",
+      "ja": "ゲームモード一覧",
+      "count": 6,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Add $($Row.Name) to Windows' game list?",
+      "ja": "$($Row.Name) を Windows のゲームモード一覧に追加しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 5,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "The program is no longer on your PC, so the entry does nothing now.",
+      "ja": "このプログラムは PC にもうないので、登録が残っていても影響はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows then no longer turns Game Mode on for it, unless it recognises the game by itself later.",
+      "ja": "Windows が後で自動的に認識しない限り、このゲームではゲームモードがオンにならなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove $($Row.Name) from Windows' game list?",
+      "ja": "$($Row.Name) を Windows のゲームモード一覧から外しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "ZeroHook didn't add this: it was put on the list with 'Remember this is a game' in Game Bar or by another tool.`n`n$listText`n`n$afterText",
+      "ja": "これは ZeroHook が追加したものではありません。Game Bar の「これをゲームとして記憶する」か、ほかのツールで追加されました。`n`n$listText`n`n$afterText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Removed $($Row.Name) from Windows' game list.",
+      "ja": "$($Row.Name) を Windows のゲームモード一覧から外しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "1 game",
+      "ja": "1 個のゲーム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "$Count games",
+      "ja": "$Count 個のゲーム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": " and $($all.Count - $Max) more",
+      "ja": " ほか $($all.Count - $Max) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Add all ($canAdd)",
+      "ja": "すべて追加 ($canAdd)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Add all",
+      "ja": "すべて追加",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove all added ($canRemove)",
+      "ja": "追加分をすべて削除 ($canRemove)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove all added",
+      "ja": "追加分をすべて削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove not installed ($canRemoveGone)",
+      "ja": "未インストールを削除 ($canRemoveGone)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.50",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove not installed",
+      "ja": "未インストールを削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.51",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "$Text... ($([Math]::Min($Done + 1, $Total)) of $Total)",
+      "ja": "$Text… ($([Math]::Min($Done + 1, $Total)) / $Total)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.52",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Looking for each game's program",
+      "ja": "ゲームごとのプログラムを探しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.53",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "the game that isn't on the list",
+      "ja": "一覧にないゲーム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.54",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "any of the $total games that aren't on the list",
+      "ja": "一覧にない $total 個のゲーム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.55",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "No program (.exe) was found in the folder of $whose. Start a game and click Add on its row, or use Add a program (.exe)...",
+      "ja": "$whose のフォルダに、プログラム (.exe) が見つかりませんでした。ゲームを起動してからその行の「追加」をクリックするか、「プログラム (.exe) を追加…」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.56",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows will treat this program as a game and turn Game Mode on while it is in front:",
+      "ja": "Windows はこのプログラムをゲームとして扱い、手前に表示している間、ゲームモードをオンにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.57",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows will treat these programs as games and turn Game Mode on while one of them is in front:",
+      "ja": "Windows はこれらのプログラムをゲームとして扱い、どれかを手前に表示している間、ゲームモードをオンにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.58",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nFor a game with several programs this is ZeroHook's best guess. If a game runs as another program, remove it here, start the game and click Add on its row: ZeroHook then takes the program that is running.",
+      "ja": "`n`nプログラムが複数あるゲームでは、ZeroHook が推測したものです。別のプログラムで動くゲームは、ここで外し、ゲームを起動してからその行の「追加」をクリックしてください。実行中のプログラムを追加します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.59",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "it stays",
+      "ja": "一覧にないまま",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.60",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "they stay",
+      "ja": "一覧にないまま",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.61",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nNo program was found for $(& $joinSome $noProgram 8), so $stayText off the list.",
+      "ja": "`n`n次のゲームはプログラムが見つからなかったので、$stayText です：$(& $joinSome $noProgram 8)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.62",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nOnly the games that match your search are added.",
+      "ja": "`n`n検索に一致するゲームだけを追加します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.63",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nA game Windows recognises would get on the list by itself the first time you play it; ZeroHook's entry gives it Game Mode the same way. Remove all added takes them off again.",
+      "ja": "`n`nWindows が認識するゲームは、初めて遊んだときに自動で一覧に入ります。ZeroHook が追加しても、同じようにゲームモードがオンになります。「追加分をすべて削除」で、まとめて外せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.64",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Add $(& $gamesWord $plan.Count) to Windows' game list?",
+      "ja": "$(& $gamesWord $plan.Count) を Windows のゲームモード一覧に追加しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.65",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Nothing was added: $($format.Reason). A Windows update may have changed its game list. Please report this with Diagnostics > Save Report.",
+      "ja": "何も追加されませんでした：$($format.Reason) 。Windows の更新で、ゲームの一覧の形式が変わった可能性があります。「診断」の「レポートを保存」で報告してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.66",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Adding games to Windows' game list",
+      "ja": "Windows のゲームモード一覧にゲームを追加しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.67",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "it",
+      "ja": "そのゲームが",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.68",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "each one",
+      "ja": "それぞれ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.69",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Added $(& $gamesWord $added) to Windows' game list. Game Mode picks $pickUpText up the next time the game starts.",
+      "ja": "$(& $gamesWord $added) を Windows のゲームモード一覧に追加しました。次にゲームを起動すると、$pickUpText ゲームモードの対象になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.70",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "No program was found for $(& $joinSome $noProgram 4): start the game and click Add on its row.",
+      "ja": "次のゲームはプログラムが見つかりませんでした：$(& $joinSome $noProgram 4) 。ゲームを起動してから、その行の「追加」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.71",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "$(& $gamesWord $errs.Count) could not be added. $($errs[0])",
+      "ja": "$(& $gamesWord $errs.Count) を追加できませんでした。$($errs[0])",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.72",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Nothing was added: the programs are on Windows' game list already.",
+      "ja": "何も追加されませんでした。すべて Windows のゲームモード一覧にあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.73",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove the game ZeroHook added from Windows' game list?",
+      "ja": "ZeroHook が追加したゲームを、Windows のゲームモード一覧から外しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.74",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove the $($targets.Count) games ZeroHook added from Windows' game list?",
+      "ja": "ZeroHook が追加した $($targets.Count) 個のゲームを、Windows のゲームモード一覧から外しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.75",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Windows then no longer turns Game Mode on for them, unless it recognises a game by itself the next time you play it. Games Windows listed itself and games added by hand stay on the list.",
+      "ja": "次に遊んだときに Windows が自動で認識しない限り、ゲームモードがオンにならなくなります。Windows が登録したものと、手動で追加したものは一覧に残ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.76",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nOnly the games that match your search are removed.",
+      "ja": "`n`n検索に一致するゲームだけを外します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.77",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Taking games off Windows' game list",
+      "ja": "Windows のゲームモード一覧からゲームを外しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.78",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Removed $removed of $total. $($errs[0])",
+      "ja": "$total 件中 $removed 件を外しました。$($errs[0])",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.79",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Removed $(& $gamesWord $targets.Count) ZeroHook added from Windows' game list.",
+      "ja": "ZeroHook が追加した $(& $gamesWord $targets.Count) を、Windows のゲームモード一覧から外しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.80",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "  and $($total - 15) more",
+      "ja": "  ほか $($total - 15) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.81",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove $firstName from Windows' game list?",
+      "ja": "$firstName を Windows のゲームモード一覧から外しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.82",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Remove the $total programs that aren't installed from Windows' game list?",
+      "ja": "インストールされていない $total 個のプログラムを、Windows のゲームモード一覧から外しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.83",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "This program is no longer on your PC, but it is still on Windows' game list",
+      "ja": "このプログラムは PC にもうありませんが、Windows のゲームモード一覧に残っています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.84",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "These programs are no longer on your PC, but they are still on Windows' game list",
+      "ja": "これらのプログラムは PC にもうありませんが、Windows のゲームモード一覧に残っています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.85",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "The entry does nothing while the program is gone. If you install the game again, Add puts it back.",
+      "ja": "プログラムがない間は、残っていても影響はありません。ゲームをまたインストールしたら、「追加」で一覧に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.86",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "The entries do nothing while the programs are gone. If you install one of the games again, Add puts it back.",
+      "ja": "プログラムがない間は、残っていても影響はありません。どれかをまたインストールしたら、「追加」で一覧に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.87",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "${whatText}: Windows keeps a game on its list after it is uninstalled.`n`n$($lines -join \"`n\")`n`n$restText",
+      "ja": "${whatText}。アンインストールしても、Windows は一覧から外しません。`n`n$($lines -join \"`n\")`n`n$restText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.88",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "`n`nOnly the programs that match your search are removed.",
+      "ja": "`n`n検索に一致するプログラムだけを外します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.89",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Taking programs that aren't installed off Windows' game list",
+      "ja": "インストールされていないプログラムを、Windows のゲームモード一覧から外しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.90",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "the $total programs that aren't installed",
+      "ja": "インストールされていない $total 個のプログラム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.91",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Removed $whatDone from Windows' game list.",
+      "ja": "$whatDone を Windows のゲームモード一覧から外しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.92",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Choose the game's program",
+      "ja": "ゲームのプログラムを選んでください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.c.93",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameModeListWindow",
+      "en": "Programs (*.exe)|*.exe",
+      "ja": "プログラム (*.exe)|*.exe",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.a.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-WindowsGameListEntry",
+      "en": "Only a program (.exe) can be added.",
+      "ja": "追加できるのはプログラム (.exe) だけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.a.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-WindowsGameListEntry",
+      "en": "The program wasn't found: $shown",
+      "ja": "プログラムが見つかりませんでした：$shown",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.a.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-WindowsGameListEntry",
+      "en": "Programs that belong to Windows can't be added.",
+      "ja": "Windows のプログラムは追加できません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.a.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-WindowsGameListEntry",
+      "en": "$exeName is on Windows' game list already.",
+      "ja": "$exeName は、すでに Windows のゲームモード一覧にあります。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.a.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-WindowsGameListEntry",
+      "en": "Nothing was added: $($format.Reason). A Windows update may have changed its game list. Please report this with Diagnostics > Save Report.",
+      "ja": "何も追加されませんでした：$($format.Reason) 。Windows の更新で、ゲームの一覧の形式が変わった可能性があります。「診断」の「レポートを保存」で報告してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.a.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-WindowsGameListEntry",
+      "en": "Added $exeName to Windows' game list.",
+      "ja": "$exeName を Windows のゲームモード一覧に追加しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.a.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-WindowsGameListEntry",
+      "en": "Could not add ${exeName}: $($err.Exception.Message)",
+      "ja": "${exeName} を追加できませんでした：$($err.Exception.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.r.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-WindowsGameListEntry",
+      "en": "Not an entry of Windows' game list.",
+      "ja": "Windows のゲームモード一覧の登録ではありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.r.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-WindowsGameListEntry",
+      "en": "The entry",
+      "ja": "この登録",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.r.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-WindowsGameListEntry",
+      "en": "Removed $exeName from Windows' game list.",
+      "ja": "$exeName を Windows のゲームモード一覧から外しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gm.r.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-WindowsGameListEntry",
+      "en": "Could not remove ${exeName}: $($err.Exception.Message)",
+      "ja": "${exeName} を外せませんでした：$($err.Exception.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameLaunchersWindow",
+      "en": "Game launchers - ZeroHook",
+      "ja": "ゲームランチャ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameLaunchersWindow",
+      "en": "Game launchers at startup",
+      "ja": "ゲームランチャの自動起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameLaunchersWindow",
+      "en": "Tick the launchers that should not start with Windows.",
+      "ja": "Windows と一緒に起動させたくないランチャにチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameLaunchersWindow",
+      "en": "Games still open their launcher when you start them, and you can open any launcher yourself. With Auto-Run on, Steam, Epic, GOG Galaxy, EA app, Ubisoft Connect and Discord overlay and Vulkan layer blocks are still re-applied 20 seconds after they start.",
+      "ja": "ゲームを起動すれば、ランチャもこれまでどおり開きます。自分で開くこともできます。自動実行がオンなら、Steam、Epic、GOG Galaxy、EA app、Ubisoft Connect、Discord の起動から 20 秒後に、オーバーレイと Vulkan レイヤのブロックをもう一度適用します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameLaunchersWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameLaunchersWindow",
+      "en": "Save",
+      "ja": "保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "On your Exclusions List, so it keeps starting with Windows",
+      "ja": "除外リストにあるので、Windows と一緒に起動します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Starts with Windows now",
+      "ja": "Windows と一緒に起動します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Starts with Windows: a policy keeps it on",
+      "ja": "Windows と一緒に起動します（ポリシーで固定）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Doesn't start with Windows (startup entry switched off)",
+      "ja": "起動しません（スタートアップの項目がオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Doesn't start with Windows (empty startup entry)",
+      "ja": "起動しません（スタートアップの項目が空）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Doesn't start with Windows (no startup entry)",
+      "ja": "起動しません（スタートアップの項目なし）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Updating game launchers...",
+      "ja": "ゲームランチャを更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Restoring",
+      "ja": "元に戻しています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Updating",
+      "ja": "更新しています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "$verb $name...",
+      "ja": "$verb：$name",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "gl.c.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Refreshing dashboard...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "common.nameList.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Join-NameList",
+      "en": " and ",
+      "ja": "、",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "common.nameList.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Join-NameList",
+      "en": ", ",
+      "ja": "、",
       "count": 1,
       "status": "done",
       "note": ""

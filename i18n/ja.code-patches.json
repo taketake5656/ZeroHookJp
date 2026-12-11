@@ -111,6 +111,22 @@
       "replace": "{ '  （有効）' }",
       "count": 1,
       "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "gm.launcher",
+      "file": "ZeroHook.ps1",
+      "find": "{ ' (launcher)' }",
+      "replace": "{ '（ランチャ）' }",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "gm.running",
+      "file": "ZeroHook.ps1",
+      "find": "{ ' (running now)' }",
+      "replace": "{ '（実行中）' }",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
     }
   ]
 }
