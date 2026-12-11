@@ -367,6 +367,38 @@
       "replace": "$e.Time.ToString('M/d (ddd) HH:mm')",
       "count": 1,
       "reason": "カードの日時の書式。英語の並び（曜日 日 月）を日本語の並び（12/11 (木) 14:30）にする。文字列の中の $() にあるため辞書では訳せない"
+    },
+    {
+      "id": "crash.sentence",
+      "file": "ZeroHook.ps1",
+      "find": "\"Its crash file ($($Info.File)) shows that $($parts -join ', and that ').$tail\"",
+      "replace": "\"クラッシュファイル ($($Info.File)) によると、$($parts -join '。また、')。$tail\"",
+      "count": 1,
+      "reason": "英語の接続語（, and that）で部品をつないでいるため、日本語の文のつなぎ方に変える"
+    },
+    {
+      "id": "crash.otherDrivers",
+      "file": "ZeroHook.ps1",
+      "find": "\"Drivers from other companies in the crash: $(if ($tp.Count -gt 0) { $tp -join ', ' } else { 'none' })\"",
+      "replace": "\"クラッシュに関わったほかの会社のドライバ：$(if ($tp.Count -gt 0) { $tp -join ', ' } else { 'なし' })\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "snip.copies",
+      "file": "ZeroHook.ps1",
+      "find": "\"$n $(if ($n -eq 1) { 'copy of Snipping Tool is' } else { 'copies of Snipping Tool are' }) still running in the background, using $($Copies.MB) MB.\"",
+      "replace": "\"Snipping Tool のコピー $n 個が、バックグラウンドでまだ動いていて、$($Copies.MB) MB を使っています。\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "snip.closed",
+      "file": "ZeroHook.ps1",
+      "find": "\"Closed $($Result.Closed) $(if ($Result.Closed -eq 1) { 'copy' } else { 'copies' }) of Snipping Tool$(if ($Result.MB -gt 0) { \", freeing $($Result.MB) MB\" }).\"",
+      "replace": "\"Snipping Tool のコピーを $($Result.Closed) 個終了しました$(if ($Result.MB -gt 0) { \"（$($Result.MB) MB を解放）\" })。\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
     }
   ]
 }

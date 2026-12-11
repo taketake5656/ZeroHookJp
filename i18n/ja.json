@@ -20714,6 +20714,686 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "we.p2.201",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Read-CrashFileSummary",
+      "en": "A full or kernel crash file: only the stop code and the time were read from it.",
+      "ja": "フルまたはカーネルのクラッシュファイルです。読み取ったのは、ストップコードと時刻だけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.202",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Read-CrashFileSummary",
+      "en": "The crash file is incomplete: only the stop code and the time were read from it.",
+      "ja": "クラッシュファイルが不完全です。読み取ったのは、ストップコードと時刻だけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.203",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Read-CrashFileSummary",
+      "en": "Only part of the crash file could be read.",
+      "ja": "クラッシュファイルの一部しか読めませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.204",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Read-CrashFileTriage",
+      "en": "The drivers in this crash file couldn't be read.",
+      "ja": "このクラッシュファイルのドライバは読めませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.205",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-CrashDriverText",
+      "en": "not on this PC now",
+      "ja": "今はこの PC にない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.206",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-CrashDriverText",
+      "en": "built $($Driver.Built)",
+      "ja": "ビルド $($Driver.Built)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.207",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashProgramText",
+      "en": "Windows was doing its own work ($Program) when it crashed",
+      "ja": "クラッシュしたとき、Windows は自身の処理 ($Program) をしていました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.208",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashProgramText",
+      "en": "Windows was working for $(Hide-Username $Program) when it crashed",
+      "ja": "クラッシュしたとき、Windows は $(Hide-Username $Program) のために動いていました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.209",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-CrashFileSentence",
+      "en": "a driver from another company was in the crash: $($names[0])",
+      "ja": "ほかの会社のドライバがクラッシュに関わっていました：$($names[0])",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.210",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-CrashFileSentence",
+      "en": "drivers from other companies were in the crash: $(Join-NameList $names)",
+      "ja": "ほかの会社のドライバがクラッシュに関わっていました：$(Join-NameList $names)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.211",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-CrashFileSentence",
+      "en": " A driver named there is often the cause: updating it, or the program it came with, is a good first step.",
+      "ja": "ここに挙がったドライバが原因であることが多いです。そのドライバか、それと一緒に入ったプログラムを更新するのが、最初の一歩です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.212",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-CrashFileSentence",
+      "en": "only Windows' own drivers were in the crash",
+      "ja": "クラッシュに関わっていたのは Windows 自身のドライバだけでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.213",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-CrashFileSentence",
+      "en": " That often points to an earlier mistake by another driver, or to unstable hardware such as a CPU or RAM overclock or undervolt.",
+      "ja": "その場合は、別のドライバが先に起こした誤りか、CPU や RAM のオーバークロックや低電圧化など、不安定なハードウェアが原因であることが多いです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.214",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashFileDetailLines",
+      "en": ", crash at $($Info.Time.ToString('yyyy-MM-dd HH:mm:ss'))",
+      "ja": "、クラッシュ：$($Info.Time.ToString('yyyy-MM-dd HH:mm:ss'))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.215",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashFileDetailLines",
+      "en": ", $(Format-RunDuration $Info.Uptime) after Windows started",
+      "ja": "、Windows の起動から $(Format-RunDuration $Info.Uptime) 後",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.216",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashFileDetailLines",
+      "en": "Crash file: $($Info.File) ($($Info.SizeMB) MB)$when",
+      "ja": "クラッシュファイル：$($Info.File) ($($Info.SizeMB) MB)$when",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.217",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashFileDetailLines",
+      "en": "Working for: $(Hide-Username $Info.Program)",
+      "ja": "処理していたプログラム：$(Hide-Username $Info.Program)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.218",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashFileDetailLines",
+      "en": "Windows' own drivers in the crash: $(@($Info.Windows) -join ', ')",
+      "ja": "クラッシュに関わった Windows 自身のドライバ：$(@($Info.Windows) -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.219",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashFileDetailLines",
+      "en": "Named in the stop code's parameters: $(@($Info.InParameters) -join ', ')",
+      "ja": "ストップコードのパラメータにあるもの：$(@($Info.InParameters) -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.220",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashFileDetailLines",
+      "en": "Unloaded before the crash, newest first: $(@($Info.Unloaded | Select-Object -First 8) -join ', ')",
+      "ja": "クラッシュ前にアンロードされたもの（新しい順）：$(@($Info.Unloaded | Select-Object -First 8) -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.221",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "Windows Errors",
+      "ja": "Windows のエラー",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.222",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "The crash file is no longer there",
+      "ja": "クラッシュファイルがもうありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.223",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "$name was deleted after Windows Errors was opened, for example by Disk Cleanup or a cleaner app.",
+      "ja": "$name は、Windows のエラーを開いたあとに削除されました（ディスク クリーンアップやクリーナアプリなどによる）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.224",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "Save the crash file",
+      "ja": "クラッシュファイルを保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.225",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "Crash file (*.dmp)|*.dmp",
+      "ja": "クラッシュファイル (*.dmp)|*.dmp",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.226",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "The crash file is on your Desktop",
+      "ja": "クラッシュファイルをデスクトップに置きました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.227",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "The crash file is saved",
+      "ja": "クラッシュファイルを保存しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.228",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Copy-CrashFileToDesktop",
+      "en": "$name ($mb MB) is ready to send to whoever is helping you with this blue screen, for example GS on ZeroHook's Discord.`n`nA crash file holds part of what was in your PC's memory when Windows crashed, such as the names and folders of programs and files that were in use, so only send it to someone you trust.",
+      "ja": "$name ($mb MB) を、このブルースクリーンについて相談している相手（ZeroHook の Discord の GS など）に送れます。`n`nクラッシュファイルには、Windows がクラッシュしたときに PC のメモリにあったものの一部（使われていたプログラムやファイルの名前とフォルダなど）が含まれます。信頼できる相手にだけ送ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.229",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReLimiterCrashNote",
+      "en": "ReLimiter was loaded in this session.",
+      "ja": "このセッションでは ReLimiter が読み込まれていました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.230",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReLimiterCrashNote",
+      "en": "ReLimiter is installed for this game.",
+      "ja": "このゲームには ReLimiter がインストールされています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.231",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReLimiterCrashNote",
+      "en": "$first With it, some games crash in $($Problem.Module) when they close. If it happened when you quit the game, it's harmless.",
+      "ja": "$first ReLimiter があると、ゲームによっては終了するときに $($Problem.Module) でクラッシュします。ゲームを終了したときに起きたのなら、問題ありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.232",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened in the program's own code.",
+      "ja": "プログラム自身のコードの中で起きました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.233",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "Block: RTX Dynamic Vibrance is ticked. If this happened after you ticked it, click Full Rescan and then Block Everything to block a newer copy.",
+      "ja": "「ブロック：RTX Dynamic Vibrance」にチェックが付いています。チェックを付けたあとに起きた場合は、「すべて再スキャン」をクリックしてから「すべてブロック」で、新しいコピーもブロックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.234",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "To keep it out of games, tick Block: RTX Dynamic Vibrance.",
+      "ja": "ゲームに読み込まれないようにするには、「ブロック：RTX Dynamic Vibrance」にチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.235",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module, NVIDIA's RTX Dynamic Vibrance plugin, which games load together with DLSS even when the effect is off. $dvcTip",
+      "ja": "NVIDIA の RTX Dynamic Vibrance プラグイン $Module の中で起きました。ゲームは、効果がオフでも DLSS と一緒にこれを読み込みます。$dvcTip",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.236",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module, the copy of $what that the NVIDIA driver downloads by itself (ProgramData\\NVIDIA\\NGX\\models), not the game's own. Games run it in place of their own DLSS, mostly when the DLSS override is on for them in the NVIDIA app. Don't block or remove it: if this keeps happening, turn the DLSS override off for this game in the NVIDIA app, or update the graphics driver.",
+      "ja": "$Module の中で起きました。これは、ゲーム自身のものではなく、NVIDIA ドライバが自分でダウンロードする $what のコピー（ProgramData\\NVIDIA\\NGX\\models）です。主に NVIDIA app でそのゲームの DLSS オーバーライドがオンのとき、ゲームは自身の DLSS の代わりにこれを使います。ブロックや削除はしないでください。繰り返し起きる場合は、NVIDIA app でこのゲームの DLSS オーバーライドをオフにするか、グラフィックスドライバを更新してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.237",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module ($label). To keep it out of games, tick Block: NVIDIA telemetry.",
+      "ja": "$Module ($label) の中で起きました。ゲームに読み込まれないようにするには、「ブロック：NVIDIA テレメトリ」にチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.238",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module ($label), which Windows loads into programs that look up network names. To keep it out of games, tick Block: Bonjour, or uninstall Bonjour if nothing of yours needs it.",
+      "ja": "$Module ($label) の中で起きました。これは、ネットワーク名を調べるプログラムに Windows が読み込むものです。ゲームに読み込まれないようにするには、「ブロック：Bonjour」にチェックを付けるか、Bonjour を使うものがなければアンインストールしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.239",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module ($label), which comes with the graphics driver. Don't block or remove it: update or reinstall the graphics driver. If it keeps happening, remove any GPU overclock or undervolt, or turn off DLSS or frame generation in the game.",
+      "ja": "$Module ($label) の中で起きました。これはグラフィックスドライバに付属するものです。ブロックや削除はしないでください。グラフィックスドライバを更新するか、入れ直してください。繰り返し起きる場合は、GPU のオーバークロックや低電圧化をやめるか、ゲームで DLSS やフレーム生成をオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.240",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module ($label), a part the game uses itself (for upscaling, frame generation or DirectX). Don't block or remove it: update the game and the graphics driver. If it keeps happening, remove any GPU overclock or undervolt, or turn that feature off in the game's settings (for example frame generation).",
+      "ja": "$Module ($label) の中で起きました。これは、ゲーム自身が使う部品です（アップスケーリング、フレーム生成、DirectX 用）。ブロックや削除はしないでください。ゲームとグラフィックスドライバを更新してください。繰り返し起きる場合は、GPU のオーバークロックや低電圧化をやめるか、ゲームの設定でその機能（フレーム生成など）をオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.241",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module ($label), an overlay or hook loaded into the program. If this keeps happening, block it or turn it off.",
+      "ja": "$Module ($label) の中で起きました。これは、プログラムに読み込まれたオーバーレイかフックです。繰り返し起きる場合は、ブロックするかオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.242",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside $Module ($label), a mod or other add-on loaded into the program. If this keeps happening, update or remove it.",
+      "ja": "$Module ($label) の中で起きました。これは、プログラムに読み込まれた Mod などのアドオンです。繰り返し起きる場合は、更新するか削除してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.243",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened inside the graphics driver ($Module). Try a clean driver install and remove any GPU overclock or undervolt.",
+      "ja": "グラフィックスドライバ ($Module) の中で起きました。ドライバをクリーンインストールし、GPU のオーバークロックや低電圧化をやめてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.244",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It was reported in a Windows or runtime file ($Module). That is only where the error surfaced; the cause is usually the program or something loaded into it.",
+      "ja": "Windows かランタイムのファイル ($Module) で報告されました。ここはエラーが表に出た場所にすぎず、原因はたいてい、そのプログラムか、それに読み込まれたものです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.245",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened in $Module, a Windows file.",
+      "ja": "Windows のファイル $Module の中で起きました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.246",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened in $Module, a file that came with a driver$from.",
+      "ja": "ドライバに付属するファイル $Module$from の中で起きました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.247",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened in $Module, a file in the Windows folder$from.",
+      "ja": "Windows フォルダにあるファイル $Module$from の中で起きました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.248",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened in $Module, a file that came with the program (or a mod placed in its folder).",
+      "ja": "プログラムに付属するファイル（またはそのフォルダに置かれた Mod）$Module の中で起きました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.249",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-CrashModuleHint",
+      "en": "It happened in $Module.",
+      "ja": "$Module の中で起きました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.250",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-GameInputInstalledNote",
+      "en": " Installed: $versions.",
+      "ja": "インストール済み：$versions。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.251",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-SnippingToolClosedText",
+      "en": "Snipping Tool's background copies had already closed.",
+      "ja": "Snipping Tool のバックグラウンドのコピーは、すでに終了していました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.252",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-SnippingToolClosedText",
+      "en": "Snipping Tool's background copies couldn't be closed. Task Manager > Details > SnippingTool.exe > End task closes them.",
+      "ja": "Snipping Tool のバックグラウンドのコピーを終了できませんでした。タスク マネージャー > 詳細 > SnippingTool.exe > タスクの終了 で終了できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.253",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Format-SnippingToolClosedText",
+      "en": " $($Result.Failed) couldn't be closed.",
+      "ja": "$($Result.Failed) 個は終了できませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.254",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Compress-ModLogLines",
+      "en": "... $skipped earlier line$(if ($skipped -ne 1) { 's' }) not shown",
+      "ja": "… これより前の $skipped 行は表示していません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.255",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReLimiterLogForProblem",
+      "en": "same game session (PID $ProcId)",
+      "ja": "同じゲームのセッション (PID $ProcId)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.256",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReLimiterLogForProblem",
+      "en": "last written $(Format-RelativeTime $f.LastWriteTime)",
+      "ja": "最終更新：$(Format-RelativeTime $f.LastWriteTime)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.257",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReLimiterLogForProblem",
+      "en": "installed, but its log was replaced by a later launch",
+      "ja": "インストール済み。ただし、ログはあとの起動で置き換えられました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.258",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReLimiterLogForProblem",
+      "en": "Last line: $(($last[0] -replace '^\\[\\s*[\\d.]+\\]\\s*', '').Trim())",
+      "ja": "最後の行：$(($last[0] -replace '^\\[\\s*[\\d.]+\\]\\s*', '').Trim())",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.259",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-UE4SSLogForProblem",
+      "en": "game started $($start.ToString('HH:mm'))",
+      "ja": "ゲームの起動：$($start.ToString('HH:mm'))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.260",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-UE4SSLogForProblem",
+      "en": "Mods loaded: $($mods -join ', ')",
+      "ja": "読み込まれた Mod：$($mods -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.261",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-UE4SSLogForProblem",
+      "en": "crash dump only (UE4SS.log was replaced by a later launch)",
+      "ja": "クラッシュダンプのみ（UE4SS.log はあとの起動で置き換えられました）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.262",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-UE4SSLogForProblem",
+      "en": ", UE4SS caught this crash",
+      "ja": "、UE4SS がこのクラッシュを捕捉",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.263",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReShadeLogForProblem",
+      "en": "game started $($start.ToString('HH:mm'))",
+      "ja": "ゲームの起動：$($start.ToString('HH:mm'))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.264",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ReShadeLogForProblem",
+      "en": "installed, but its log was replaced by a later launch",
+      "ja": "インストール済み。ただし、ログはあとの起動で置き換えられました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.265",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Games use Microsoft GameInput for controllers, and some also for keyboard and mouse. Gaming Services, which comes with the Xbox app, now installs and updates it by itself, together with Xbox Service, so uninstalling it doesn't last. When it crashes or a game hangs in it, the fix is a newer version, which comes with Gaming Services updates: Microsoft Store > Library > Get updates, then restart. If Settings > Apps > Installed apps lists 'Microsoft GameInput' twice, uninstall the older one and restart. Turning its services off doesn't make games faster (ZeroHook's test on Windows 11 measured no difference), and games that need GameInput, such as Minecraft Bedrock, then lose controller and sometimes mouse input. Only on Windows 10, when games stutter with a controller connected and nothing else helps, setting 'GameInput Service' to Disabled in services.msc is the last resort. ZeroHook does not block it.",
+      "ja": "ゲームは、コントローラ用に（一部はキーボードとマウス用にも）Microsoft GameInput を使います。Xbox アプリに付属する Gaming Services が、Xbox Service と一緒にこれを自動でインストールして更新するようになったため、アンインストールしても元に戻ります。これがクラッシュしたり、ゲームがこの中でフリーズしたりする場合は、新しいバージョンにするのが解決策です。新しいバージョンは Gaming Services の更新で入ります：Microsoft Store > ライブラリ > 更新を取得 のあと、再起動してください。設定 > アプリ > インストールされているアプリ に「Microsoft GameInput」が 2 つある場合は、古いほうをアンインストールして再起動してください。サービスをオフにしてもゲームは速くなりません（Windows 11 での ZeroHook のテストでは差がありませんでした）。また、Minecraft Bedrock など GameInput が必要なゲームでは、コントローラや、場合によってはマウスの入力が効かなくなります。Windows 10 で、コントローラをつなぐとゲームがカクつき、ほかに手がない場合に限り、services.msc で「GameInput Service」を無効にするのが最後の手段です。ZeroHook はこれをブロックしません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.266",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "XBoxStat.exe belongs to Microsoft Xbox 360 Accessories, controller software from 2009 that starts with Windows. Windows 10 and 11 work with Xbox controllers without it. ZeroHook's Block Everything stops it starting with Windows, and you can remove it for good in Settings > Apps > Installed apps: uninstall Microsoft Xbox 360 Accessories.",
+      "ja": "XBoxStat.exe は、2009 年のコントローラ用ソフト「Microsoft Xbox 360 Accessories」の一部で、Windows と一緒に起動します。Windows 10 と 11 では、これがなくても Xbox コントローラを使えます。ZeroHook の「すべてブロック」で自動起動を止められます。完全に削除するには、設定 > アプリ > インストールされているアプリ で Microsoft Xbox 360 Accessories をアンインストールしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.267",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Snipping Tool crashes and freezes are usually a bug in Snipping Tool itself, not a problem with your PC. Keep it updated: Microsoft Store > Library > Get updates. If it keeps happening: Settings > Apps > Installed apps > Snipping Tool > Advanced options > Terminate, then Repair.",
+      "ja": "Snipping Tool のクラッシュやフリーズは、たいてい Snipping Tool 自体のバグで、PC の問題ではありません。最新の状態にしてください：Microsoft Store > ライブラリ > 更新を取得。繰り返し起きる場合は、設定 > アプリ > インストールされているアプリ > Snipping Tool > 詳細オプション で「終了」してから「修復」してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "we.p2.268",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Ends the Snipping Tool copies that have no window open. A Snipping Tool window you have open is left alone, and Snipping Tool starts again the next time you take a snip. Open any snip you still want to edit first.",
+      "ja": "ウィンドウを開いていない Snipping Tool のコピーを終了します。開いている Snipping Tool のウィンドウはそのままで、次に切り取るときに Snipping Tool はまた起動します。編集したい切り取りがあれば、先に開いてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
