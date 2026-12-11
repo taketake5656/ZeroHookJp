@@ -6314,6 +6314,3786 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "guide.001",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Turns off:",
+      "ja": "オフになるもの：",
+      "count": 17,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.002",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Why:",
+      "ja": "理由：",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.003",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "You keep:",
+      "ja": "そのまま使えるもの：",
+      "count": 9,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.004",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Keep in mind:",
+      "ja": "注意：",
+      "count": 17,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.005",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Services:",
+      "ja": "サービス：",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.006",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Startup entries:",
+      "ja": "スタートアップの項目：",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.007",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Scheduled tasks:",
+      "ja": "タスク：",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.008",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Shown:",
+      "ja": "表示される条件：",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.009",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "On by default:",
+      "ja": "既定でオンになる場合：",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.010",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "In the window:",
+      "ja": "画面の見方：",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.011",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What it does:",
+      "ja": "できること：",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.012",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "For your account:",
+      "ja": "このアカウントの設定：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.013",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Good to know:",
+      "ja": "補足：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.014",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Takes effect:",
+      "ja": "反映されるタイミング：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.015",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Also:",
+      "ja": "ほかにも：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.016",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Also helps:",
+      "ja": "役立つ場合：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.017",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Checked:",
+      "ja": "確認のタイミング：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.018",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What it checks:",
+      "ja": "確認する内容：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.019",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam Input & overlay:",
+      "ja": "Steam 入力とオーバーレイ：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.020",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Xbox button (Game Bar):",
+      "ja": "Xbox ボタン（Game Bar）：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.021",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "USB docks & 2.4 GHz dongles:",
+      "ja": "USB ドックと 2.4 GHz の受信機：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.022",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What it holds:",
+      "ja": "内容：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.023",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "How Restore works:",
+      "ja": "元に戻す仕組み：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.024",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "When it helps:",
+      "ja": "効果がある場合：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.025",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Works with:",
+      "ja": "対応アプリ：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.026",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "MSI Mystic Light:",
+      "ja": "MSI Mystic Light：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.027",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Set it up:",
+      "ja": "設定方法：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.028",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "MSI Afterburner:",
+      "ja": "MSI Afterburner：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.029",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Safety & other tools:",
+      "ja": "安全性とほかのツール：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.030",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Check for updates on start (on by default):",
+      "ja": "起動時に更新を確認（日本語版では既定でオフ）：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.031",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Install updates automatically (off by default):",
+      "ja": "更新を自動でインストール（既定でオフ）：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.032",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Betas:",
+      "ja": "ベータ版：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.033",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Start menu shortcut:",
+      "ja": "スタートメニューのショートカット：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.034",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Taskbar (script):",
+      "ja": "タスク バー（スクリプト版）：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.035",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Administrator rights:",
+      "ja": "管理者権限：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.036",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Which copy starts:",
+      "ja": "起動するファイル：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.037",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Total line:",
+      "ja": "合計の行：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.038",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Status cards:",
+      "ja": "状態カード：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.039",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Block Everything:",
+      "ja": "すべてブロック：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.040",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Block Selected...:",
+      "ja": "選んでブロック…：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.041",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Exclusions List...:",
+      "ja": "除外リスト…：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.042",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Restore Selected...:",
+      "ja": "選んで元に戻す…：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.043",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Restore Everything:",
+      "ja": "すべて元に戻す：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.044",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Block row:",
+      "ja": "「ブロック：」の行：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.045",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Activity log:",
+      "ja": "ログ欄：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.046",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Running apps:",
+      "ja": "実行中のアプリ：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.047",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Overlay status:",
+      "ja": "オーバーレイの状態：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.048",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Auto-Run:",
+      "ja": "自動実行：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.049",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Overlay DLLs:",
+      "ja": "オーバーレイの DLL：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.050",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Vulkan layers:",
+      "ja": "Vulkan レイヤ：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.051",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Game Bar recording:",
+      "ja": "Game Bar の録画：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.052",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows and browser settings:",
+      "ja": "Windows とブラウザの設定：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.053",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What ZeroHook does",
+      "ja": "ZeroHook の働き",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.054",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Quick start (recommended)",
+      "ja": "クイックスタート（おすすめ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.055",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "The main window",
+      "ja": "メイン画面",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.056",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What blocking changes",
+      "ja": "ブロックすると変わること",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.057",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Undoing changes",
+      "ja": "元に戻す方法",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.058",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "restart Windows afterwards.",
+      "ja": "オンにしたら Windows を再起動してください。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.059",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam Fossilize (on by default)",
+      "ja": "Steam Fossilize（既定でオン）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.060",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam web helper (on by default, Steam only)",
+      "ja": "Steam Web ヘルパ（既定でオン、Steam がある PC のみ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.061",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AI services (on by default)",
+      "ja": "AI サービス（既定でオン）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.062",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Telemetry (on by default)",
+      "ja": "テレメトリ（既定でオン）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.063",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows extras (on by default)",
+      "ja": "Windows の追加機能（既定でオン）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.064",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Updaters (off by default)",
+      "ja": "自動更新ツール（既定でオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.065",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Browser AI models (off by default)",
+      "ja": "ブラウザの AI モデル（既定でオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.066",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Privacy (off by default)",
+      "ja": "プライバシー（既定でオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.067",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Game Bar background (off by default)",
+      "ja": "Game Bar の常駐（既定でオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.068",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Game launchers (none by default)",
+      "ja": "ゲームランチャ（既定ではなし）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.069",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Controllers (More row)",
+      "ja": "コントローラ（「その他：」の行）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.070",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows tweaks (none by default)",
+      "ja": "Windows の調整（既定ではなし）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.071",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Game Mode list (nothing added by default)",
+      "ja": "ゲームモード一覧（既定では追加なし）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.072",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "RGB protector (experimental, off by default)",
+      "ja": "RGB プロテクタ（試験的、既定でオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.073",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "OC / UV & GPU tools (More row, off by default)",
+      "ja": "OC / UV と GPU ツール（「その他：」の行、既定でオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.074",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Updates (bottom of the window)",
+      "ja": "更新（画面の下部）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.075",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Taskbar and Start menu",
+      "ja": "タスク バーとスタートメニュー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Guide - ZeroHook",
+      "ja": "ガイド - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "ZeroHook Guide",
+      "ja": "ZeroHook ガイド",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "How ZeroHook works, what each option and tab does, and how to undo anything",
+      "ja": "ZeroHook の仕組み、各項目とタブの説明、元に戻す方法",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Start here",
+      "ja": "はじめに",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Options",
+      "ja": "オプション",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Tabs &amp; tools",
+      "ja": "タブとツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "What gets blocked",
+      "ja": "ブロックの対象",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Questions",
+      "ja": "よくある質問",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.09",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Tips &amp; files",
+      "ja": "ヒントとファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.10",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.x.11",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AboutInfoWindow",
+      "en": "Tip: point at a button or option in ZeroHook with the mouse to see what it does.",
+      "ja": "ヒント：ボタンや項目にマウスを合わせると、説明が表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.076",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "New to ZeroHook? The first two cards are all you need. The other tabs explain every option and tool.",
+      "ja": "ZeroHook が初めての方は、最初の 2 枚のカードだけ読めば十分です。ほかのタブでは、すべての項目とツールを説明しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.077",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Blocks the overlay and capture DLLs that Steam, Discord, NVIDIA, AMD and other apps load into your games, also when their overlay is switched off, together with their Vulkan layers and Windows' background game recording.",
+      "ja": "Steam、Discord、NVIDIA、AMD などのアプリがゲームに読み込ませるオーバーレイやキャプチャの DLL を（オーバーレイがオフのときに読み込まれるものも）ブロックします。Vulkan レイヤと Windows のバックグラウンド録画もブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.078",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Stops vendor software from running in the background: RGB and motherboard suites, telemetry, updaters and AI helpers no longer start with Windows.",
+      "ja": "メーカー製ソフトの常駐を止めます。RGB やマザーボードのソフト、テレメトリ、自動更新ツール、AI のヘルパは、Windows と一緒に起動しなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.079",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What you get: smoother frame pacing and better 1% lows, more free RAM, and less background work for the CPU and GPU.",
+      "ja": "効果：フレームペーシングが滑らかになり、1% lows が向上します。空きメモリが増え、CPU と GPU の裏側の負荷が減ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.080",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Nothing is deleted and nothing keeps running in the background. Every change can be undone with one click.",
+      "ja": "何も削除せず、何も常駐しません。すべての変更は、ワンクリックで元に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.081",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "1. Tick every option in the Block row under the buttons, then click Block Everything. NVIDIA telemetry is fine to tick as long as you don't need to open the NVIDIA app: while it's ticked, the app shows an error; untick it to open the app again. The first time, it asks which overlays and apps you want to keep; click FPS cost (or Overlay & app FPS cost at the bottom-left of the main window) to see typical FPS, frame-time and memory cost.",
+      "ja": "1. ボタンの下の「ブロック：」の行の項目をすべてオンにして、「すべてブロック」をクリックします。「NVIDIA テレメトリ」は、NVIDIA App を開く必要がなければオンにして問題ありません（オンの間はエラーになります。オフにするとまた開けます）。初回は、残したいオーバーレイやアプリを選ぶ画面が出ます。「FPS への影響」（メイン画面の左下では「オーバーレイとアプリの FPS への影響」）をクリックすると、FPS、フレームタイム、メモリへのおおよその影響がわかります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.082",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "2. Auto-Run turns on with it. About a minute after every sign-in it blocks again whatever an update turned back on, and when Steam, Epic / EOS, GOG Galaxy, EA app, Ubisoft Connect or Discord is installed, a lightweight companion task also re-applies their overlay and Vulkan layer blocks 20 seconds after they start.",
+      "ja": "2. 自動実行も一緒にオンになります。サインインのたびに約 1 分後、更新で元に戻ったものをもう一度ブロックします。Steam、Epic / EOS、GOG Galaxy、EA app、Ubisoft Connect、Discord のどれかがあれば、それらの起動から 20 秒後にオーバーレイと Vulkan レイヤのブロックをもう一度適用する、軽い補助タスクも動きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.083",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "3. Restart Windows, then check that your RGB lighting, mouse and keyboard software and controllers still work.",
+      "ja": "3. Windows を再起動して、RGB ライティング、マウスとキーボードのソフト、コントローラが動くか確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.084",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "4. Something stopped working? Restore Selected... brings back just that item; add it to the Exclusions List so it stays. Restore Everything undoes it all.",
+      "ja": "4. 何かが動かなくなったら、「選んで元に戻す…」でその項目だけを元に戻し、除外リストに追加してください。「すべて元に戻す」を使うと、全部元に戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.085",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Using RGB lighting? Turn on RGB protector (in the More row below the Block checkboxes): your RGB app sets the lighting at sign-in and closes again, so it isn't polling your hardware while you play, which helps 1% lows.",
+      "ja": "RGB ライティングを使っている場合は、RGB プロテクタ（「ブロック：」の下の「その他：」の行）をオンにしてください。RGB アプリは、サインイン時にライティングを設定したらまた閉じます。プレイ中にハードウェアを監視しないので、1% lows の向上に役立ちます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.086",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Once it's set up, you can close ZeroHook: it doesn't need to run in the background. Auto-Run does its work at sign-in, and with Install updates automatically ticked it also updates ZeroHook and applies new blocks.",
+      "ja": "設定が終わったら、ZeroHook は閉じて大丈夫です。常駐する必要はありません。自動実行はサインイン時に動きます。「更新を自動でインストール」をオンにすると、自動実行が ZeroHook の更新と新しいブロックの適用も行います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.087",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Prefer a lighter touch? Block Overlay Hooks Only blocks just overlays, Vulkan layers and Game Bar recording, and leaves services, startup apps and tasks alone, and so does the Auto-Run it turns on. Or use Block Selected... to pick individual items yourself - turning Auto-Run on afterwards lets you choose 'Keep only my N blocked items' so unselected items stay untouched.",
+      "ja": "もっと軽く使いたい場合は、「オーバーレイのフックだけブロック」を使ってください。オーバーレイ、Vulkan レイヤ、Game Bar の録画だけをブロックし、サービス、スタートアップ アプリ、タスクには触れません（一緒にオンになる自動実行も同じです）。「選んでブロック…」で項目を 1 つずつ選ぶこともできます。そのあとで自動実行をオンにするときは、ブロックした項目だけを保つ選択肢を選べるので、選んでいない項目はそのままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.088",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "everything ZeroHook blocks on this PC as one number, split into hooks, Vulkan layers, services, startup apps and tasks, and Windows and browser settings. Kept items and unticked options aren't counted.",
+      "ja": "この PC で ZeroHook がブロックするものの合計です。フック、Vulkan レイヤ、サービス、スタートアップ アプリとタスク、Windows とブラウザの設定に分けて表示します。残す項目と、オフにした項目の対象は数えません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.089",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Auto-Run, overlay hooks, Vulkan layers, services, startup apps and tasks, and Windows and browser settings. Click a card to filter the log to its items (the Auto-Run card shows the task's details). Reapply on the Vulkan card turns Steam's layers off again right away.",
+      "ja": "自動実行、オーバーレイのフック、Vulkan レイヤ、サービス、スタートアップ アプリとタスク、Windows とブラウザの設定の状態です。カードをクリックすると、ログ欄がその項目だけになります（自動実行のカードではタスクの詳細を表示）。Vulkan のカードの「再適用」は、Steam のレイヤをすぐにまたオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.090",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "blocks every listed item that isn't on your Exclusions List, plus what the ticked options cover.",
+      "ja": "除外リストにないすべての項目と、オンにした項目の対象をブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.091",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "blocks only the items you tick, out of the ones that are still active, with the same quick selects. Items on your Exclusions List and the items of options you haven't ticked aren't listed. It doesn't turn Auto-Run on by itself; clicking Auto-Run: OFF afterwards lets you choose 'Keep only my N blocked items' so Auto-Run only re-applies your blocked items (and later Block Selected... / Restore Selected... actions update that list automatically).",
+      "ja": "まだ有効な項目の中から、チェックを付けたものだけをブロックします。「まとめて選択」も使えます。除外リストにある項目と、オフにした項目の対象は表示しません。これだけでは自動実行はオンになりません。あとで「自動実行：OFF」をクリックすると、ブロックした項目だけを保つ選択肢を選べます。この場合、自動実行はその項目だけをもう一度ブロックし、「選んでブロック…」や「選んで元に戻す…」を使うと対象の一覧も自動で更新されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.092",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "items ZeroHook never blocks. What you already excluded is listed first, under ALREADY EXCLUDED. Keeping an app's startup entry also keeps its services, so the app doesn't ask for admin rights at every start, and keeping RivaTuner's (RTSS) hook DLLs keeps its start with Windows. Quick selects tick whole groups, such as RGB & peripherals, controllers or recording & streaming, and show how many items each covers.",
+      "ja": "ZeroHook がブロックしない項目の一覧です。すでに除外した項目は、先頭の「除外済み」に表示されます。アプリのスタートアップの項目を残すと、そのサービスも残ります（起動のたびに管理者権限を求められないようにするため）。RivaTuner（RTSS）のフックの DLL を残すと、Windows との同時起動も残ります。「まとめて選択」では、RGB と周辺機器、コントローラ、録画と配信などのグループを一度に選べます（対象の件数も表示します）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.093",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "puts back only the items you tick, the way they were before ZeroHook, with the same quick selects. If Auto-Run is in selected-items-only mode, restored items are removed from Auto-Run's list automatically; otherwise add them to the Exclusions List or Auto-Run will block them again at the next sign-in.",
+      "ja": "チェックを付けた項目だけを、ZeroHook を使う前の状態に戻します。「まとめて選択」も使えます。自動実行が「選んだ項目だけ」の場合、元に戻した項目は自動実行の一覧から自動で外れます。それ以外の場合は、除外リストに追加しないと、次のサインインでまたブロックされます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.094",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "puts everything ZeroHook blocked back the way it was before and turns Auto-Run off. What was already off before ZeroHook stays off, unless you tick the box in its window.",
+      "ja": "ZeroHook がブロックしたものをすべて元の状態に戻し、自動実行をオフにします。ZeroHook を使う前からオフだったものは、画面のチェックを付けない限りオフのままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.095",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "the options. Each one applies as soon as you tick or untick it; the Options tab explains them. RGB protector, Windows tweaks, Game Mode list, Game launchers, Controllers and OC / UV & GPU tools sit in the More row right underneath and open their own windows.",
+      "ja": "ブロックする対象の項目です。オンとオフはすぐに反映されます。詳しくは「オプション」タブを見てください。その下の「その他：」の行には、別の画面を開く RGB プロテクタ、Windows の調整、ゲームモード一覧、ゲームランチャ、コントローラ、OC / UV と GPU ツールがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.096",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "what ZeroHook found and its state, grouped by app. Click [+] to open a group. Use Search items... to filter by keyword across all items (matching groups expand automatically), App filter to show one app, Reset View to clear search and filters, and Full Rescan to scan everything, your games included.",
+      "ja": "ZeroHook が見つけたものとその状態を、アプリごとに表示します。[+] をクリックするとグループが開きます。「項目を検索…」で全項目から検索（一致したグループは自動で開きます）、「アプリ」で 1 つのアプリに絞り込み、「表示をリセット」で検索と絞り込みを解除、「すべて再スキャン」でゲームも含めてすべてスキャンし直します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.097",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "next to Overlay status above the activity log. Lists watched apps that are open right now (launchers, overlays, RGB, GPU tuning tools, hardware monitors) with tips and inline [Disable Power percent] / [Auto-close at sign-in] toggles for supported GPU tools; ZeroHook never closes open apps here on its own. Turns yellow only when an active warning needs attention (such as Afterburner GPU Power percent polling, two hardware monitors running together, or RTSS running while its hooks are blocked).",
+      "ja": "ログ欄の上、「オーバーレイの状態」の隣にあります。いま開いている対象アプリ（ランチャ、オーバーレイ、RGB、GPU 調整ツール、ハードウェアモニタ）をヒントと一緒に表示します。対応する GPU ツールでは、Power percent の無効化やサインイン時の自動終了も切り替えられます。ここでアプリを勝手に閉じることはありません。黄色になるのは、注意が必要なときだけです（Afterburner の GPU Power percent の監視、ハードウェアモニタの同時使用、フックをブロックしたままの RTSS の実行など）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.098",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "per app, which overlay DLLs were found, blocked or not found, and Xbox Game Bar: its recording, whether it may run in the background, and whether it runs now.",
+      "ja": "アプリごとに、オーバーレイの DLL がブロック済みか、有効か、見つからないかを表示します。Xbox Game Bar については、録画、バックグラウンドでの動作、いま動いているかも表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.099",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "turns the sign-in task (ZeroHook_AutoBlock) on or off. It runs once, about a minute after you sign in, and then exits. It follows your chosen scope: everything under your ticked options after Block Everything, only the overlay hooks after Block Overlay Hooks Only, or selected items only if you turned Auto-Run on after Block Selected... and chose to keep only your blocked items. When Steam, Epic / EOS, GOG Galaxy, EA app, Ubisoft Connect or Discord is installed, it also registers a lightweight companion task (ZeroHook_LauncherReapply) that re-applies their overlay and Vulkan layer blocks 20 seconds after they start (respecting your Exclusions List and selected-items scope). Clicking Auto-Run: ON asks to confirm first and lists what stops (launcher relaunch task, RGB protector, OC / UV auto-close, or sign-in updates if enabled) while keeping your current blocks and any selected-items list saved. Each Windows account that uses ZeroHook has its own.",
+      "ja": "サインイン時のタスク（ZeroHook_AutoBlock）をオンまたはオフにします。サインインの約 1 分後に 1 回動いて終了します。対象は選び方によって変わります。「すべてブロック」のあとはオンにした項目すべて、「オーバーレイのフックだけブロック」のあとはオーバーレイのフックだけ、「選んでブロック…」のあとでブロックした項目だけを保つ選択肢を選んだ場合は、その項目だけです。Steam、Epic / EOS、GOG Galaxy、EA app、Ubisoft Connect、Discord のどれかがあれば、軽い補助タスク（ZeroHook_LauncherReapply）も登録し、起動の 20 秒後にオーバーレイと Vulkan レイヤのブロックをもう一度適用します（除外リストと選んだ項目に従います）。「自動実行：ON」をクリックすると、確認の画面が出て、止まるもの（ランチャの補助タスク、RGB プロテクタ、OC / UV ツールの自動終了、サインイン時の更新のうち有効なもの）を表示します。現在のブロックと選んだ項目の一覧は残ります。自動実行は、ZeroHook を使う Windows アカウントごとに別々です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.100",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "a Deny (Read and Execute) permission for Everyone, so no program can load the file. The file itself isn't changed.",
+      "ja": "Everyone に「拒否」（読み取りと実行）のアクセス許可を設定し、どのプログラムからも読み込めないようにします。ファイル自体は変更しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.101",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "marked as disabled in the registry.",
+      "ja": "レジストリで無効の印を付けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.102",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "background recording, the controller's Xbox button opening Game Bar, and Game Bar's 'Show tips when I start a game' popup are switched off. Windows Game Mode is never touched.",
+      "ja": "バックグラウンド録画、コントローラの Xbox ボタンで Game Bar を開く機能、ゲーム開始時の Game Bar のヒント表示をオフにします。Windows のゲームモードには触れません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.103",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "set to Manual and stopped, so they no longer start with Windows. An app can still start them when you open it. Windows' telemetry service (DiagTrack, under Windows extras) is set to Disabled instead, because Windows would start it again otherwise.",
+      "ja": "「手動」に設定して停止するので、Windows と一緒に起動しなくなります。アプリを開いたときに、そのアプリがサービスを起動することはあります。Windows のテレメトリのサービス（DiagTrack、「Windows の追加機能」の対象）は、Windows がまた起動してしまうため「無効」にします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.104",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "switched off the way Task Manager does it. Startup shortcuts are moved to a backup folder.",
+      "ja": "タスク マネージャーと同じ方法でオフにします。スタートアップのショートカットは、バックアップ用のフォルダに移します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.105",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "disabled. These are vendor tasks, plus a few of Windows' own for the options that cover them.",
+      "ja": "無効にします。メーカー製のタスクのほか、オンにした項目によっては Windows のタスクも少し含みます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.106",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "set as policies. Unticking an option removes only what ZeroHook set. If your Windows build locks a setting, the log shows NOT AVAILABLE and ZeroHook tries again after the next Windows update.",
+      "ja": "ポリシーとして設定します。項目をオフにすると、ZeroHook が設定したものだけを取り消します。Windows 側で設定がロックされている場合は、ログに NOT AVAILABLE と表示し、次の Windows の更新のあとにもう一度試します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.107",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Restore Selected... puts back single items. Restore Everything puts back everything ZeroHook blocked and turns Auto-Run off.",
+      "ja": "「選んで元に戻す…」は、項目を 1 つずつ元に戻します。「すべて元に戻す」は、ZeroHook がブロックしたものをすべて元に戻し、自動実行をオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.108",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "ZeroHook notes how each item was right before it first blocks it: a service's start type and whether it was running, the Game DVR and Game Bar values, and a Windows or browser setting's earlier value. Restoring puts the item back like that, so a service that was Manual goes back to Manual, not to Automatic.",
+      "ja": "ZeroHook は、最初にブロックする直前の状態を記録します（サービスのスタートアップの種類と実行中かどうか、Game DVR と Game Bar の値、Windows やブラウザの設定の値）。元に戻すときはこの記録に従うので、もともと「手動」だったサービスは、「自動」ではなく「手動」に戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.109",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What was already off before ZeroHook is left alone, because ZeroHook never changed it. Restore Everything has a tick box to switch those items on as well, and Restore Selected... lists them as 'Was off' for you to tick.",
+      "ja": "ZeroHook を使う前からオフだったものは、ZeroHook が変更していないので、そのままにします。「すべて元に戻す」には、それらもオンにするチェックがあります。「選んで元に戻す…」では「元からオフ」と表示され、チェックを付けて選べます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.110",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Items that a version before $UndoRecordSince blocked were never noted. They are switched on, as before: services go back to Automatic start, and startup entries and tasks are enabled. Restore Everything says how many there are.",
+      "ja": "$UndoRecordSince より前のバージョンでブロックした項目には、記録がありません。その場合は従来どおりオンに戻します（サービスは「自動」、スタートアップの項目とタスクは有効）。該当する件数は「すべて元に戻す」の画面に表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.111",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Unticking an option puts back what that option changed.",
+      "ja": "項目をオフにすると、その項目が変えたものが元に戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.112",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows Defender exclusions are separate: see Defender Exclusions in the Tabs & tools tab.",
+      "ja": "Windows Defender の除外は別の扱いです。「タブとツール」タブの「Defender の除外」を見てください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.113",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Each option applies as soon as you tick or untick it, and Block Everything and Auto-Run follow your choices. Unticking puts back only what that option changed. The badge shows whether an option is on now.",
+      "ja": "項目のオンとオフは、すぐに反映されます。「すべてブロック」と自動実行も、この選択に従います。オフにすると、その項目が変えたものだけが元に戻ります。右のラベルは、いまオンかどうかを示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.114",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam's shader-recording Vulkan layer, in games that use Vulkan (DirectX games that run through DXVK or VKD3D included).",
+      "ja": "Vulkan を使うゲーム（DXVK や VKD3D で動く DirectX のゲームを含む）で、シェーダを記録する Steam の Vulkan レイヤ。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.115",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "in some launches Steam makes it run thousands of times every frame, which hurts 1% lows.",
+      "ja": "Steam の起動のしかたによっては、1 フレームに何千回も動き、1% lows が下がるためです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.116",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam's shader pre-caches, which Steam still downloads. Click ? next to the option for the full explanation.",
+      "ja": "Steam のシェーダの事前キャッシュ（Steam が引き続きダウンロードします）。詳しくは、項目の隣の「?」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.117",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "GPU accelerated rendering (GPUAccelWebViewsV3), hardware video decoding (H264HWAccel) and smooth scrolling (SmoothScrollWebViews) in Steam's Chromium web views (HKCU\\Software\\Valve\\Steam).",
+      "ja": "Steam の Chromium 表示の GPU アクセラレーション（GPUAccelWebViewsV3）、ハードウェア動画デコード（H264HWAccel）、スムーズスクロール（SmoothScrollWebViews）（HKCU\\Software\\Valve\\Steam）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.118",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "in a test, GPU accelerated rendering made steamwebhelper.exe do GPU work on every game frame (about 0.24 ms each, 2.55% of GPU time at 104 FPS).",
+      "ja": "テストでは、GPU アクセラレーションがオンだと、steamwebhelper.exe がゲームの毎フレームで GPU を使っていました（1 回約 0.24 ms、104 FPS のとき GPU 時間の 2.55%）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.119",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "takes effect after restarting Steam. Steam's Store and Library may scroll slightly less smoothly on software rendering; untick this if you prefer GPU-accelerated Steam menus.",
+      "ja": "Steam を再起動すると反映されます。Steam のストアとライブラリのスクロールが、少し滑らかでなくなることがあります。GPU を使った表示のほうがよければ、オフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.120",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "the background services of the Claude and ChatGPT desktop apps and Windows AI Components Host (set to Manual), the Claude, ChatGPT (Codex), Gemini and Microsoft Copilot apps starting with Windows, Office Actions Server, and Windows 11's documented policies for Recall, Click To Do, the Settings AI agent (Copilot+ PCs), Paint AI (Cocreator, Image Creator, Generative Fill), Notepad AI and Windows Copilot (23H2 policy).",
+      "ja": "Claude と ChatGPT のデスクトップアプリのバックグラウンドサービスと、Windows AI Components Host（「手動」に設定）。Claude、ChatGPT（Codex）、Gemini、Microsoft Copilot の自動起動、Office Actions Server。さらに、Windows 11 のポリシーで、リコール、クリックして実行、設定の AI エージェント（Copilot+ PC）、ペイントの AI（コクリエイター、Image Creator、生成塗りつぶし）、メモ帳の AI、Windows Copilot（23H2 のポリシー）もオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.121",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "since Windows 11 25H2, Windows AI Components Host starts with Windows and can keep gigabytes of AI models in memory for Recall, Click to Do and AI search in Settings. Windows still starts it when a feature needs it.",
+      "ja": "Windows 11 25H2 以降、Windows AI Components Host は Windows と一緒に起動し、リコール、クリックして実行、設定の AI 検索のために、数 GB の AI モデルをメモリに置き続けることがあります。必要になれば、Windows が起動します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.122",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "chat and Office keep working. If the Claude or ChatGPT app's local agent workspace or sandbox stops working, untick this.",
+      "ja": "チャットと Office はこれまでどおり使えます。Claude や ChatGPT アプリのローカルのエージェント機能やサンドボックスが動かなくなったら、オフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.123",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "things that only send usage data: Firefox's Default Browser Agent, Chrome's usage metrics helper, Office, Visual Studio CEIP/surveys and NVIDIA telemetry tasks and opt-outs, HP Insights Analytics, Canon's printer Extended Survey Program, Autodesk's crash reporter, Lenovo's Universal Device Client (set to Manual), the AMD User Experience Program, Intel Telemetry and Computing Improvement Program, AppsFlyer tracking IDs, and Windows' own feedback, CEIP, FeatureConfig usage telemetry (UsageDataReporting, GovernedFeatureUsageProcessing, UsageDataFlushing, UsageDataReceiver), SustainabilityTelemetry, MRT, PerfTrack, Application Impact Telemetry (AIT), AppCompat inventory and tips tasks.",
+      "ja": "使用状況のデータを送るだけのもの：Firefox の Default Browser Agent、Chrome の使用状況の収集、Office、Visual Studio の CEIP / アンケート、NVIDIA のテレメトリのタスクと設定、HP Insights Analytics、Canon のプリンタの Extended Survey Program、Autodesk のクラッシュ報告、Lenovo の Universal Device Client（「手動」に設定）、AMD User Experience Program、Intel の Telemetry と Computing Improvement Program、AppsFlyer の追跡 ID、Windows のフィードバック、CEIP、FeatureConfig の使用状況（UsageDataReporting、GovernedFeatureUsageProcessing、UsageDataFlushing、UsageDataReceiver）、SustainabilityTelemetry、MRT、PerfTrack、Application Impact Telemetry（AIT）、AppCompat の調査、ヒントのタスク。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.124",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "suggested Store apps that Windows installs by itself, Start, Settings and lock-screen suggestions, Windows 'Suggested' promotional toast notifications, Start and Settings account/OneDrive nags, File Explorer OneDrive/Microsoft 365 banners, suggested apps in Windows Share, and the 'Let's finish setting up your device' and welcome screens after updates.",
+      "ja": "Windows が勝手に入れるおすすめのストアアプリ、スタート、設定、ロック画面のおすすめ、「おすすめ」の通知、スタートと設定のアカウント / OneDrive の催促、エクスプローラーの OneDrive / Microsoft 365 の案内、共有画面のおすすめアプリ、更新後の「デバイスの設定を完了しましょう」やようこそ画面をオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.125",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows turns its tips task (SoftLandingCreativeManagementTask) back on at every sign-in. ZeroHook and Auto-Run turn it off again, and the log shows it in grey as WINDOWS TURNS THIS BACK ON. Nothing else changes.",
+      "ja": "Windows のヒントのタスク（SoftLandingCreativeManagementTask）は、サインインのたびに Windows がオンに戻します。ZeroHook と自動実行がまたオフにし、ログには灰色で WINDOWS TURNS THIS BACK ON と表示されます。ほかに影響はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.126",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "the Windows telemetry service (DiagTrack) and its DiagTrack ETW boot loggers (AutoLogger-Diagtrack-Listener, Diagtrack-Listener), the Compatibility Appraiser (including Windows 11 26H2's MareBackup task) and disk data tasks, the Widgets board, lock-screen widgets and news feed (plus keeping Widgets board and service from running in the background), Phone Link and Cross-Device Resume in the background, Microsoft Teams, Microsoft 365 Companions, Microsoft 365 Copilot (Office Hub), Power Automate and the Microsoft Start feed app starting with Windows, Bing web results, cloud search and search highlights in Windows Search, and the Microsoft Edge WebView2 processes Windows Search keeps in memory (Windows 11, often 100 MB or more). Downloaded Maps Manager is set to Manual.",
+      "ja": "Windows のテレメトリのサービス（DiagTrack）と ETW の起動時の記録（AutoLogger-Diagtrack-Listener、Diagtrack-Listener）、Compatibility Appraiser（Windows 11 26H2 の MareBackup タスクを含む）とディスクのデータ収集のタスク、ウィジェット、ロック画面のウィジェット、ニュースフィード（ウィジェットの常駐も含む）、スマートフォン連携とデバイス間の再開機能の常駐、Microsoft Teams、Microsoft 365 Companions、Microsoft 365 Copilot（Office Hub）、Power Automate、Microsoft Start の自動起動、Windows Search の Bing の Web 検索結果、クラウド検索、検索のハイライト、Windows Search がメモリに置き続ける Microsoft Edge WebView2 のプロセス（Windows 11、多くは 100 MB 以上）。Downloaded Maps Manager は「手動」に設定します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.127",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Widgets, Phone Link and search changes after you sign out, the WebView2 processes after a restart. Searching your apps, files and settings from Start keeps working.",
+      "ja": "ウィジェット、スマートフォン連携、検索の変更はサインアウト後、WebView2 のプロセスは再起動後に反映されます。スタートからのアプリ、ファイル、設定の検索は、これまでどおり使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.128",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "these change how Windows itself works. Without web results, File Explorer's search box also stops listing your recent searches. If Microsoft Store results start showing in Windows Search on some Windows 11 builds, restore Windows Search's WebView2 background processes (Windows 11) via Restore Selected..., add it to the Exclusions List and restart. On Windows 11 24H2/25H2+ Pro/Enterprise, if direct writes to the Widgets policy are locked, ZeroHook uses Windows' local Group Policy as a fallback; if your Windows edition still locks it, turn Widgets off in Settings > Personalisation > Taskbar, and it then shows OFF IN WINDOWS SETTINGS.",
+      "ja": "Windows 自体の動作が変わります。Web の検索結果をオフにすると、エクスプローラーの検索欄に最近の検索も出なくなります。一部の Windows 11 で Microsoft Store の結果が Windows Search に出るようになった場合は、「選んで元に戻す…」で Windows Search の WebView2 のバックグラウンドプロセス（Windows 11）を元に戻し、除外リストに追加して再起動してください。Windows 11 24H2 / 25H2 以降の Pro / Enterprise でウィジェットのポリシーに書き込めない場合は、代わりにローカル グループ ポリシーを使います。それでもロックされている場合は、「設定 > 個人用設定 > タスク バー」でウィジェットをオフにしてください。ZeroHook には OFF IN WINDOWS SETTINGS と表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.129",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "updaters that run on a schedule or at sign-in: Edge, Google, Brave, Opera, Vivaldi, Firefox, Zen Browser, Ubisoft Connect, NVIDIA App, AMD, Ryzen Master, Intel Driver & Support Assistant, Microsoft Office, OneDrive, Zoom, Plex, MEGA, Autodesk Access, Java, HidHide, FxSound, Gyazo, Corel, Cloudflare WARP, Dell Update, Alienware Command Center, GIGABYTE's OnFly X3D installer and more.",
+      "ja": "決まった時刻やサインイン時に動く自動更新ツール：Edge、Google、Brave、Opera、Vivaldi、Firefox、Zen Browser、Ubisoft Connect、NVIDIA App、AMD、Ryzen Master、Intel Driver & Support Assistant、Microsoft Office、OneDrive、Zoom、Plex、MEGA、Autodesk Access、Java、HidHide、FxSound、Gyazo、Corel、Cloudflare WARP、Dell Update、Alienware Command Center、GIGABYTE の OnFly X3D のインストーラなど。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.130",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows Update Delivery Optimization peer-to-peer sharing (updates still download directly from Microsoft), the motherboard's BIOS installing apps at every start (WPBT, which puts back GIGABYTE Update Service or Armoury Crate), and Windows installing a device's companion app by itself when you plug the device in (such as LG's monitor app, which shows McAfee ads). Drivers still install.",
+      "ja": "Windows Update の配信の最適化による PC 間の共有（更新は引き続き Microsoft から直接ダウンロードされます）、マザーボードの BIOS が起動のたびにアプリを入れる機能（WPBT。GIGABYTE Update Service や Armoury Crate を復活させるもの）、デバイスの接続時に Windows がメーカーのアプリを入れる機能（McAfee の広告を出す LG のモニタ用アプリなど）もオフにします。ドライバは引き続きインストールされます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.131",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Firefox and Opera still update when you open them. Chrome and Edge stop checking in the background: open their About page to update them. Office updates from File > Account > Update Options. Dell Update, Dell Command | Update and SupportAssist need their Dell Client Management Service running: untick this before you use them. Leave this off on a laptop with anti-theft software.",
+      "ja": "Firefox と Opera は、開いたときに更新されます。Chrome と Edge はバックグラウンドで確認しなくなるので、「バージョン情報」のページを開いて更新してください。Office は「ファイル > アカウント > 更新オプション」から更新します。Dell Update、Dell Command | Update、SupportAssist は Dell Client Management Service が必要なので、使う前にオフにしてください。盗難対策ソフトを入れたノート PC では、オフのままにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.132",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Chrome downloading Google's on-device AI model (Gemini Nano, about 4 GB, downloaded again if you delete it), Microsoft Edge downloading its own, and both browsers' built-in on-device AI APIs for websites (BuiltInAIAPIsEnabled = 0). A model that was already downloaded is removed.",
+      "ja": "Chrome による Google のデバイス上の AI モデル（Gemini Nano、約 4 GB。削除してもまたダウンロードされます）のダウンロード、Microsoft Edge の AI モデルのダウンロード、両ブラウザの Web サイト向けの AI API（BuiltInAIAPIsEnabled = 0）。ダウンロード済みのモデルは削除されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.133",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Chrome's writing help and on-device scam detection need the model. Chrome and Edge show that they're managed by your organization while this is on; ZeroHook keeps their Secure DNS on automatic, the browsers' default. Restart the browsers if they're open.",
+      "ja": "Chrome の文章作成サポートとデバイス上の詐欺検出には、このモデルが必要です。オンの間、Chrome と Edge には「組織によって管理されています」と表示されます。セキュア DNS は、ブラウザの既定の「自動」を保ちます。ブラウザを開いている場合は、再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.134",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "optional diagnostic data (Windows keeps sending only the required data), inking/typing linguistic telemetry, diagnostic log and crash dump collection sent to Microsoft, the advertising ID, tailored experiences, feedback requests, activity history, Start app-launch tracking, cross-device cloud clipboard sync (keeps local Win+V history), websites accessing your Windows language list (websites fall back to your browser/default language), Windows Settings online tips/help cards, and Edge's optional diagnostic data, ad personalization, third-party search telemetry, Spotlight/feature recommendations, Shopping assistant and failed-URL web suggestions.",
+      "ja": "オプションの診断データ（必須のデータは引き続き Windows が送信）、手書きと入力のデータ、Microsoft に送る診断ログとクラッシュダンプの収集、広告 ID、カスタマイズされたエクスペリエンス、フィードバックの要求、アクティビティの履歴、スタートのアプリ起動の追跡、クリップボードのデバイス間の同期（この PC の Win+V の履歴は残ります）、Web サイトからの Windows の言語一覧の参照（ブラウザの既定の言語になります）、Windows の設定のオンラインのヒント。Edge では、オプションの診断データ、広告のパーソナライズ、他社検索のデータ収集、おすすめの表示、ショッピング機能、開けなかった URL の候補。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.135",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "this is about data sharing, not speed: games don't run faster with it. Unticking gives back your own choices; Windows Settings and Edge show the policy items as managed by your organization. Windows Insiders should leave this off.",
+      "ja": "データの共有に関する設定で、速度には関係ありません（ゲームは速くなりません）。オフにすると、もとの設定に戻ります。オンの間、Windows の設定と Edge では、該当する項目が組織に管理されていると表示されます。Windows Insider の方は、オフのままにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.136",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Xbox Game Bar and Windows 11's Edge Game Assist in-game widget running in the background when you're not using them. Without this they can start on their own and stay in memory.",
+      "ja": "使っていないときの Xbox Game Bar と、Windows 11 の Edge Game Assist ウィジェットの常駐。オフにしておかないと、勝手に起動してメモリに残ることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.137",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Game Bar itself: Win+G still opens it. Its recording and the controller's Xbox button are already off with Block Everything.",
+      "ja": "Game Bar 自体。Win+G で開けます。録画とコントローラの Xbox ボタンは、「すべてブロック」ですでにオフになっています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.138",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "this saves memory, not frames. Pinned widgets, party chat and Xbox notifications stop while Game Bar is closed. It takes effect after you sign out or restart, and Windows Settings shows Game Bar's background setting as managed by your organization. Overlay status, and the log when you click the overlay hooks card, show whether it's blocked.",
+      "ja": "メモリの節約になりますが、FPS は変わりません。Game Bar を閉じている間は、固定したウィジェット、パーティチャット、Xbox の通知が止まります。サインアウトか再起動のあとに反映され、Windows の設定では Game Bar のバックグラウンド設定が組織に管理されていると表示されます。ブロックされているかどうかは、「オーバーレイの状態」か、オーバーレイのフックのカードをクリックしたときのログでわかります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.139",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "NVIDIA telemetry (off by default, shown on PCs with NVIDIA's telemetry)",
+      "ja": "NVIDIA テレメトリ（既定でオフ、NVIDIA のテレメトリがある PC で表示）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.140",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "NVIDIA's telemetry library (NvTelemetryAPI64.dll and its bridge), which DLSS loads into your games.",
+      "ja": "DLSS がゲームに読み込む、NVIDIA のテレメトリのライブラリ（NvTelemetryAPI64.dll とその中継用 DLL）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.141",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "DLSS, Frame Generation and Reflex. Only programs you start, such as games and launchers, are blocked: NVIDIA's own services can still load it, because its LocalSystem Container service crashes without it.",
+      "ja": "DLSS、フレーム生成、Reflex。ブロックするのは、ゲームやランチャなど自分で起動するプログラムだけです。NVIDIA のサービスは、このライブラリがないと LocalSystem Container サービスがクラッシュするため、引き続き読み込めます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.142",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "close running games afterwards. The NVIDIA app and GeForce Experience need the library and won't open while it's blocked, so ZeroHook asks first when one is installed. To use them again, untick it: ZeroHook restarts NVIDIA's background service, so they open right away.",
+      "ja": "オンにしたら、実行中のゲームを閉じてください。NVIDIA App と GeForce Experience はこのライブラリが必要で、ブロック中は開けません。どちらかが入っている場合は、先に確認します。また使うときはオフにしてください。ZeroHook が NVIDIA のバックグラウンドサービスを再起動するので、すぐに開けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.143",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "RTX Dynamic Vibrance (off by default, shown on PCs with NVIDIA's DLSS updates)",
+      "ja": "RTX Dynamic Vibrance（既定でオフ、NVIDIA の DLSS の更新がある PC で表示）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.144",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "NVIDIA's AI colour filter plugin (DeepDVC), which games load together with DLSS even when the effect is off: the copy your NVIDIA driver downloads and the sl.deepdvc.dll copies games ship.",
+      "ja": "効果がオフでも DLSS と一緒にゲームが読み込む、NVIDIA の AI カラーフィルタのプラグイン（DeepDVC）。NVIDIA のドライバがダウンロードしたものと、ゲームに付属する sl.deepdvc.dll が対象です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.145",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "DLSS, Frame Generation and Reflex. RTX Dynamic Vibrance itself stops working in games.",
+      "ja": "DLSS、フレーム生成、Reflex。RTX Dynamic Vibrance 自体は、ゲームで使えなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.146",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "when Windows Errors shows games crashing in the plugin. A broken NVIDIA update of it can crash games that never use the effect.",
+      "ja": "「Windows のエラー」に、このプラグインでゲームがクラッシュした記録がある場合。NVIDIA の更新に問題があると、この効果を使わないゲームもクラッシュすることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.147",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "restart the game afterwards. Steam's file verification may download a blocked copy in a game folder again; Block Everything and Auto-Run block it again.",
+      "ja": "オンにしたら、ゲームを再起動してください。Steam のファイルの整合性チェックで、ゲームフォルダのブロックしたファイルが再ダウンロードされることがあります。その場合は、「すべてブロック」と自動実行がまたブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.148",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AMD overlay (off by default on most PCs, AMD graphics, not tested yet)",
+      "ja": "AMD オーバーレイ（ほとんどの PC で既定でオフ、AMD グラフィックス、未検証）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.149",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AMD's overlay hook (amdihk64.dll / amdihk32.dll), so it can't load into your games, the same way NVIDIA's capture DLL is blocked.",
+      "ja": "AMD のオーバーレイのフック（amdihk64.dll / amdihk32.dll）がゲームに読み込まれないようにします。NVIDIA のキャプチャの DLL と同じ方法でブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.150",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AMD Software with its tuning and per-game settings. Its in-game overlay, metrics overlay and recording stop working.",
+      "ja": "AMD Software の調整とゲームごとの設定。ゲーム内オーバーレイ、パフォーマンス表示、録画は使えなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.151",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "when ZeroHook finds AMD Software or AMD's overlay hook, which AMD's display driver also keeps in its own folder: games can load it from there too. While this is off, Live DLL Hooks shows the hook as KEPT, with [Turn on] to turn this on from there.",
+      "ja": "AMD Software か、AMD のオーバーレイのフックが見つかった場合です。フックは AMD のディスプレイドライバのフォルダにもあり、そこからも読み込まれます。オフの間、ライブ DLL フックでは KEPT と表示され、[Turn on] でオンにできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.152",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "on a PC whose only AMD graphics is the one built into the CPU, next to an NVIDIA or Intel card, also after an update and also without AMD Software, unless you ticked or unticked it yourself or unticked AMD Software. Your games run on that card, so the hook would only get into them. The activity log says so when ZeroHook ticks it.",
+      "ja": "AMD のグラフィックスが CPU 内蔵のものだけで、NVIDIA か Intel のグラフィックスカードがある PC です（更新後や、AMD Software がない場合も）。ただし、自分でオンやオフにした場合や、AMD Software をオフにした場合は除きます。ゲームはグラフィックスカードで動くので、このフックは邪魔になるだけです。ZeroHook がオンにしたときは、ログに表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.153",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AMD Software at startup (off by default on most PCs, PCs with AMD Software, not tested yet)",
+      "ja": "AMD Software の自動起動（ほとんどの PC で既定でオフ、AMD Software がある PC、未検証）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.154",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AMD Software (Adrenalin) starting with Windows, so its background programs don't load AMD's overlay hook into your games; AMD's In-Game Overlay switch only hides the overlay. Also AMD Noise Suppression and AMD's CPU metrics task.",
+      "ja": "AMD Software（Adrenalin）の自動起動。常駐プログラムが AMD のオーバーレイのフックをゲームに読み込ませないようにします（AMD のゲーム内オーバーレイの設定は、表示を消すだけです）。AMD Noise Suppression と AMD の CPU 計測タスクも対象です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.155",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "your graphics driver. Metrics, recording, Instant Replay and per-game controls work again once you open AMD Software yourself.",
+      "ja": "グラフィックスドライバ。AMD Software を自分で開けば、パフォーマンス表示、録画、インスタントリプレイ、ゲームごとの設定も使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.156",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "leave this off if you undervolt or overclock your graphics card in AMD Software, because your tuning may not be applied at sign-in. Takes effect after a restart.",
+      "ja": "AMD Software でグラフィックスカードの低電圧化やオーバークロックをしている場合は、サインイン時に設定が適用されないことがあるので、オフのままにしてください。再起動後に反映されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.157",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "on a PC whose only AMD graphics is the one built into the CPU, next to an NVIDIA or Intel card, also after an update, unless you ticked or unticked it yourself. Your games run on that card, so AMD Software would only put its overlay hook into them. AMD overlay is ticked with it. The activity log says so when ZeroHook ticks it.",
+      "ja": "AMD のグラフィックスが CPU 内蔵のものだけで、NVIDIA か Intel のグラフィックスカードがある PC です（更新後も）。ただし、自分でオンやオフにした場合は除きます。ゲームはグラフィックスカードで動くので、AMD Software はオーバーレイのフックを入れるだけです。「AMD オーバーレイ」も一緒にオンになります。ZeroHook がオンにしたときは、ログに表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.158",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AMD External Events (off by default on most PCs, desktops with built-in AMD graphics)",
+      "ja": "AMD External Events（ほとんどの PC で既定でオフ、AMD の内蔵グラフィックスがあるデスクトップ PC）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.159",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "AMD External Events Utility, a service of AMD's display driver: set to Manual and stopped, with the client it starts in your account (atieclxx.exe), which reads your mouse input in the background.",
+      "ja": "AMD のディスプレイドライバのサービス、AMD External Events Utility。「手動」に設定して停止します。このサービスが起動し、バックグラウンドでマウスの入力を読み取る atieclxx.exe も止まります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.160",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "FreeSync and G-SYNC on your screens: they're connected to the other card, which runs variable refresh on them itself. AMD's service only matters for a screen connected to the AMD graphics, where FreeSync in borderless windowed games needs it (fullscreen works without it).",
+      "ja": "画面の FreeSync と G-SYNC。画面はもう一方のグラフィックスカードにつながっていて、可変リフレッシュレートもそちらが行います。AMD のサービスが必要なのは、AMD のグラフィックスにつないだ画面で、ボーダーレスウィンドウのゲームに FreeSync を使う場合だけです（全画面では不要）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.161",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "only on a desktop whose only AMD graphics is the one built into the CPU, next to an NVIDIA or Intel card, while no screen is connected to the AMD graphics. Never on laptops, handhelds or all-in-ones: their own screen is often wired through the built-in graphics, and Windows can switch it between the two while they run.",
+      "ja": "AMD のグラフィックスが CPU 内蔵のものだけで、NVIDIA か Intel のグラフィックスカードがあり、AMD のグラフィックスに画面をつないでいないデスクトップ PC だけです。ノート PC、携帯ゲーム機、一体型 PC では表示しません。画面が内蔵グラフィックスを経由していることが多く、使用中に切り替わることもあるためです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.162",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "at every launch and sign-in, and by Block Everything. As soon as a screen is connected to the AMD graphics, ZeroHook sets the service back to Automatic and starts it, and once none is, it's set to Manual again. A screen on the motherboard that's switched off or unplugged when ZeroHook looks isn't seen, so it gets FreeSync in borderless windowed games back at the next launch or sign-in. With no screen found at all, nothing changes.",
+      "ja": "起動時、サインイン時、「すべてブロック」の実行時に確認します。AMD のグラフィックスに画面がつながると、サービスを「自動」に戻して起動し、なくなるとまた「手動」にします。確認したときに電源が切れていたり外れていたりする画面は検出できないので、その画面の FreeSync（ボーダーレスウィンドウのゲーム）は、次の起動かサインインのあとに戻ります。画面が 1 つも見つからないときは、何も変えません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.163",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "where it's shown, also after an update, unless you ticked or unticked it yourself. The activity log says so when ZeroHook ticks it.",
+      "ja": "表示される PC ではオンになります（更新後も）。ただし、自分でオンやオフにした場合は除きます。ZeroHook がオンにしたときは、ログに表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.164",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Bonjour (off by default, shown on PCs with Bonjour)",
+      "ja": "Bonjour（既定でオフ、Bonjour がある PC で表示）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.165",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Bonjour's network name lookup add-on (mdnsNSP.dll). Apple's Bonjour, which iTunes, iCloud, some Adobe apps and printer software install, has Windows load it into every program that looks up a network name, your games included.",
+      "ja": "Bonjour のネットワークの名前解決のアドオン（mdnsNSP.dll）。iTunes、iCloud、一部の Adobe アプリ、プリンタのソフトが入れる Apple の Bonjour は、ネットワーク名を調べるすべてのプログラム（ゲームも含む）に、このアドオンを読み込ませます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.166",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "iTunes, iCloud and Bonjour printing: they talk to the Bonjour service directly. Other programs look up .local names, such as a NAS or a printer on your network, with Windows' own resolver.",
+      "ja": "iTunes、iCloud、Bonjour の印刷（Bonjour のサービスと直接通信します）。ほかのプログラムが NAS やプリンタなどの .local の名前を調べるときは、Windows の機能を使います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.167",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "it only answers names that end in .local, so it costs games nothing: tick this if you just want it out of them. Restart your games afterwards. An iTunes, iCloud or Bonjour update can put the file back; Block Everything and Auto-Run block it again. While this is off, Live DLL Hooks shows it as KEPT, with [Turn on].",
+      "ja": ".local で終わる名前にしか応答しないので、ゲームへの負荷はありません。ゲームに読み込ませたくない場合だけ、オンにしてください。オンにしたら、ゲームを再起動してください。iTunes、iCloud、Bonjour の更新で元に戻ることがありますが、「すべてブロック」と自動実行がまたブロックします。オフの間、ライブ DLL フックでは KEPT と表示され、[Turn on] でオンにできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.168",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Office push (off by default, shown on PCs with Microsoft Office)",
+      "ja": "Office のプッシュ通知（既定でオフ、Microsoft Office がある PC で表示）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.169",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Microsoft Office's Office Background Push Maintenance scheduled task (opushutil.exe), which runs at sign-in and daily to maintain Office's push notification channel.",
+      "ja": "Microsoft Office の Office Background Push Maintenance タスク（opushutil.exe）。サインイン時と毎日動き、Office のプッシュ通知の接続を維持します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.170",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Word, Excel, PowerPoint and the rest of Office.",
+      "ja": "Word、Excel、PowerPoint などの Office のアプリ。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.171",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Office and Outlook desktop push notifications (such as live shared-document comments or alerts) may stop until you untick this.",
+      "ja": "Office と Outlook のデスクトップのプッシュ通知（共有ドキュメントのコメントやお知らせなど）が、オフにするまで届かなくなることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.172",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "the launchers you tick starting with Windows: $(@($GameLauncherProfiles.Values | ForEach-Object { $_.Name }) -join ', '). Click Game launchers in the More row below the options.",
+      "ja": "チェックを付けたランチャの自動起動：$(@($GameLauncherProfiles.Values | ForEach-Object { $_.Name }) -join ', ') 。「その他：」の行の「ゲームランチャ」をクリックして選びます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.173",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "each launcher shows whether it starts with Windows now, and if it doesn't, why: it has no startup entry, its entry is empty, or its entry is switched off. Save also switches off a ticked launcher that started with Windows again, and so do Block Everything and Auto-Run.",
+      "ja": "ランチャごとに、Windows と一緒に起動するかどうかと、起動しない理由（スタートアップの項目がない、空、オフ）を表示します。チェックを付けたランチャが、また一緒に起動するようになっていた場合は、「保存」「すべてブロック」、自動実行がオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.174",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "games still open their launcher when you start them, and you can open any launcher yourself. With Auto-Run on, Steam, Epic, GOG Galaxy, EA app, Ubisoft Connect and Discord overlay and Vulkan layer blocks are still re-applied 20 seconds after they start.",
+      "ja": "ゲームを起動すれば、ランチャもこれまでどおり開きます。自分で開くこともできます。自動実行がオンなら、Steam、Epic、GOG Galaxy、EA app、Ubisoft Connect、Discord の起動から 20 秒後に、オーバーレイと Vulkan レイヤのブロックをもう一度適用します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.175",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "connected game controllers right now (Xbox / XInput, PlayStation, Nintendo Switch, Valve Steam Controller and other HID gamepads), Windows' controller services (XboxGipSvc and GameInputSvc, which ZeroHook never blocks or modifies - and warns if another tool disabled one or if Microsoft GameInput is installed twice), Steam overlay status, the controller's Xbox button (Game Bar shortcut), DualSense / PlayStation controller software, and live desktop USB power-saving state.",
+      "ja": "いまつながっているコントローラ（Xbox / XInput、PlayStation、Nintendo Switch、Valve Steam コントローラ、その他の HID ゲームパッド）、Windows のコントローラ用サービス（XboxGipSvc、GameInputSvc。ZeroHook はブロックも変更もしません。ほかのツールで無効にされている場合や、Microsoft GameInput が 2 つ入っている場合は警告します）、Steam オーバーレイの状態、コントローラの Xbox ボタン（Game Bar を開く機能）、DualSense / PlayStation のコントローラのソフト、デスクトップ PC の USB の省電力の状態。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.176",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Xbox controllers and games with Steam Input turned off work fine with the Steam overlay blocked. PlayStation, Switch and other non-Xbox controllers using Steam Input need Steam's GameOverlayRenderer DLLs; click Keep Steam Input DLLs inside this window to allow just those 2 DLLs (keeping Steam's Vulkan overlay layer and Steam Fossilize blocked), or tick the Vulkan overlay option if you also need Shift+Tab or Steam Input menus in Vulkan games.",
+      "ja": "Xbox コントローラと、Steam 入力をオフにしたゲームは、Steam オーバーレイをブロックしても問題ありません。PlayStation や Switch など、Xbox 以外のコントローラで Steam 入力を使う場合は、Steam の GameOverlayRenderer の DLL が必要です。この画面の Keep Steam Input DLLs を押すと、その 2 つの DLL だけを許可します（Steam の Vulkan オーバーレイレイヤと Steam Fossilize はブロックしたまま）。Vulkan のゲームで Shift+Tab や Steam 入力のメニューも使う場合は、Vulkan オーバーレイの項目もオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.177",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "the controller's Xbox button opening Game Bar is separate from Game DVR recording, so you can re-enable the Xbox button shortcut in one click here (or via Exclusions List) while keeping background Game DVR recording off.",
+      "ja": "コントローラの Xbox ボタンで Game Bar を開く機能は、Game DVR の録画とは別です。バックグラウンドの録画はオフのまま、Xbox ボタンだけをこの画面（または除外リスト）からワンクリックで有効に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.178",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "if a wireless or docked controller drops out, reconnecting the dock/dongle or enabling USB power-saving off in More -> Windows tweaks (desktops) often fixes it.",
+      "ja": "無線やドックのコントローラが切断される場合は、ドックや受信機をつなぎ直すか、「その他：」の「Windows の調整」で USB の省電力をオフにすると（デスクトップ PC）、直ることがよくあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.179",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "fifteen optional, 100% reversible Windows tweaks in the Windows tweaks button below the Block row: Fault Tolerant Heap (FTH) off (x64), Sleep Study and Power Efficiency Diagnostics off, MMCSS background CPU reserve (20% -> 10%), Windows 11 Dynamic Lighting off, PCI network adapter (NIC) power-saving off, USB power-saving off (Selective Suspend & USB 3 LPM, AC power, desktops only), PCIe Link State Power Management (ASPM) off (AC power, desktops only), Windows Fast Startup off (keeps Hibernate), File Explorer background preloading off (Windows 11), Win32 Long Paths enabled (remove 260-character limit), Taskbar 'End task' button (Windows 11 23H2+), Startup app delay off (Explorer Serialize, best on SSDs), Snipping Tool background running off (Windows 11; blocks background tasks and pre-launch like Settings > Never while keeping Win+Shift+S working), Communications audio ducking off (stop Windows lowering game volume by 80% on voice chat), and SysMain (SuperFetch) service off (SSDs only; mostly 8-16 GB RAM).",
+      "ja": "「Windows の調整」ボタンの中にある、15 個の任意の調整です。すべて元に戻せます。Fault Tolerant Heap（FTH）をオフ（x64）、スリープ スタディと電力効率の診断をオフ、MMCSS のバックグラウンド用の CPU 確保（20% → 10%）、Windows 11 の動的ライティングをオフ、PCI ネットワーク アダプタ（NIC）の省電力をオフ、USB の省電力をオフ（セレクティブ サスペンドと USB 3 LPM、電源接続時、デスクトップのみ）、PCIe のリンク状態の電源管理（ASPM）をオフ（電源接続時、デスクトップのみ）、高速スタートアップをオフ（休止状態は残る）、エクスプローラーの事前読み込みをオフ（Windows 11）、Win32 の長いパスを有効化（260 文字の制限を解除）、タスク バーの「タスクを終了する」ボタン（Windows 11 23H2 以降）、スタートアップ アプリの遅延をオフ（SSD 向け）、Snipping Tool の常駐をオフ（Windows 11。Win+Shift+S は使えます）、通話時の音量の自動調整をオフ（ボイスチャット中にゲームの音量が 80% 下がるのを防ぐ）、SysMain（SuperFetch）サービスをオフ（SSD のみ。主にメモリ 8～16 GB の PC 向け）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.180",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "every item's original value (including each PCI network adapter's individual power-saving properties and your active power plan's AC indexes) is recorded before changing, so unticking or Restore Everything puts everything back cleanly without resetting Windows networking or power plans.",
+      "ja": "変更する前に、すべての項目の元の値（PCI ネットワーク アダプタごとの省電力の設定と、使用中の電源プランの値を含む）を記録します。項目をオフにするか「すべて元に戻す」を使うと、Windows のネットワークや電源プランを初期化せずに、きれいに元に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.181",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows turns Game Mode on only for the games on its own list. The window shows which of your detected games are on it, and Add puts a game Windows doesn't recognise on the list, the same way as 'Remember this is a game' in Game Bar. Click Game Mode list in the More row below the options.",
+      "ja": "Windows は、自分の一覧にあるゲームだけでゲームモードをオンにします。この画面では、検出したゲームが一覧にあるかどうかがわかります。Windows が認識しないゲームは、Game Bar の「これをゲームとして記憶する」と同じ方法で追加できます。「その他：」の行の「ゲームモード一覧」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.182",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "NOT ON THE LIST means you haven't played the game yet, or Windows doesn't recognise it. LAUNCHER LISTED next to it means only a program that starts the game is on the list, such as an Unreal Engine game's starter, and Windows turns Game Mode on per program. Add takes the game's program that is running now, otherwise its most likely one (a launcher only when the game's folder has nothing else), and shows it before anything is added. Add all does the same for every game that isn't listed, and shows all the programs first. Add a program (.exe)... is for any other game. Remove takes a game off the list again, Remove all added every game ZeroHook added. NOT INSTALLED marks a program that is still on Windows' list but no longer on your PC, because Windows keeps a game on its list after it is uninstalled; Remove not installed takes all of those off.",
+      "ja": "NOT ON THE LIST は、まだ遊んでいないか、Windows が認識していないゲームです。その隣の LAUNCHER LISTED は、Unreal Engine のゲームの起動用プログラムなど、ゲームを起動するプログラムだけが一覧にあるという意味です（ゲームモードはプログラムごとにオンになります）。Add は、いま実行中のゲームのプログラムか、最も可能性の高いプログラムを、確認してから追加します（ランチャを選ぶのは、ゲームのフォルダにほかのプログラムがない場合だけ）。Add all は、一覧にないすべてのゲームをまとめて確認してから追加します。Add a program (.exe)... は、それ以外のゲーム用です。Remove は 1 つを一覧から外し、Remove all added は ZeroHook が追加したゲームをすべて外します。NOT INSTALLED は、PC にはもうないのに Windows の一覧に残っているプログラムです（アンインストールしても残ります）。Remove not installed で、まとめて外せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.183",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "worth it most on a Ryzen 9 with two CCDs (7900X3D, 7950X3D, 9900X, 9950X, 9900X3D, 9950X3D, 9950X3D2, 7945HX3D): AMD's driver keeps a game on one CCD only while Game Mode is on for it, so add all your games. On other CPUs the gain is small: steadier 1% lows when Discord or a browser runs beside the game, and no driver installs or restart prompts mid-game. A few CPU-heavy games lose a little with it, so remove one that feels slower. Add games only, not tools or launchers: Game Mode follows the window in front.",
+      "ja": "CCD が 2 つある Ryzen 9（7900X3D、7950X3D、9900X、9950X、9900X3D、9950X3D、9950X3D2、7945HX3D）で、最も効果があります。AMD のドライバは、ゲームモードがオンのゲームだけを 1 つの CCD に割り当てるので、すべてのゲームを追加してください。ほかの CPU では効果は小さめです（Discord やブラウザと同時に動かすときの 1% lows の安定や、プレイ中のドライバのインストールや再起動の要求の防止）。CPU 負荷の高いゲームの一部は少し遅くなるので、遅く感じたら外してください。追加するのはゲームだけにしてください（ツールやランチャは不可）。ゲームモードは手前のウィンドウに従います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.184",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "a game Windows knows gets on the list by itself the first time you play it, so adding matters for the games it doesn't recognise. Adding the others too gives them Game Mode the same way: ZeroHook's entry is then used in place of Windows' own until you remove it. Game Mode's own switch in Windows Settings isn't changed, and Restore Everything takes the games ZeroHook added off the list again.",
+      "ja": "Windows が知っているゲームは、初めて遊んだときに自動で一覧に入ります。追加が必要なのは、認識されないゲームです。ほかのゲームを追加しても同じようにゲームモードになり、外すまでは Windows の登録の代わりに ZeroHook の登録が使われます。Windows の設定のゲームモード自体は変更しません。「すべて元に戻す」を使うと、ZeroHook が追加したゲームも一覧から外れます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.185",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "your RGB apps stay blocked, but about a minute after you sign in, Auto-Run starts the ones you choose, waits while they set your lighting, then closes them again. A blocked service that an app switched back on meanwhile is blocked again. Needs Auto-Run.",
+      "ja": "RGB アプリはブロックしたまま、サインインの約 1 分後に、選んだアプリだけを自動実行が起動します。ライティングを設定し終わるまで待ってから閉じます。その間にアプリがブロック中のサービスを戻した場合は、またブロックします。自動実行が必要です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.186",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "lighting your devices can hold on their own stays, usually static colours, and that is also how it looks until RGB protector starts your apps after sign-in. Animated effects, and devices that need their app running, go back to their default. NZXT CAM also runs fans and pumps, so it is only blocked if you tick Block NZXT CAM in this window.",
+      "ja": "機器が自分で保持できるライティング（多くは固定色）はそのまま残ります。サインイン後に RGB プロテクタがアプリを起動するまでも、この状態です。アニメーションや、アプリの実行が必要な機器は、既定の状態に戻ります。NZXT CAM はファンとポンプも制御するので、この画面の Block NZXT CAM にチェックを付けたときだけブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.187",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "click RGB protector in the More row below the options, choose apps, set how long each one gets, and use Test now. An RGB app that is on your Exclusions List shows [Move to RGB protector] to take it off the list, block it and tick it there in one step.",
+      "ja": "「その他：」の行の「RGB プロテクタ」をクリックし、アプリを選び、アプリごとの時間を決めて、「今すぐテスト」で確認してください。除外リストにある RGB アプリには [Move to RGB protector] が表示され、リストから外す、ブロックする、チェックを付けるの 3 つを一度に行えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.188",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "dedicated window for GPU/CPU overclocking, undervolting and monitoring tools. Offers opt-in passive sign-in auto-close during Auto-Run (~60 s after sign-in, configurable min wait) for MSI Afterburner, ASUS GPU Tweak III, EVGA Precision X1 and NV-UV Play so a static overclock or undervolt stays applied with zero background polling.",
+      "ja": "GPU / CPU のオーバークロック、低電圧化、監視ツール用の画面です。MSI Afterburner、ASUS GPU Tweak III、EVGA Precision X1、NV-UV Play を、自動実行のときに自動で閉じる設定ができます（サインインの約 60 秒後、最短の待ち時間は変更可能）。固定のオーバークロックや低電圧の設定は残り、バックグラウンドの監視はなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.189",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "shows live GPU Power percent polling status and a 1-click Disable / Restore GPU Power percent polling button (reduces microstutter from 10+ ms GPU driver stalls), plus warns if a software fan curve (SwAutoFanControl=1) is enabled.",
+      "ja": "GPU の Power percent の監視の状態を表示し、ワンクリックで無効化と復元ができます（GPU ドライバが 10 ms 以上止まることによる細かいカクつきを減らします）。ソフトウェアのファンカーブ（SwAutoFanControl=1）が有効な場合は警告します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.190",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "never modifies startup entries and never closes manual launches or during Block Everything. Warns about ASUS GPU Tweak III Power Detector+ per-pin alerts / custom fan curves (and turning OSD off if kept open) and NV-UV Play UV Pilot / DCC / Stabilizer features. Also shows live status and tips for mVolt+, Silicon Tuner, AMD Ryzen Master, Intel XTU, FanControl, Argus Monitor, ThrottleStop and HWiNFO / HWMonitor / GPU-Z / AIDA64, and warns when 2+ hardware monitors run together.",
+      "ja": "スタートアップの項目は変更せず、自分で開いたアプリや「すべてブロック」のときには閉じません。ASUS GPU Tweak III の Power Detector+ のピンごとの警告とファンカーブ（開いたままにする場合は OSD をオフに）や、NV-UV Play の UV Pilot / DCC / Stabilizer については警告します。mVolt+、Silicon Tuner、AMD Ryzen Master、Intel XTU、FanControl、Argus Monitor、ThrottleStop、HWiNFO / HWMonitor / GPU-Z / AIDA64 の状態とヒントも表示し、ハードウェアモニタを 2 つ以上同時に動かしていると警告します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.191",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "asks GitHub whether a newer ZeroHook exists. Nothing about you or your PC is sent.",
+      "ja": "ZeroHook の新しいバージョンがあるかを GitHub で確認します。利用者や PC の情報は送りません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.192",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "installs a newer version and restarts ZeroHook without asking. Auto-Run then also keeps its own copy up to date at sign-in, checked at most every $AutoRunUpdateHours hours.",
+      "ja": "新しいバージョンを確認なしでインストールし、ZeroHook を再起動します。自動実行も、サインイン時に自分のコピーを更新します（確認は最大で $AutoRunUpdateHours 時間ごと）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.193",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "a beta version is also offered newer betas; normal versions only see normal releases.",
+      "ja": "ベータ版には、新しいベータ版も案内されます。通常版には、通常版だけが案内されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.194",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "the checkbox at the bottom of the window adds ZeroHook to your Start menu (works in both ZeroHook.exe and ZeroHook.ps1), to open it from there or right-click and pin it to Start or the taskbar. Untick it to remove the shortcut; Restore Everything leaves it.",
+      "ja": "画面の下部のチェックボックスで、ZeroHook をスタートメニューに追加します（ZeroHook.exe と ZeroHook.ps1 の両方で使えます）。そこから開いたり、右クリックしてスタートやタスク バーにピン留めしたりできます。オフにするとショートカットを削除します。「すべて元に戻す」では削除しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.195",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "run as ZeroHook.ps1, ZeroHook has its own taskbar button and icon, not Windows PowerShell's, so Pin to taskbar pins ZeroHook. Started from that button, the PowerShell console stays hidden.",
+      "ja": "ZeroHook.ps1 で実行したときも、タスク バーには Windows PowerShell ではなく ZeroHook のボタンとアイコンが表示されるので、そのままピン留めできます。そのボタンから起動すると、PowerShell のウィンドウは表示されません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.196",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "ZeroHook.exe and the script's pinned button / Start menu shortcut ask for them straight away, with one UAC prompt and no second PowerShell window.",
+      "ja": "ZeroHook.exe も、スクリプト版のピン留めボタンやスタートメニューのショートカットも、最初に管理者権限を求めます。UAC の確認は 1 回だけで、PowerShell のウィンドウがもう 1 つ開くことはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.197",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "both start ZeroHook's own protected copy in C:\\ProgramData\\ZeroHook, the one Auto-Run uses. Only administrators can change it, and ZeroHook brings it up to date whenever you run a newer version, so the shortcut keeps working after a Quick Start file in Temp is gone.",
+      "ja": "どちらも、自動実行と同じ C:\\ProgramData\\ZeroHook の保護されたコピーを起動します。管理者だけが変更でき、新しいバージョンを実行すると更新されるので、一時フォルダのファイルがなくなってもショートカットは使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.198",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Live DLL Hooks: see what is loaded in a game",
+      "ja": "ライブ DLL フック：ゲームに読み込まれたものを調べる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.199",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Live DLL Hooks: reading the results",
+      "ja": "ライブ DLL フック：結果の見方",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.200",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Defender Exclusions",
+      "ja": "Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.201",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "PC Diagnostics (read-only checks)",
+      "ja": "PC 診断（読み取りだけのチェック）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.202",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows Errors",
+      "ja": "Windows のエラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.203",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Share System Scan",
+      "ja": "システムスキャンを共有",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.204",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Diagnostics menu",
+      "ja": "「診断」メニュー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.205",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Save Report:",
+      "ja": "レポートを保存：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.206",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Open Logs:",
+      "ja": "ログを開く：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.207",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Debug Mode:",
+      "ja": "デバッグモード：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.208",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Export Profile... / Import Profile...:",
+      "ja": "プロファイルを書き出す… / 読み込む…：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.209",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Shader Cache Cleaner...:",
+      "ja": "シェーダキャッシュクリーナ…：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.210",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Change History...:",
+      "ja": "変更履歴…：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.211",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Your user name:",
+      "ja": "ユーザ名の表示：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.212",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Updates and patch notes",
+      "ja": "更新と更新履歴",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.213",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Why these are blocked",
+      "ja": "ブロックする理由",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.214",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Overlays:",
+      "ja": "オーバーレイ：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.215",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "RGB, fan and monitoring apps:",
+      "ja": "RGB、ファン、監視アプリ：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.216",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Hidden web apps:",
+      "ja": "裏で動く Web アプリ：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.217",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Telemetry and updaters:",
+      "ja": "テレメトリと自動更新ツール：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.218",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Other hook DLLs:",
+      "ja": "その他のフックの DLL：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.219",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "None found outside the default folders.",
+      "ja": "既定のフォルダ以外では見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.220",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Apps found in custom folders",
+      "ja": "独自のフォルダで見つかったアプリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.221",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Vulkan implicit layers",
+      "ja": "Vulkan の暗黙のレイヤ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.222",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Startup entries, shortcuts and scheduled tasks",
+      "ja": "スタートアップの項目、ショートカット、タスク",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.223",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Option: Game launchers at startup",
+      "ja": "オプション：ゲームランチャの自動起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.224",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Option: Windows tweaks (none by default)",
+      "ja": "オプション：Windows の調整（既定ではなし）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.225",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Option: RGB protector (experimental)",
+      "ja": "オプション：RGB プロテクタ（試験的）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.226",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Will my games run faster?",
+      "ja": "ゲームは速くなりますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.227",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "My RGB lighting went back to rainbow or default",
+      "ja": "RGB ライティングが虹色や既定の状態に戻りました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.228",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Something I blocked came back",
+      "ja": "ブロックしたものが元に戻っていました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.229",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "A blocked service is still running",
+      "ja": "ブロックしたサービスがまだ動いています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.230",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Why does my user name show as %USERNAME%?",
+      "ja": "ユーザ名が %USERNAME% と表示されるのはなぜですか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.231",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "My account isn't an administrator",
+      "ja": "自分のアカウントが管理者ではありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.232",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "This PC has more than one Windows account",
+      "ja": "この PC に Windows アカウントが複数あります",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.233",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What does NOT AVAILABLE mean?",
+      "ja": "NOT AVAILABLE とはどういう意味ですか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.234",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "My antivirus flagged ZeroHook",
+      "ja": "ウイルス対策ソフトが ZeroHook に警告を出しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.235",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Does ZeroHook connect to the internet?",
+      "ja": "ZeroHook はインターネットに接続しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.236",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "How do I undo everything?",
+      "ja": "すべてを元に戻すには？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.237",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam client settings worth turning off",
+      "ja": "オフにするとよい Steam の設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.238",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Discord settings worth turning off",
+      "ja": "オフにするとよい Discord の設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.239",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "MSI Afterburner & hardware monitoring",
+      "ja": "MSI Afterburner とハードウェアの監視",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.240",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Controllers in Steam games",
+      "ja": "Steam のゲームでのコントローラ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.241",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Core isolation (Memory integrity)",
+      "ja": "コア分離（メモリ整合性）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.242",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Files ZeroHook keeps",
+      "ja": "ZeroHook が保存するファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.243",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Folders searched for DLLs",
+      "ja": "DLL を探すフォルダ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.244",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Option: $($cat.Label)",
+      "ja": "オプション：$($cat.Label)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.245",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "$_ in the Startup folder",
+      "ja": "スタートアップ フォルダの $_",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.246",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "$($GameLauncherProfiles[$glKey].Name):",
+      "ja": "$($GameLauncherProfiles[$glKey].Name)：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.247",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "$($app.Name):",
+      "ja": "$($app.Name)：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.248",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "$($tw.Name):",
+      "ja": "$($tw.Name)：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.249",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "opens the folder with ZeroHook's logs.",
+      "ja": "ZeroHook のログフォルダを開きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.250",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "A game, app or device stopped working after blocking",
+      "ja": "ブロックしたら、ゲームやアプリ、機器が動かなくなりました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.251",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Is ZeroHook safe with anti-cheat and multiplayer games?",
+      "ja": "アンチチートやマルチプレイのゲームで使っても安全ですか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.252",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Playing with mouse and keyboard? Unplug controllers you don't use",
+      "ja": "マウスとキーボードで遊ぶときは、使わないコントローラを外す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.253",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Overlay and hook DLLs ($($TargetDLLs.Count) files)",
+      "ja": "オーバーレイとフックの DLL（$($TargetDLLs.Count) 個）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.254",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Services ($($TargetServicePatterns.Count) names and patterns)",
+      "ja": "サービス（$($TargetServicePatterns.Count) 個の名前とパターン）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.255",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Running in the background (listed, never closed)",
+      "ja": "常駐するアプリ（一覧に出すだけで、閉じません）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.256",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "The other four tabs of the main window, and the tools at the top of it.",
+      "ja": "メイン画面のほかの 4 つのタブと、画面の上部にあるツールの説明です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.257",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "1. Choose a running game or program, or click Pick game window (3s) and switch to the game. Tick Auto-attach to games to start watching by itself whenever a game opens. 32-bit and 64-bit both work.",
+      "ja": "1. 実行中のゲームやプログラムを選ぶか、「ゲーム画面を選ぶ（3 秒）」をクリックしてゲームに切り替えます。「ゲームを自動で監視」をオンにすると、ゲームを開くたびに自動で監視を始めます。32 ビットと 64 ビットの両方に対応しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.258",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "2. Scan once checks one time. Start watching keeps checking while you play and lists DLLs that load or unload under WHILE WATCHING, with the time, even ones that load and unload quickly.",
+      "ja": "2. 「1 回スキャン」は、1 回だけ確認します。「監視を開始」は、プレイ中も確認を続け、読み込まれたり外れたりした DLL を時刻と一緒に WHILE WATCHING に表示します（一瞬だけ読み込まれたものも含む）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.259",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "3. Defender Exclude... adds the selected game's folder or executable to Windows Defender's exclusions.",
+      "ja": "3. 「Defender から除外…」は、選んだゲームのフォルダか実行ファイルを Windows Defender の除外に追加します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.260",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "The first line is the verdict: nothing to worry about, or which overlays are loaded and not blocked, with [Block all] to block them in one click.",
+      "ja": "最初の行が結論です。問題がないか、ブロックされていないオーバーレイがあるかを表示します。[Block all] を押すと、まとめてブロックできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.261",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Red: overlays and capture. Yellow: mods and other third-party DLLs. Grey: the game's own parts (DLSS, FSR, XeSS, the DirectX 12 runtime) and NVIDIA's DLSS updates from your driver. Grey is normal and starts collapsed.",
+      "ja": "赤：オーバーレイとキャプチャ。黄色：Mod などの外部の DLL。灰色：ゲーム自体の部品（DLSS、FSR、XeSS、DirectX 12 のランタイム）と、ドライバによる NVIDIA の DLSS の更新。灰色は正常で、最初は折りたたまれています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.262",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Each hook shows its state on disk: NOT BLOCKED, with [Block] and [Exclude], BLOCKED ON DISK (it was loaded before the block, so restart the game), EXCLUDED, or KEPT when the option that blocks it, Steam Fossilize, AMD overlay or Bonjour, is off. AMD's and Bonjour's have [Turn on], which turns that option on after asking.",
+      "ja": "フックごとに、ディスク上の状態を表示します。NOT BLOCKED はブロックされていません（[Block] と [Exclude] が使えます）。BLOCKED ON DISK は、ブロックの前に読み込まれたものです（ゲームを再起動してください）。EXCLUDED は除外リストにあるもの、KEPT は、対応する項目（Steam Fossilize、AMD オーバーレイ、Bonjour）がオフのものです。AMD と Bonjour のものは、[Turn on] を押すと、確認してから項目をオンにできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.263",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Mods such as ReShade, ReLimiter, OptiScaler, DXVK, Luma and ASI Loader (with its plugin count) are shown for information only and never blocked. Other files from the game's own folder aren't listed: they're part of the game.",
+      "ja": "ReShade、ReLimiter、OptiScaler、DXVK、Luma、ASI Loader（プラグインの数も表示）などの Mod は、参考として表示するだけで、ブロックしません。ゲームのフォルダにあるほかのファイルは、ゲームの一部なので表示しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.264",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Other Third-Party DLLs come from outside the game and Windows folders and aren't signed by Microsoft or the game's publisher, such as antivirus or recording tools.",
+      "ja": "Other Third-Party DLLs は、ゲームや Windows のフォルダの外にあり、Microsoft やゲームの発売元の署名がない DLL です（ウイルス対策ソフトや録画ツールなど）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.265",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Bonjour network name lookup (Apple) and Network add-ons (loaded by Windows) are add-ons that a program you installed registered with Windows' network stack, so Windows loads them into every program that uses the network. Bonjour's only answers .local names, and Block: Bonjour keeps it out. ZeroHook never blocks the other network add-ons: a program can lose its network when one can't load, so remove one by uninstalling its program.",
+      "ja": "Bonjour network name lookup (Apple) と Network add-ons (loaded by Windows) は、インストールしたプログラムが Windows のネットワーク機能に登録したアドオンです。ネットワークを使うすべてのプログラムに読み込まれます。Bonjour のものは .local の名前に応答するだけで、「ブロック：」の行の Bonjour で読み込みを止められます。ほかのアドオンは、読み込めないとプログラムが通信できなくなることがあるので、ZeroHook はブロックしません。不要なら、そのプログラムをアンインストールしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.266",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam Fossilize is only reported for games that use Vulkan, with which of Steam's recording modes the game has.",
+      "ja": "Steam Fossilize は、Vulkan を使うゲームでだけ表示します。Steam のどの記録モードかも表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.267",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "The GAME MODE card and the [GAME MODE] line say whether the program is on Windows' game list, with [Add] if it isn't. Whether Game Mode really turns on can be seen only while Start watching runs and you are in the game, because Windows turns it on only while the game is the window in front: the card then says ON with the time it was last seen, or NOT ON after the game was in front for 10 seconds without it.",
+      "ja": "ゲームモードのカードと [GAME MODE] の行は、プログラムが Windows のゲームモード一覧にあるかどうかを示します（なければ [Add] で追加できます）。ゲームモードが実際にオンになったかどうかは、「監視を開始」の実行中に、ゲームを手前に表示している間だけわかります（Windows は、手前のウィンドウがゲームのときだけオンにするためです）。カードには、オンなら最後に確認した時刻が、ゲームを 10 秒間手前に表示してもオンにならなければ NOT ON が表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.268",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "If Windows has Fault Tolerant Heap (FTH) active on the scanned game after past crashes, an [FTH ACTIVE] warning appears right under [GAME MODE] with a one-click [Clear FTH] link. ZeroHook also runs read-only process health checks (even on anti-cheat games): warns if Windows Efficiency Mode (EcoQoS) or low priority throttles the process ([PROCESS THROTTLED]), shows live system timer resolution and priority ([PROCESS]), and flags stale AppCompatFlags\\\\Layers compatibility overrides on the .exe ([COMPAT FLAGS]).",
+      "ja": "過去のクラッシュにより、スキャンしたゲームで Windows の Fault Tolerant Heap（FTH）が有効な場合は、[GAME MODE] の下に [FTH ACTIVE] の警告と、ワンクリックで解除する [Clear FTH] が表示されます。プロセスの状態も、読み取りだけで確認します（アンチチートのあるゲームでも可）。Windows の効率モード（EcoQoS）や低い優先度で速度が抑えられていれば警告し（[PROCESS THROTTLED]）、システムタイマの分解能と優先度を表示し（[PROCESS]）、.exe に残った古い互換性の設定（AppCompatFlags\\\\Layers）を知らせます（[COMPAT FLAGS]）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.269",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Games with anti-cheat (Easy Anti-Cheat, BattlEye, Vanguard ...) usually hide their DLL list. ZeroHook says so, and the blocks from the first tab still apply.",
+      "ja": "アンチチート（Easy Anti-Cheat、BattlEye、Vanguard など）のあるゲームは、DLL の一覧を隠すことがほとんどです。その場合はそう表示します。最初のタブのブロックは、これまでどおり有効です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.270",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Paths inside the game's folder are shown as <game>\\...; Save Report has the full paths.",
+      "ja": "ゲームのフォルダの中のパスは <game>\\… と表示します。完全なパスは「レポートを保存」で確認できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.271",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Adds your games to Windows Defender's exclusions, so Defender doesn't scan game files and shader caches while you play, which can cause stutter.",
+      "ja": "ゲームを Windows Defender の除外に追加します。プレイ中に Defender がゲームのファイルやシェーダキャッシュをスキャンしなくなるので、カクつきを防げます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.272",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Exclude a whole game library, one game's folder, or a game's executables (.exe). Exclude Game Executables... lists every game with its most likely .exe for you to tick. + Pick Running Game... lists the detected games that are running; + Add Folder... and + Add Executable (.exe)... cover any other game.",
+      "ja": "ゲームのライブラリ全体、ゲームごとのフォルダ、実行ファイル (.exe) を除外できます。Exclude Game Executables... は、すべてのゲームと最も可能性の高い .exe の一覧から選べます。「+ 実行中のゲームを選ぶ…」は、実行中のゲームの一覧を表示します。それ以外のゲームには、「+ フォルダを追加…」と「+ 実行ファイル (.exe) を追加…」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.273",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "'Excluding a folder also excludes its game executables' does both at once and is on by default: + Exclude Folder on a library, Exclude All Libraries and + Folder on a game also exclude every .exe of each detected game in that folder, the files the game's Executables window lists, and removing such a folder's exclusion also removes the .exe exclusions ZeroHook added for the games in it. Untick it to exclude only folders.",
+      "ja": "「フォルダを除外するときに実行ファイルも除外する」設定は、既定でオンです。オンの場合、ライブラリの + Exclude Folder、Exclude All Libraries、ゲームの + Folder を使うと、そのフォルダにある検出済みのゲームの .exe もすべて除外します（Executables の画面に出るファイル）。フォルダの除外を削除すると、ZeroHook が追加した .exe の除外も削除されます。フォルダだけを除外したい場合は、オフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.274",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "A folder exclusion skips every file in that folder. An executable (process) exclusion skips the files that game opens while it runs, wherever they are. Excluding both covers the most: the executable adds what the game opens outside its folder, such as shader caches and DLSS files the NVIDIA driver keeps elsewhere.",
+      "ja": "フォルダの除外は、そのフォルダのすべてのファイルをスキャンの対象から外します。実行ファイル（プロセス）の除外は、ゲームが実行中に開いたファイルを、場所に関係なく対象から外します。両方を使うと、最も広く除外できます（シェーダキャッシュや、NVIDIA のドライバが別の場所に置く DLSS のファイルなど、フォルダの外のファイルも対象になります）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.275",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Every exclusion Windows Defender has is listed with a Remove button, and Remove Selected... removes the ones you tick. The ones added through ZeroHook have a ZeroHook badge, the tab's title shows how many there are, and Remove ZeroHook Exclusions removes only those.",
+      "ja": "Windows Defender のすべての除外を、削除ボタン付きで一覧表示します。「選んで削除…」では、チェックを付けたものを削除できます。ZeroHook で追加したものには ZeroHook の印が付き、タブ名に件数が出ます。「ZeroHook の除外を削除」は、その除外だけを削除します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.276",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Nothing is excluded by itself, and whole drives, Windows folders and broad folders such as Program Files, Downloads or your user folder can't be excluded.",
+      "ja": "自動で除外されるものはありません。ドライブ全体、Windows のフォルダ、Program Files、ダウンロード、ユーザフォルダなどの広いフォルダは除外できません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.277",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Know the cost: Defender doesn't check files in an excluded folder, so a virus there isn't caught, mods and downloads included. Only exclude games you trust and play now, and remove a game's exclusion when you stop playing it.",
+      "ja": "注意：除外したフォルダのファイルは Defender が確認しないので、そこにウイルスがあっても検出されません（Mod やダウンロードしたファイルも含む）。信頼できて、いま遊んでいるゲームだけを除外し、遊ばなくなったら除外を削除してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.278",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Restore Everything leaves these exclusions alone, unless you tick 'Restore Everything also removes the exclusions ZeroHook added' on the tab.",
+      "ja": "「すべて元に戻す」を使っても、これらの除外は残ります。一緒に削除するには、Defender の除外タブの、「すべて元に戻す」で除外も削除する設定をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.279",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Read-only hardware and Windows checks in one tab; ZeroHook changes nothing here.",
+      "ja": "ハードウェアと Windows の状態を調べる、読み取りだけのチェックです。ここでは何も変更しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.280",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "PC Health Check: checks 14 common gaming PC settings at a glance (plus an automatic card on dual-CCD Ryzen 9 X3D CPUs) - RAM speed (XMP/EXPO) and channel layout, each monitor's refresh rate against its max and EDID preferred Hz, Resizable BAR (ReBAR / SAM), Hardware Accelerated GPU Scheduling (HAGS), GPU PCIe link width and generation (catches x8/x4 lane drops), NVMe PCIe link width and generation (catches x2/x1 drops and slower M.2 slots), Windowed games optimizations plus live NVIDIA G-SYNC / AMD FreeSync and Windows VRR status, Windows Game Mode, Dual-CCD Ryzen X3D core parking (verifies amd3dvcacheSvc, AMD PPM, Balanced power plan and Game Mode on X3D CPUs), active Power Plan plus desktop AC USB Selective Suspend, USB 3 Link Power Management, PCIe ASPM and Windows Fast Startup, Core isolation (VBS / Memory integrity), Fault Tolerant Heap (FTH), Windows Error Reporting (WerSvc), Windows page file, and Drive health (SMART).",
+      "ja": "PC の健全性チェック：ゲーム用 PC でよくある 14 項目の設定を、ひと目で確認します（CCD が 2 つある Ryzen 9 X3D では、専用のカードも追加）。メモリの速度（XMP / EXPO）とチャネル構成、モニタごとのリフレッシュレート（最大値と EDID の推奨値との比較）、Resizable BAR（ReBAR / SAM）、ハードウェア アクセラレータによる GPU スケジューリング（HAGS）、GPU の PCIe のレーン数と世代（x8 / x4 への低下を検出）、NVMe の PCIe のレーン数と世代（x2 / x1 への低下や遅い M.2 スロットを検出）、ウィンドウ ゲームの最適化と NVIDIA G-SYNC / AMD FreeSync / Windows の VRR の状態、Windows のゲームモード、CCD が 2 つの Ryzen X3D のコアパーキング（amd3dvcacheSvc、AMD PPM、「バランス」の電源プラン、ゲームモードを確認）、電源プラン（デスクトップでは USB のセレクティブ サスペンド、USB 3 のリンクの電源管理、PCIe の ASPM、高速スタートアップも）、コア分離（VBS / メモリ整合性）、Fault Tolerant Heap（FTH）、Windows エラー報告（WerSvc）、ページ ファイル、ドライブの状態（SMART）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.281",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "DPC & Latency Check: measures active system timer resolution, timer wake-up jitter, per-CPU interrupt/DPC load and per-driver DPC/ISR times for 15, 30, 60 or 120 seconds (after a 3-second hands-off countdown) using Windows' built-in kernel tracer (WPR / logman, no third-party driver), comparing drivers against Microsoft's guidelines (100 us DPC, 25 us ISR), recording your GPU and driver version in the header, and appending a built-in Plain-English Summary for drivers spiking >= 250 us (matching the top summary cards). Click Save as baseline before a GPU driver update (saved to dpc-baseline.json) so later runs automatically append a Comparison vs Saved Baseline table (note: compares kernel driver latency, not user-mode in-game FPS regressions). Leave your PC idle while the check runs so mouse movement or open apps don't skew the results. Includes Copy, Save (.txt), Clear and Clear baseline buttons.",
+      "ja": "DPC と遅延のチェック：システムタイマの分解能、タイマの揺らぎ、CPU ごとの割り込み / DPC の負荷、ドライバごとの DPC / ISR の時間を、15、30、60、120 秒間計測します（3 秒のカウントダウンの後に開始）。Windows 標準のカーネルトレース（WPR / logman）を使い、外部のドライバは不要です。結果は Microsoft の目安（DPC 100 us、ISR 25 us）と比べ、GPU とドライバのバージョンを記録し、250 us 以上の急増があったドライバについては、上のカードと同じ内容のわかりやすい説明を付けます。GPU ドライバの更新前に「基準として保存」をクリックすると（dpc-baseline.json に保存）、次回以降は基準との比較表が付きます（比べるのはカーネルのドライバの遅延で、ゲームの FPS ではありません）。マウスの操作やほかのアプリで結果が変わるので、計測中は PC を操作しないでください。コピー、保存 (.txt)、クリア、基準の消去のボタンもあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.282",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "MSI Mode & Interrupts: lists PCI GPU, network, storage, USB and audio controllers, showing whether each uses Message-Signaled Interrupts (MSI) or legacy shared line IRQs and its CPU interrupt affinity policy, with a read-only callout banner flagging MSI/MSI-X-capable devices stuck on legacy Line IRQ or multiple high-bandwidth controllers pinned to the same CPU core.",
+      "ja": "MSI モードと割り込み：PCI の GPU、ネットワーク、ストレージ、USB、オーディオのコントローラを一覧表示し、MSI（Message-Signaled Interrupts）か従来の共有 IRQ か、割り込みを処理する CPU の設定を示します。MSI / MSI-X に対応しているのに従来の IRQ のままの機器や、負荷の高い複数のコントローラが同じ CPU コアに固定されている場合は、上部に表示します（読み取りだけ）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.283",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Crashes, freezes, graphics driver resets, blue screens, bad shutdowns, hardware errors, low memory, drive errors, CPU slowdowns from power or heat limits, and Windows services that crashed or stopped with an error, recorded by Windows and explained in plain words.",
+      "ja": "Windows が記録したクラッシュ、フリーズ、グラフィックスドライバのリセット、ブルースクリーン、異常なシャットダウン、ハードウェアのエラー、メモリ不足、ドライブのエラー、電力や温度の制限による CPU の低速化、Windows のサービスのクラッシュやエラー停止を、わかりやすく説明します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.284",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Repeats of the same problem are grouped with how many times it happened, and each crash shows how long the program had been running, so a crash at launch stands out from one after hours of play.",
+      "ja": "同じ問題は、発生した回数と一緒にまとめます。クラッシュまでの実行時間も表示するので、起動直後のクラッシュか、長時間プレイした後のクラッシュかがわかります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.285",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Click a type (crashes, freezes ...) to show only that type, and click it again to show everything. Hide this app stops showing a program you don't care about; NEW marks problems since you last looked.",
+      "ja": "種類（クラッシュ、フリーズなど）をクリックすると、その種類だけを表示します。もう一度クリックすると、すべて表示に戻ります。Hide this app を使うと、気にしないプログラムを表示しなくなります。NEW は、前回見たときより後の問題です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.286",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "When a modded game crashes, ZeroHook reads the ReLimiter, UE4SS and ReShade logs in its folder and shows the warnings and errors from that session, the mods that were loaded, and any crash dump UE4SS saved.",
+      "ja": "Mod を入れたゲームがクラッシュした場合は、ゲームのフォルダにある ReLimiter、UE4SS、ReShade のログを読み、そのときの警告とエラー、読み込まれていた Mod、UE4SS が保存したクラッシュダンプを表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.287",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Snipping Tool, NVIDIA's RTX Dynamic Vibrance plugin (sl.deepdvc.dll), the NVIDIA driver's downloaded DLSS copy (160_E658700.bin), Microsoft GameInput, Xbox Service and XBoxStat.exe get notes on what they are and what helps. Snipping Tool's card can close the copies it leaves running in the background.",
+      "ja": "Snipping Tool、NVIDIA の RTX Dynamic Vibrance のプラグイン（sl.deepdvc.dll）、NVIDIA のドライバがダウンロードした DLSS（160_E658700.bin）、Microsoft GameInput、Xbox のサービス、XBoxStat.exe については、説明と対処法を表示します。Snipping Tool のカードでは、常駐しているものを閉じることもできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.288",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "If Windows has Fault Tolerant Heap (FTH) active on any program after repeated crashes, an amber card at the top lists the affected programs with a one-click Clear FTH list button.",
+      "ja": "クラッシュを繰り返したプログラムで Windows の Fault Tolerant Heap（FTH）が有効になっている場合は、上部のオレンジ色のカードに該当するプログラムと、ワンクリックで解除する Clear FTH list ボタンを表示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.289",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "A blue screen shows what its crash file says: the program Windows was working for and the drivers in the crash, each driver from another company with its maker, since one of them is often the cause (and notes when Intel XTU or ThrottleStop runs on the PC, since an unstable undervolt or overclock is a common cause). Copy crash file to Desktop puts the file on your Desktop for whoever is helping you, as Windows keeps crash files in a folder only admins can open. A crash file holds part of what was in memory, so only send it to someone you trust.",
+      "ja": "ブルースクリーンについては、クラッシュファイルの内容を表示します。Windows が処理していたプログラムと、関係していたドライバ（他社製のものは作成元も）がわかります。原因は、このドライバのどれかであることがよくあります。低電圧化やオーバークロックの不安定さもよくある原因なので、Intel XTU や ThrottleStop が動いている場合は知らせます。Copy crash file to Desktop は、調べてくれる人に渡せるように、ファイルをデスクトップにコピーします（元のフォルダは管理者しか開けないため）。クラッシュファイルにはメモリの内容の一部が含まれるので、信頼できる相手にだけ送ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.290",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "ZeroHook only reads these logs; it never clears or changes them.",
+      "ja": "ZeroHook はログを読むだけで、消去や変更はしません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.291",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Saves a zip on your Desktop for GS: services, background programs and their CPU use, scheduled tasks, startup entries, Store apps' startup tasks, Vulkan layers, installed apps and drivers, and which of them ZeroHook already handles. Also the problems Windows recorded in the last 30 days and what blue screens' crash files say (names and codes only; the files stay on your PC), your PC's main parts, Windows Defender's status and how many exclusions it has (numbers only), and your ZeroHook options.",
+      "ja": "GS 向けの zip ファイルをデスクトップに保存します。サービス、常駐プログラムとその CPU 使用率、タスク、スタートアップの項目、ストアアプリのスタートアップタスク、Vulkan レイヤ、インストール済みのアプリとドライバ、そのうち ZeroHook が対応済みのものを含みます。過去 30 日間の Windows の問題とブルースクリーンの内容（名前とコードだけ。ファイルは PC に残ります）、PC の主な構成、Windows Defender の状態と除外の数（数だけ）、ZeroHook の設定も含みます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.292",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "GS uses scans to add new bloat and hooks. A bar above the activity log shows the progress; a scan takes 5 to 30 seconds.",
+      "ja": "GS は、スキャン結果を使って新しい不要アプリやフックを追加します。進行状況はログ欄の上のバーに表示され、5～30 秒で終わります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.293",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Your user name and PC name are hidden. No command lines, documents, browser data or passwords are included, and nothing is uploaded: you send the zip yourself. A random PC ID tells GS which scans came from the same PC; it isn't based on your hardware or account.",
+      "ja": "ユーザ名と PC 名は隠されます。コマンドライン、文書、ブラウザのデータ、パスワードは含みません。自動で送信されることもなく、zip は自分で送ります。同じ PC のスキャンだとわかるように、ランダムな PC ID が付きますが、ハードウェアやアカウントとは関係ありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.294",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "writes a bug report file for GS, with user and computer names masked. Besides the log it has your options, your PC's main parts and antivirus, Windows Defender's status and the exclusions added through ZeroHook, the changes ZeroHook made, recent errors grouped by how often they happened, and your last clicks. Attach the file in Discord or email; a pasted report is usually too long for one message.",
+      "ja": "GS 向けのバグ報告ファイルを作成します。ユーザ名とコンピュータ名は隠されます。ログのほかに、設定、PC の主な構成とウイルス対策ソフト、Windows Defender の状態と ZeroHook で追加した除外、ZeroHook が行った変更、最近のエラー（回数ごとにまとめたもの）、最近のクリック操作を含みます。Discord やメールにはファイルを添付してください（本文に貼り付けると、多くの場合 1 通に収まりません）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.295",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "detailed logging for $DebugModeHours hours, including the Auto-Run task at the next sign-in, then it switches itself off. Turn it on, reproduce the problem, then click Save Report. The Diagnostics button is yellow while it is on.",
+      "ja": "$DebugModeHours 時間だけ詳しいログを記録し（次のサインイン時の自動実行も含む）、その後は自動でオフになります。オンにして問題を再現し、「レポートを保存」をクリックしてください。オンの間、「診断」ボタンは黄色になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.296",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "under PROFILE BACKUP in the Diagnostics menu. Saves or loads your ZeroHook options, Windows tweaks, Game launchers, RGB protector and OC / UV & GPU tools auto-close choices, and Exclusions List as a portable JSON file (user profile paths are normalized to %USERPROFILE% so it is safe to move to another PC). Importing loads your choices without running Block Everything until you click it.",
+      "ja": "「診断」メニューの「プロファイルのバックアップ」にあります。ZeroHook の設定、Windows の調整、ゲームランチャ、RGB プロテクタ、OC / UV と GPU ツールの自動終了の設定、除外リストを、JSON ファイルに保存したり読み込んだりします（ユーザのパスは %USERPROFILE% に置き換えるので、ほかの PC でも使えます）。読み込んだだけではブロックされません。反映するには「すべてブロック」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.297",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "under TOOLS in the Diagnostics menu. On-demand safe cleanup of DirectX, NVIDIA, AMD, Intel and optional (unticked by default) Steam shader caches after driver or game updates; skips locked files and reparse points and never touches game saves or configs.",
+      "ja": "「診断」メニューの「ツール」にあります。ドライバやゲームの更新後に、DirectX、NVIDIA、AMD、Intel のシェーダキャッシュを安全に削除します（Steam のものは任意で、既定ではオフ）。使用中のファイルやリンクは飛ばし、セーブデータや設定には触れません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.298",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "under TOOLS in the Diagnostics menu. Searchable, category-filtered in-app viewer of zerohook-changes.log grouped by date (GUI, Auto-Run and Launcher Reapply sessions).",
+      "ja": "「診断」メニューの「ツール」にあります。zerohook-changes.log の内容を日付ごとに表示し、検索や種類での絞り込みができます（通常の操作、自動実行、ランチャ起動後の再適用）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.299",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "on screen, ZeroHook shows %USERNAME% in place of your Windows user name. Click it in the activity log, the Live DLL Hooks log or a list on the Defender Exclusions tab to see the real name and paths, and click again to hide them. It's hidden again every time ZeroHook starts, and the log file, reports and scans always hide it.",
+      "ja": "画面では、Windows のユーザ名の代わりに %USERNAME% と表示します。ログ欄、ライブ DLL フックのログ、「Defender の除外」タブの一覧でクリックすると、実際の名前とパスを表示し、もう一度クリックすると隠します。ZeroHook を起動するたびに隠した状態に戻り、ログファイル、レポート、スキャンでは常に隠します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.300",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Check for updates, next to the version at the top, asks GitHub for a newer ZeroHook right away.",
+      "ja": "上部のバージョンの隣にある「更新を確認」は、ZeroHook の新しいバージョンがあるかを GitHub ですぐに確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.301",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Patch notes, at the bottom right, list what changed in each version.",
+      "ja": "右下の「更新履歴」には、各バージョンの変更点があります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.302",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "The exact lists ZeroHook works from. Block Everything uses the first cards; each option adds its own list, and only while it's ticked. Anything on your Exclusions List is always left alone.",
+      "ja": "ZeroHook が使っている一覧です。「すべてブロック」は、最初のほうのカードを使います。オプションの一覧は、オンにしている間だけ加わります。除外リストにあるものは、常に対象外です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.303",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "an overlay DLL hooks DirectX or Vulkan inside your game and sits in the path of every frame, so it can add frame-time spikes or input latency. Steam, NVIDIA and others load theirs even when the overlay is switched off.",
+      "ja": "オーバーレイの DLL は、ゲームの中で DirectX や Vulkan にフックし、毎フレームの処理に割り込みます。そのため、フレームタイムの急増や入力の遅延を起こすことがあります。Steam や NVIDIA などは、オーバーレイがオフでも DLL を読み込ませます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.304",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "to animate lighting and show temperatures they read sensors many times a second, often over slow shared connections (the SMBus, the motherboard's embedded controller) or through the GPU driver. One read can take milliseconds and hold up the driver or the CPU core your game uses. Average FPS barely changes; frame pacing and 1% lows get worse.",
+      "ja": "ライティングを動かしたり温度を表示したりするために、センサを 1 秒間に何度も読み取ります。多くは、遅い共有の接続（SMBus やマザーボードの組み込みコントローラ）や GPU ドライバを使います。1 回の読み取りに数ミリ秒かかり、ドライバやゲームが使う CPU コアを待たせることがあります。平均 FPS はほとんど変わりませんが、フレームペーシングと 1% lows が悪くなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.305",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Widgets, Windows Search, Copilot and the Xbox app keep Microsoft Edge WebView2 running, each with its own browser and GPU processes, and Edge itself stays loaded after you close it. They hold RAM and do GPU work while you play.",
+      "ja": "ウィジェット、Windows Search、Copilot、Xbox アプリは、Microsoft Edge WebView2 を動かし続け、それぞれがブラウザと GPU のプロセスを持ちます。Edge 自体も、閉じた後に残ります。メモリを占有し、プレイ中に GPU を使います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.306",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "they wake up on a schedule or at sign-in to send data or check for updates, which costs CPU time, disk and network while you play.",
+      "ja": "決まった時刻やサインイン時に動き、データの送信や更新の確認をします。プレイ中に CPU、ディスク、ネットワークを使います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.307",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "$($_.Group): $(Hide-Username $_.Path)  (from $($_.Source))",
+      "ja": "$($_.Group): $(Hide-Username $_.Path) （検出元：$($_.Source)）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.308",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Found from uninstall entries, running launcher processes, Vulkan layer manifests and launcher registry values, and searched for overlay DLLs like the default folders.",
+      "ja": "アンインストール情報、実行中のランチャ、Vulkan レイヤのマニフェスト、ランチャのレジストリから見つけたフォルダです。既定のフォルダと同じように、オーバーレイの DLL を探します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.309",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Layers whose manifest file name contains: $(@($BlockedLayerKeywords | Where-Object { $BlockedLayerPathKeywords -notcontains $_ }) -join ', '); and Overwolf's and EVGA Precision X1's, found by their folder ($($BlockedLayerPathKeywords -join ', ')). A layer that is only kept in such a folder, such as a game's own layer in a Steam library, is left alone.",
+      "ja": "マニフェストのファイル名に次の語を含むレイヤ：$(@($BlockedLayerKeywords | Where-Object { $BlockedLayerPathKeywords -notcontains $_ }) -join ', ') 。Overwolf と EVGA Precision X1 のレイヤは、フォルダ（$($BlockedLayerPathKeywords -join ', ')）で判別します。Steam ライブラリにあるゲーム自身のレイヤなど、そのフォルダに置かれているだけのものは対象外です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.310",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam Fossilize, Steam's shader-recording layer, follows the Steam Fossilize option (on by default). It normally runs only while a game creates shaders; when Steam turns on pipeline-use recording it runs on every pipeline bind. Right now it is $(if (Get-BlockSteamFossilize) { 'ブロック中' } else { 'ブロックなし' }).",
+      "ja": "シェーダを記録する Steam のレイヤ、Steam Fossilize は、「Steam Fossilize」の項目（既定でオン）に従います。通常はゲームがシェーダを作る間だけ動きますが、Steam がパイプライン使用の記録をオンにすると、パイプラインのバインドのたびに動きます。現在の状態：$(if (Get-BlockSteamFossilize) { 'ブロック中' } else { 'ブロックなし' })",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.311",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Set to Manual and stopped. MSI OLED Care, MSI Center's burn-in protection for OLED screens, is never blocked. On a ROG Ally (where Armoury Crate SE is installed), Armoury Crate SE's services and ROG Screen Manager are kept: the Command Center and Armoury Crate buttons need them. The options add more services; their lists are further down.",
+      "ja": "「手動」に設定して停止します。MSI Center の OLED 画面の焼き付き防止機能である MSI OLED Care は、ブロックしません。ROG Ally（Armoury Crate SE がある場合）では、Command Center と Armoury Crate のボタンに必要な、Armoury Crate SE のサービスと ROG Screen Manager を残します。オプションによって、対象のサービスはさらに増えます（一覧は下のほうにあります）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.312",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Startup entries, Startup-folder shortcuts and non-Microsoft scheduled tasks whose name or program contains one of these words, and MSI Center's Microsoft Store startup task. Short words ($($WholeWordStartupKeywords -join ', ')) only match as whole words, and $($WordStartStartupKeywords -join ', ') only at the start of a word. A OneDrive or Dropbox folder in a program's path doesn't count: a program kept in your OneDrive Documents isn't OneDrive.",
+      "ja": "名前かプログラムに次の語を含む、スタートアップの項目、スタートアップ フォルダのショートカット、Microsoft 以外のタスクと、MSI Center のストアアプリのスタートアップタスクです。短い語（$($WholeWordStartupKeywords -join ', ')）は単語全体が一致した場合だけ、$($WordStartStartupKeywords -join ', ') は単語の先頭が一致した場合だけ対象になります。プログラムのパスに OneDrive や Dropbox のフォルダが含まれるだけでは、対象になりません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.313",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "When one of these programs is running, the activity log lists it with a tip, such as how to turn off NVIDIA Overlay in the NVIDIA app, or that an app whose startup is blocked can simply be closed and won't be back after a restart.",
+      "ja": "これらのプログラムが動いていると、ログ欄にヒントと一緒に表示します（NVIDIA App で NVIDIA オーバーレイをオフにする方法や、自動起動をブロック済みのアプリは閉じれば再起動後も起動しないことなど）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.314",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "$(@($RgbProtectorProfiles.Values | ForEach-Object { if ($_.Tested) { \"$($_.Name) （動作確認済み）\" } else { $_.Name } }) -join ', ').",
+      "ja": "$(@($RgbProtectorProfiles.Values | ForEach-Object { if ($_.Tested) { \"$($_.Name) （動作確認済み）\" } else { $_.Name } }) -join ', ') ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.315",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Never blocks anything itself. Starts these apps at sign-in, then closes them: $(@($RgbProtectorProfiles.Values | ForEach-Object { if ($_.Tested) { \"$($_.Name) （動作確認済み）\" } else { $_.Name } }) -join ', ').",
+      "ja": "これ自体は何もブロックしません。サインイン時に次のアプリを起動し、その後で閉じます：$(@($RgbProtectorProfiles.Values | ForEach-Object { if ($_.Tested) { \"$($_.Name) （動作確認済み）\" } else { $_.Name } }) -join ', ') ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.316",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Not started, with the reason in the RGB protector window: $(@($RgbInfoOnlyApps | ForEach-Object { $_.Name }) -join ', ').",
+      "ja": "起動しないアプリ（理由は RGB プロテクタの画面に表示）：$(@($RgbInfoOnlyApps | ForEach-Object { $_.Name }) -join ', ') ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.317",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Short answers to what people ask most. Not answered here? Click Diagnostics > Save Report and send the file to GS.",
+      "ja": "よくある質問への短い回答です。ここにない場合は、「診断」の「レポートを保存」をクリックし、ファイルを GS に送ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.318",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Mostly smoother rather than faster: fewer frame-time spikes and better 1% lows, because nothing hooks into your game's frames and nothing polls your hardware in the background. Average FPS often barely changes. You also get RAM and CPU time back.",
+      "ja": "速くなるというより、滑らかになります。ゲームのフレームにフックするものや、裏でハードウェアを監視するものがなくなるので、フレームタイムの急増が減り、1% lows が向上します。平均 FPS はほとんど変わらないことが多いです。メモリと CPU の空きも増えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.319",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Use Restore Selected... to put back just that item, then add it to the Exclusions List so Block Everything and Auto-Run leave it alone.",
+      "ja": "「選んで元に戻す…」でその項目だけを元に戻し、除外リストに追加してください。「すべてブロック」と自動実行の対象から外れます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.320",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Many RGB devices only keep your lighting while their app runs. If your device has onboard memory (for example Corsair Device Memory Mode or Logitech On-Board Memory Mode), save your lighting there. Otherwise turn on RGB protector, or add the RGB app to the Exclusions List.",
+      "ja": "RGB 機器の多くは、アプリが動いている間だけライティングを保ちます。本体にメモリがある機器（Corsair の Device Memory Mode や Logitech の On-Board Memory Mode など）なら、そこに保存してください。それ以外の場合は、RGB プロテクタをオンにするか、RGB アプリを除外リストに追加してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.321",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "MSI Mystic Light: LEDKeeper2 sets your saved lighting at sign-in and then keeps running. Block Everything turns it off like the other RGB apps, so keep MSI Mystic Light ticked in RGB protector to have your lighting set at sign-in. None of MSI Center's other services or startup entries need to stay on (or on your Exclusions List) for RGB protector to set your lighting.",
+      "ja": "MSI Mystic Light：LEDKeeper2 がサインイン時に保存済みのライティングを設定し、そのまま動き続けます。「すべてブロック」を使うと、ほかの RGB アプリと同じようにオフになるので、サインイン時にライティングを設定するには、RGB プロテクタで MSI Mystic Light にチェックを付けたままにしてください。MSI Center のほかのサービスやスタートアップの項目は、オンにしておく必要も、除外リストに入れる必要もありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.322",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "App updates, reinstalls and launcher starts can switch items on again. Auto-Run blocks them again about a minute after each sign-in (and 20 seconds after Steam, Epic / EOS, GOG Galaxy, EA app, Ubisoft Connect or Discord starts, following your chosen Auto-Run scope), or click Block Everything again.",
+      "ja": "アプリの更新や再インストール、ランチャの起動で、元に戻ることがあります。自動実行は、サインインの約 1 分後に（Steam、Epic / EOS、GOG Galaxy、EA app、Ubisoft Connect、Discord の起動の 20 秒後にも、自動実行の対象に従って）もう一度ブロックします。「すべてブロック」をもう一度クリックしてもかまいません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.323",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Manual start means it no longer starts with Windows. A service that is already running may keep running until its app closes or Windows restarts, and an app you open can still start it.",
+      "ja": "「手動」は、Windows と一緒に起動しないという意味です。すでに動いているサービスは、アプリを閉じるか Windows を再起動するまで動き続けることがあります。また、アプリを開いたときに起動することもあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.324",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Generally, yes. ZeroHook has no background process or kernel driver, never injects into games, never edits or deletes game or anti-cheat files, and leaves Windows security features that anti-cheats require (Secure Boot, TPM, VBS / Memory integrity) untouched - it only stops third-party overlays and vendor bloatware from loading.",
+      "ja": "基本的には安全です。ZeroHook には、常駐するプロセスもカーネルドライバもありません。ゲームに何かを注入したり、ゲームやアンチチートのファイルを変更、削除したりすることもありません。アンチチートが必要とする Windows のセキュリティ機能（セキュア ブート、TPM、VBS / メモリ整合性）にも触れません。外部のオーバーレイとメーカー製の不要なソフトが読み込まれないようにするだけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.325",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "In rare cases a launcher's integrity check or an anti-cheat can still react to a blocked overlay DLL (or a game may need its launcher's overlay for invites): restore that app's DLLs with Restore Selected... and add them to the Exclusions List.",
+      "ja": "まれに、ランチャの整合性チェックやアンチチートが、ブロックされたオーバーレイの DLL に反応することがあります（招待にランチャのオーバーレイが必要なゲームもあります）。その場合は、「選んで元に戻す…」でそのアプリの DLL を元に戻し、除外リストに追加してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.326",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "So that screenshots, logs and reports don't give it away. Click %USERNAME% in a log or on the Defender Exclusions tab to show it, and click again to hide it. It's hidden again every time ZeroHook starts.",
+      "ja": "スクリーンショット、ログ、レポートからユーザ名が漏れないようにするためです。ログや「Defender の除外」タブの %USERNAME% をクリックすると表示し、もう一度クリックすると隠します。ZeroHook を起動するたびに、隠した状態に戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.327",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "When ZeroHook runs as another account than yours (see the next question), your name shows as %SIGNEDINUSER%.",
+      "ja": "ZeroHook が別のアカウントで動いている場合（次の質問を参照）、自分の名前は %SIGNEDINUSER% と表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.328",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Then Windows asks for an administrator's password when ZeroHook starts, and runs ZeroHook as that admin account. ZeroHook notices, says so in the activity log at launch, and works for your account, the one that is signed in.",
+      "ja": "その場合、ZeroHook を起動すると Windows が管理者のパスワードを求め、ZeroHook はその管理者アカウントで動きます。ZeroHook はこれを検出してログに表示し、サインインしている自分のアカウントを対象に動作します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.329",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Your own startup apps and Startup folder, Store apps' startup tasks, Game DVR, the settings Windows keeps per account and the overlays in your own folders (Discord's, for example) are the ones blocked and restored. Nothing is changed that belongs to the admin account alone. Services, scheduled tasks, overlays in Program Files and Windows' policies are the same for every account.",
+      "ja": "ブロックしたり元に戻したりするのは、自分のアカウントのスタートアップ アプリ、スタートアップ フォルダ、ストアアプリのスタートアップタスク、Game DVR、アカウントごとの Windows の設定、自分のフォルダにあるオーバーレイ（Discord など）です。管理者アカウントだけのものは変更しません。サービス、タスク、Program Files のオーバーレイ、Windows のポリシーは、全アカウントで共通です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.330",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Auto-Run starts when you sign in. Your account can't own a task with admin rights, so the task runs as SYSTEM for your account. RGB protector starts your RGB apps as your account, without admin rights. An app whose program needs admin rights, such as MSI Mystic Light, can't be started that way: RGB protector skips it, and its lighting isn't set.",
+      "ja": "自動実行は、自分がサインインしたときに動きます。管理者ではないアカウントは管理者権限のタスクを持てないので、タスクは SYSTEM として動きます。RGB プロテクタは、RGB アプリを自分のアカウントで（管理者権限なしで）起動します。MSI Mystic Light のように管理者権限が必要なアプリは、この方法では起動できないので飛ばし、ライティングも設定されません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.331",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "ZeroHook's options, Exclusions List and logs are kept in the admin account's folder, which your account can't open, so Share System Scan and Save Report put their files on your Desktop. In logs and reports %USERNAME% is the admin account and %SIGNEDINUSER% is you.",
+      "ja": "ZeroHook の設定、除外リスト、ログは管理者アカウントのフォルダに保存され、自分のアカウントからは開けません。そのため、「システムスキャンを共有」と「レポートを保存」は、ファイルを自分のデスクトップに保存します。ログとレポートでは、%USERNAME% が管理者アカウント、%SIGNEDINUSER% が自分です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.332",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Versions before 1.2.1 changed the admin account's own startup apps and Game DVR instead. To undo that, sign in as that account, open ZeroHook and use Restore.",
+      "ja": "1.2.1 より前のバージョンは、管理者アカウント側のスタートアップ アプリと Game DVR を変更していました。元に戻すには、そのアカウントでサインインし、ZeroHook を開いて元に戻してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.333",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Services, scheduled tasks, overlays in Program Files, Vulkan layers and startup entries for all users, and Windows' policies are the same for every account: blocked once, they are blocked for everyone. Startup apps, the Startup folder, Store apps' startup tasks, Game DVR, the settings Windows keeps per account and the overlays in an account's own folders (Discord's, for example) belong to one account, and ZeroHook blocks them in the account you use it in.",
+      "ja": "サービス、タスク、Program Files のオーバーレイ、Vulkan レイヤ、全ユーザのスタートアップの項目、Windows のポリシーは、全アカウントで共通です。一度ブロックすると、全員に適用されます。スタートアップ アプリ、スタートアップ フォルダ、ストアアプリのスタートアップタスク、Game DVR、アカウントごとの Windows の設定、アカウントのフォルダにあるオーバーレイ（Discord など）は、ZeroHook を使ったアカウントだけでブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.334",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Auto-Run is per account as well. Each account that uses ZeroHook has its own, which starts when that account signs in. Turning it on or off in one account leaves the others' as they are, and the activity log says at launch when another account has Auto-Run on and yours hasn't. When two accounts sign in close together, their Auto-Runs take turns.",
+      "ja": "自動実行も、アカウントごとに別々です。ZeroHook を使うアカウントごとにあり、そのアカウントのサインイン時に動きます。オンやオフにしても、ほかのアカウントには影響しません。ほかのアカウントだけ自動実行がオンの場合は、起動時にログに表示します。2 つのアカウントがほぼ同時にサインインした場合は、順番に動きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.335",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Each administrator account keeps its own options and Exclusions List, and its Auto-Run follows them. For what every account shares, set them the same way in each account: a service that one account keeps and another doesn't is set to Manual again when the other account signs in.",
+      "ja": "設定と除外リストは管理者アカウントごとに別々で、自動実行もそれに従います。全アカウントで共通のものは、どのアカウントでも同じ設定にしてください。たとえば、あるアカウントで残したサービスも、別のアカウントで残していなければ、そのアカウントのサインイン時にまた「手動」になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.336",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Restore Everything turns Auto-Run off for every account, because another account's Auto-Run would re-apply its blocks. What belongs to another account alone stays as it is until ZeroHook is opened in that account.",
+      "ja": "「すべて元に戻す」は、ほかのアカウントの自動実行がまたブロックしないように、全アカウントの自動実行をオフにします。ほかのアカウントだけの項目は、そのアカウントで ZeroHook を開くまでそのままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.337",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows doesn't allow that setting to be changed on your build, even for administrators. ZeroHook leaves it alone and tries again after the next Windows update. You can usually change it yourself in Windows Settings; for Widgets, ZeroHook then shows OFF IN WINDOWS SETTINGS and counts it as done.",
+      "ja": "その Windows では、管理者でもその設定を変更できないという意味です。ZeroHook は変更せずに、次の Windows の更新のあとにもう一度試します。多くの場合、Windows の設定から自分で変更できます。ウィジェットの場合は、OFF IN WINDOWS SETTINGS と表示され、対応済みとして数えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.338",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "That's a false positive. ZeroHook is a PowerShell script packed into an exe, and it changes services, startup entries and file permissions, which some antivirus programs treat as suspicious.",
+      "ja": "誤検知です。ZeroHook は PowerShell のスクリプトを exe にまとめたもので、サービス、スタートアップの項目、ファイルのアクセス許可を変更するため、怪しいと判断するウイルス対策ソフトがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.339",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Download ZeroHook only from its GitHub Releases page, where the full source is public. Signing will be added once a certificate is available for the project.",
+      "ja": "本家の ZeroHook は、ソースコードが公開されている GitHub の Releases ページからだけダウンロードしてください。プロジェクトで証明書が使えるようになれば、署名を付ける予定です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.340",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Only to check GitHub for updates (when it opens, if that option is on, or when you click Check for updates) and to download an update you install. Share System Scan and bug reports are saved on your PC and never uploaded.",
+      "ja": "接続するのは、GitHub で更新を確認するとき（起動時の確認がオンの場合か、「更新を確認」をクリックしたとき）と、更新をダウンロードするときだけです。システムスキャンとバグ報告は PC に保存され、自動で送信されることはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.341",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Restore Everything puts everything ZeroHook blocked back the way it was before and turns Auto-Run off. What was already off before you used ZeroHook stays off, unless you tick the box in the Restore Everything window.",
+      "ja": "「すべて元に戻す」を使うと、ZeroHook がブロックしたものがすべて元の状態に戻り、自動実行がオフになります。ZeroHook を使う前からオフだったものは、「すべて元に戻す」の画面でチェックを付けない限り、オフのままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.342",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Items blocked by a version before $UndoRecordSince are switched on, as before: ZeroHook didn't note how they were back then. Services return to Automatic start, and startup entries and tasks are enabled.",
+      "ja": "$UndoRecordSince より前のバージョンでブロックした項目は、元の状態の記録がないので、従来どおりオンに戻します（サービスは「自動」、スタートアップの項目とタスクは有効）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.343",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "ZeroHook's 'Steam web helper' option (on by default) automatically turns off Steam's 3 Interface > Advanced web-view flags (GPU accelerated rendering, hardware video decoding and smooth scrolling) in HKCU\\Software\\Valve\\Steam. Restart Steam afterwards so steamwebhelper applies them.",
+      "ja": "ZeroHook の「Steam Web ヘルパ」（既定でオン）は、Steam の「インターフェイス > 詳細設定」にある Web 表示の 3 つの設定（GPU アクセラレーション、ハードウェア動画デコード、スムーズスクロール）を、HKCU\\Software\\Valve\\Steam で自動的にオフにします。反映するには、Steam を再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.344",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "What GPU accelerated rendering costs: in a test, Steam's web helper (steamwebhelper.exe) did GPU work for every frame the game showed, 104.5 times a second uncapped and 90.2 at a 90 FPS cap, about 0.24 ms each. That is 2.55% of the GPU's time uncapped.",
+      "ja": "GPU アクセラレーションの負荷：テストでは、Steam の Web ヘルパ（steamwebhelper.exe）が、ゲームの毎フレームで GPU を使っていました（制限なしで 1 秒間に 104.5 回、90 FPS 制限で 90.2 回、1 回約 0.24 ms）。制限なしの場合、GPU 時間の 2.55% に当たります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.345",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Extra settings inside Steam to cut steamwebhelper RAM & CPU usage further: Settings > Library > turn on Low Performance Mode, Low Bandwidth Mode and Disable Community Content; Settings > Interface > turn off Enable Animated Avatars & Animated Avatar Frames; or switch to View > Small Mode while playing demanding games.",
+      "ja": "steamwebhelper のメモリと CPU の使用量をさらに減らす Steam の設定：「設定 > ライブラリ」で低パフォーマンスモード、低帯域幅モード、コミュニティコンテンツの無効化をオンにし、「設定 > インターフェイス」でアバターとフレームのアニメーションをオフにしてください。重いゲームを遊ぶときは、「表示 > スモールモード」に切り替えるのも効果的です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.346",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam turns its Vulkan layers back on every time it starts. With Auto-Run on, ZeroHook turns them off again after sign-in and 20 seconds after Steam starts (even when you restart Steam later or don't start it with Windows).",
+      "ja": "Steam は、起動するたびに Vulkan レイヤをオンに戻します。自動実行がオンなら、サインイン後と、Steam の起動の 20 秒後に、またオフにします（Steam を後から起動した場合や、再起動した場合も含む）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.347",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "In Discord, Settings > Clips: turn off Enable Clipping (and Auto Clips, if shown).",
+      "ja": "Discord の「設定 > クリップ」で、クリップを無効にしてください（自動クリップがあれば、それもオフに）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.348",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "In Discord, Settings > Game Overlay: turn off Enable Overlay and Enable Legacy Overlay (if shown). Discord's newer out-of-process widget overlay still draws voice widgets and popups over borderless games even while ZeroHook blocks DiscordHook64.dll. If you keep the overlay, turn off Overlay Notifications and unpin the Voice widget in-game (Shift+~) to avoid animating overlays and frame-time dips; Settings > Accessibility > Enable Reduced Motion also cuts UI animations.",
+      "ja": "Discord の「設定 > ゲームオーバーレイ」で、オーバーレイと、レガシーオーバーレイ（表示されている場合）を無効にしてください。新しい形式のウィジェットのオーバーレイは、ZeroHook が DiscordHook64.dll をブロックしていても、ボーダーレスのゲームの上にボイスのウィジェットや通知を表示します。オーバーレイを残す場合は、通知をオフにし、ゲーム中（Shift+~）にボイスのウィジェットのピン留めを外すと、フレームタイムの乱れを防げます。「設定 > アクセシビリティ」で視差効果を減らすと、アニメーションも減ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.349",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Why Clips matters: even while ZeroHook blocks Discord's overlay DLLs, Discord Clips captures borderless and windowed games through Windows Graphics Capture and continuously encodes a rolling clip buffer in the background, which can cause periodic microstutters and uneven frame pacing.",
+      "ja": "クリップをオフにする理由：ZeroHook がオーバーレイの DLL をブロックしていても、Discord のクリップは Windows Graphics Capture でボーダーレスやウィンドウ表示のゲームをキャプチャし、裏でエンコードし続けます。そのため、定期的な細かいカクつきや、フレームペーシングの乱れが起きることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.350",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "ZeroHook can't block Clips or the out-of-process widget overlay directly because Discord stores those switches in its synced local storage and runs them through the same app process as voice chat.",
+      "ja": "クリップと新しい形式のオーバーレイは、ZeroHook では直接ブロックできません。設定が Discord の同期データに保存され、ボイスチャットと同じプロセスで動くためです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.351",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "In MSI Afterburner, Settings > Monitoring > Active hardware monitoring graphs: untick the checkmark to the left of Power percent (and Power if you don't need GPU wattage). Simply unticking 'Show in On-Screen Display' does not stop polling - Afterburner still queries every checked graph in the background while open or minimized to the tray.",
+      "ja": "MSI Afterburner の「設定 > モニタリング」のグラフの一覧で、Power percent（GPU の消費電力が不要なら Power も）の左のチェックを外してください。OSD 表示のチェックを外すだけでは、監視は止まりません。開いているときも通知領域に最小化しているときも、チェックを付けたグラフをすべて監視し続けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.352",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Why it matters: GPU Power percent polling can stall the GPU driver for 10+ ms on every polling cycle (every 1000 ms by default), causing regular microstutters and lower 1% / 0.1% lows. If you still want to watch wattage, absolute Power (W) is typically much lighter (often under 1-2 ms). You can check your own sensors in Afterburner's Hardware Monitor: right-click the graphs and turn on 'Show profiler panel' to see each sensor's polling time in ms.",
+      "ja": "理由：GPU の Power percent の監視は、監視のたび（既定では 1000 ms ごと）に GPU ドライバを 10 ms 以上止めることがあり、定期的な細かいカクつきや、1% / 0.1% lows の低下を起こします。消費電力を見たい場合は、Power（W）のほうがずっと軽く済みます（多くは 1～2 ms 未満）。Afterburner のハードウェアモニタでグラフを右クリックし、「Show profiler panel」をオンにすると、センサごとの時間を ms 単位で確認できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.353",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Only using Afterburner, ASUS GPU Tweak III, EVGA Precision X1 or NV-UV Play for a static overclock, undervolt or power limit (no OSD, Power Detector+ alerts, UV Pilot per-game switching, DCC or software fan curve)? Open 'OC / UV & GPU tools' in the More row to let Auto-Run close them automatically ~60 s after sign-in while leaving their startup entries and manual opens untouched (your clocks and undervolt stay active until restart; waking from Sleep can reset clocks on some GPUs). If you keep GPU Tweak III open for Power Detector+ per-pin alerts on supported ASUS GPUs, turn OSD OFF inside GPU Tweak III so GTIII-OSD64.dll stays out of games. If you use mVolt+, turn on 'Apply startup profile, then exit' in mVolt+ > Settings > General (for a custom fan curve, switch Fan Curve Editor > Controller from 'mVolt' to 'GPU' first, or mVolt+ won't allow apply-and-exit). If you use Silicon Tuner, close it after applying your profile or exporting your curve to MSI Afterburner so live telemetry polling stays off. If you leave HWiNFO open while gaming, disable its GPU Power sensors (right-click > Disable Monitoring) or close it before playing.",
+      "ja": "Afterburner、ASUS GPU Tweak III、EVGA Precision X1、NV-UV Play を、固定のオーバークロック、低電圧化、電力制限だけに使っている場合（OSD、Power Detector+ の警告、UV Pilot のゲームごとの切り替え、DCC、ソフトウェアのファンカーブを使わない場合）は、「その他：」の行の「OC / UV と GPU ツール」で、サインインの約 60 秒後に自動で閉じるように設定できます。スタートアップの項目や手動での起動はそのままです（クロックと低電圧の設定は再起動まで有効。GPU によってはスリープからの復帰で戻ります）。対応する ASUS の GPU で Power Detector+ のピンごとの警告を使うために GPU Tweak III を開いておく場合は、GTIII-OSD64.dll がゲームに入らないように、GPU Tweak III の OSD をオフにしてください。mVolt+ を使う場合は、mVolt+ の「Settings > General」で「Apply startup profile, then exit」をオンにしてください（独自のファンカーブを使う場合は、先に「Fan Curve Editor > Controller」を「mVolt」から「GPU」に切り替えます）。Silicon Tuner を使う場合は、プロファイルの適用か、MSI Afterburner へのカーブの書き出しの後に閉じてください。プレイ中に HWiNFO を開いておく場合は、GPU Power のセンサを無効にする（右クリック > Disable Monitoring）か、プレイ前に閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.354",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam Input, Steam's controller support, works through the Steam overlay. While ZeroHook blocks the overlay, Xbox controllers keep working, but a PlayStation, Switch or other controller can stop working in games that only support Xbox controllers. If that happens, click Controllers in the More row to keep just Steam's 2 GameOverlayRenderer DLLs with one click (leaving Vulkan layers blocked), or use Exclusions List... > Steam overlay.",
+      "ja": "Steam のコントローラ機能である Steam 入力は、Steam オーバーレイを使います。オーバーレイをブロックしても Xbox コントローラは使えますが、PlayStation や Switch などのコントローラは、Xbox コントローラだけに対応したゲームで動かなくなることがあります。その場合は、「その他：」の行の「コントローラ」で、Steam の GameOverlayRenderer の 2 つの DLL だけを残すか（Vulkan レイヤはブロックしたまま）、「除外リスト…」の「Steam オーバーレイ」で残してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.355",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "To turn Steam Input off for one game yourself: in your Steam Library, right-click the game > Properties > Controller, and set the override to Disable Steam Input. The game then sees your controller directly.",
+      "ja": "ゲームごとに Steam 入力をオフにするには、Steam のライブラリでゲームを右クリックし、「プロパティ > コントローラ」で Steam 入力を無効にしてください。ゲームがコントローラを直接認識するようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.356",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Many games check all four controller slots every frame, also when you play with mouse and keyboard. In ZeroHook's test (Windows 11, an Xbox 360 controller) each check of an empty slot took about 70 microseconds with a controller plugged in, against 11 without one. That cost about 4% of the FPS and the 1% lows at 240 FPS.",
+      "ja": "多くのゲームは、マウスとキーボードで遊んでいるときも、4 つのコントローラのスロットを毎フレーム確認します。ZeroHook のテスト（Windows 11、Xbox 360 コントローラ）では、空きスロットの確認 1 回にかかる時間は、コントローラをつないだ状態で約 70 マイクロ秒、つないでいない状態で 11 マイクロ秒でした。240 FPS のとき、FPS と 1% lows が約 4% 下がります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.357",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "So unplug the controller, or switch it off if it's wireless, before you play with mouse and keyboard. When you play with the controller there's nothing to change.",
+      "ja": "マウスとキーボードで遊ぶ前に、コントローラを外すか、無線なら電源を切ってください。コントローラで遊ぶときは、そのままで大丈夫です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.358",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Turning off GameInput or Xbox services doesn't help: the time is spent in the game's own controller checks, and the test showed the same cost with them off.",
+      "ja": "GameInput や Xbox のサービスをオフにしても、効果はありません。時間がかかっているのはゲーム自身の確認処理で、テストではサービスをオフにしても同じでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.359",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Current status on this PC: $($vbsGuide.SummaryText).",
+      "ja": "この PC の現在の状態：$($vbsGuide.SummaryText)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.360",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Windows Security > Device security > Core isolation > Memory integrity uses hardware virtualization to check kernel drivers. Turning it off (needs a restart) can improve FPS and 1% lows in CPU-bound games - typically 2-5% on recent CPUs (occasionally up to ~10% in very CPU-heavy games) and 5-10%+ on older CPUs, with little to no difference when GPU-bound. ZeroHook never changes this setting itself.",
+      "ja": "「Windows セキュリティ > デバイス セキュリティ > コア分離 > メモリ整合性」は、ハードウェアの仮想化を使ってカーネルドライバを検査します。オフにすると（再起動が必要）、CPU がボトルネックのゲームで FPS と 1% lows が向上することがあります。最近の CPU で 2～5%（CPU 負荷が非常に高いゲームでは最大約 10%）、古い CPU で 5～10% 以上が目安です。GPU がボトルネックの場合は、ほとんど変わりません。ZeroHook がこの設定を変更することはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.361",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Security trade-off: Memory integrity protects Windows against malicious or vulnerable kernel drivers. Only turn it off if you are comfortable with that trade-off, and you can turn it back on at any time.",
+      "ja": "セキュリティへの影響：メモリ整合性は、悪意のあるカーネルドライバや脆弱なカーネルドライバから Windows を守ります。このリスクを理解したうえで、オフにするか決めてください。いつでもオンに戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.362",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Anti-cheat warning: some competitive anti-cheats require Memory integrity to be on and won't let you play with it off, including FACEIT Anti-Cheat and newer Windows 11 anti-cheat modes (such as Riot Vanguard On-Demand). Leave it on if you play those.",
+      "ja": "アンチチートの注意：FACEIT Anti-Cheat や、Windows 11 の新しいアンチチート（Riot Vanguard のオンデマンドモードなど）は、メモリ整合性がオンでないとプレイできません。これらのゲームを遊ぶ場合は、オンのままにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.363",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Logs, a list of every change ZeroHook made (kept for 90 days), bug reports, your settings, your Exclusions List, any saved DPC baseline, and the undo record, which says how each item was before ZeroHook first blocked it, so Restore can put it back. Nothing here is sent anywhere unless you send it.",
+      "ja": "ログ、ZeroHook が行ったすべての変更の一覧（90 日間保存）、バグ報告、設定、除外リスト、保存した DPC の基準、元に戻すための記録（最初にブロックする前の状態）です。自分で送らない限り、どこにも送信されません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.364",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "store-games.json remembers your installed games so ZeroHook opens faster; Full Rescan updates it.",
+      "ja": "store-games.json は、インストール済みのゲームを記録して、ZeroHook の起動を速くします。「すべて再スキャン」で更新されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.365",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-current.log`n%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-autoblock.log`n%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-changes.log`n%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-report-*.txt`n%LOCALAPPDATA%\\ZeroHook\\exclusions.json`n%LOCALAPPDATA%\\ZeroHook\\settings.json`n%LOCALAPPDATA%\\ZeroHook\\store-games.json`n%LOCALAPPDATA%\\ZeroHook\\dpc-baseline.json  (saved DPC baseline, if you click Save as baseline)`n%ProgramData%\\ZeroHook\\  (the copy Auto-Run starts)`n%ProgramData%\\ZeroHook\\Temp\\  (admin-protected scratch folder for traces, scans and updates)`n%ProgramData%\\ZeroHook\\autorun.lock  (keeps two accounts' Auto-Runs taking turns)`n%ProgramData%\\ZeroHook\\undo-record.txt  (how items were before ZeroHook, for Restore)`n%ProgramData%\\ZeroHook\\launcher-audit-undo.txt  (original Process Creation audit state for Restore)`n%ProgramData%\\ZeroHook_StartupBackup\\  (startup shortcuts ZeroHook moved)",
+      "ja": "%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-current.log`n%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-autoblock.log`n%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-changes.log`n%LOCALAPPDATA%\\ZeroHook\\Logs\\zerohook-report-*.txt`n%LOCALAPPDATA%\\ZeroHook\\exclusions.json`n%LOCALAPPDATA%\\ZeroHook\\settings.json`n%LOCALAPPDATA%\\ZeroHook\\store-games.json`n%LOCALAPPDATA%\\ZeroHook\\dpc-baseline.json  （「基準として保存」で保存した DPC の基準）`n%ProgramData%\\ZeroHook\\  （自動実行が起動するコピー）`n%ProgramData%\\ZeroHook\\Temp\\  （計測、スキャン、更新用の一時フォルダ。管理者のみ）`n%ProgramData%\\ZeroHook\\autorun.lock  （複数のアカウントの自動実行を順番に動かす）`n%ProgramData%\\ZeroHook\\undo-record.txt  （ZeroHook を使う前の状態の記録）`n%ProgramData%\\ZeroHook\\launcher-audit-undo.txt  （プロセス作成の監査の元の設定の記録）`n%ProgramData%\\ZeroHook_StartupBackup\\  （ZeroHook が移したスタートアップのショートカット）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.366",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AboutInfoWindow",
+      "en": "Steam libraries are found automatically, and apps in custom folders from their uninstall entries, running launchers and Vulkan manifests. An app installed somewhere else may still be missed.",
+      "ja": "Steam のライブラリは自動で見つけます。独自のフォルダにあるアプリは、アンインストール情報、実行中のランチャ、Vulkan のマニフェストから見つけます。それ以外の場所にあるアプリは、見つからないことがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "guide.msiNote.01",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "MSI Mystic Light: MSI's LEDKeeper2 sets your saved lighting at sign-in and then keeps running in the background (about 120 MB). Block Everything turns it off like the other RGB apps; keep MSI Mystic Light ticked here so your lighting is still set at sign-in. None of MSI Center's other services or startup entries need to run (or stay on your Exclusions List) for RGB protector to set your lighting - open MSI Center only when you want to change it or use its other features.",
+      "ja": "MSI の LEDKeeper2 は、サインイン時に保存済みのライティングを設定し、そのままバックグラウンドで動き続けます（約 120 MB）。「すべてブロック」を使うと、ほかの RGB アプリと同じようにオフになります。サインイン時にライティングを設定するには、RGB プロテクタで MSI Mystic Light にチェックを付けたままにしてください。MSI Center のほかのサービスやスタートアップの項目は、動かしておく必要も、除外リストに入れる必要もありません。MSI Center は、ライティングを変えるときや、ほかの機能を使うときだけ開いてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }

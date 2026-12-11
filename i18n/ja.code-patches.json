@@ -71,6 +71,46 @@
       "replace": "$when = if ($Verb -eq \"Block\") { \"以外は\" } else { \"は\" }; $Verb = switch ($Verb) { \"Block\" { \"ブロックしてください\" } \"Restore\" { \"元に戻してください\" } default { \"残してください\" } }",
       "count": 1,
       "reason": "「Keep / Restore / Block these if / unless ...」を英語の部品から組み立てているため、日本語の語順に合う部品に変える（$Verb は判定が済んだ後に置き換える）"
+    },
+    {
+      "id": "guide.fossilizeState",
+      "file": "ZeroHook.ps1",
+      "find": "Right now it is $(if (Get-BlockSteamFossilize) { 'blocked' } else { 'not blocked' })",
+      "replace": "Right now it is $(if (Get-BlockSteamFossilize) { 'ブロック中' } else { 'ブロックなし' })",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "guide.rgbTested",
+      "file": "ZeroHook.ps1",
+      "find": "\"$($_.Name) (tested)\"",
+      "replace": "\"$($_.Name) （動作確認済み）\"",
+      "count": 2,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "guide.settingsLabel",
+      "file": "ZeroHook.ps1",
+      "find": "{ 'Browser settings:' } elseif ($key -eq 'PRIVACY') { 'Settings:' } else { 'Windows settings:' }",
+      "replace": "{ 'ブラウザの設定：' } elseif ($key -eq 'PRIVACY') { '設定：' } else { 'Windows の設定：' }",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "guide.launcherBlocked",
+      "file": "ZeroHook.ps1",
+      "find": "{ '  (blocked)' }",
+      "replace": "{ '  （ブロック中）' }",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "guide.tweakEnabled",
+      "file": "ZeroHook.ps1",
+      "find": "{ '  (enabled)' }",
+      "replace": "{ '  （有効）' }",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
     }
   ]
 }
