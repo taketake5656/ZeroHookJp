@@ -135,6 +135,38 @@
       "replace": "[regex]::Match($shortNote, '(?i)needs restart|要再起動')",
       "count": 1,
       "reason": "ShortNote の「要再起動」を英語版と同じく黄色で強調するため"
+    },
+    {
+      "id": "rgb.kindPill",
+      "file": "ZeroHook.ps1",
+      "find": "$kp = New-UiPill -Text $ia.Kind -Background",
+      "replace": "$kp = New-UiPill -Text $(switch ($ia.Kind) { \"NOT NEEDED\" { \"不要\" } \"NOT POSSIBLE\" { \"不可\" } \"NOT INCLUDED\" { \"対象外\" } default { $ia.Kind } }) -Background",
+      "count": 1,
+      "reason": "Kind は $kindColors のキーとして照合に使うため、辞書では訳せない。表示だけを日本語にする"
+    },
+    {
+      "id": "rgb.msiItThem",
+      "file": "ZeroHook.ps1",
+      "find": "{ 'it' } else { 'them' }) ($otherSummary",
+      "replace": "{ 'それ' } else { 'それら' }) ($otherSummary",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "rgb.noApps",
+      "file": "ZeroHook.ps1",
+      "find": "{ 'no apps ticked' }",
+      "replace": "{ 'チェックしたアプリなし' }",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "rgb.hereThat",
+      "file": "ZeroHook.ps1",
+      "find": "\" Here that is $($noAdminApps -join ', ').\"",
+      "replace": "\"この PC では $($noAdminApps -join ', ') が該当します。\"",
+      "count": 1,
+      "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
     }
   ]
 }

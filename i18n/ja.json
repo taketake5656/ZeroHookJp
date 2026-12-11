@@ -8280,7 +8280,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Show-AboutInfoWindow",
       "en": "lighting your devices can hold on their own stays, usually static colours, and that is also how it looks until RGB protector starts your apps after sign-in. Animated effects, and devices that need their app running, go back to their default. NZXT CAM also runs fans and pumps, so it is only blocked if you tick Block NZXT CAM in this window.",
-      "ja": "機器が自分で保持できるライティング（多くは固定色）はそのまま残ります。サインイン後に RGB プロテクタがアプリを起動するまでも、この状態です。アニメーションや、アプリの実行が必要な機器は、既定の状態に戻ります。NZXT CAM はファンとポンプも制御するので、この画面の Block NZXT CAM にチェックを付けたときだけブロックします。",
+      "ja": "機器が自分で保持できるライティング（多くは固定色）はそのまま残ります。サインイン後に RGB プロテクタがアプリを起動するまでも、この状態です。アニメーションや、アプリの実行が必要な機器は、既定の状態に戻ります。NZXT CAM はファンとポンプも制御するので、この画面の「NZXT CAM をブロック」にチェックを付けたときだけブロックします。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -8290,7 +8290,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Show-AboutInfoWindow",
       "en": "click RGB protector in the More row below the options, choose apps, set how long each one gets, and use Test now. An RGB app that is on your Exclusions List shows [Move to RGB protector] to take it off the list, block it and tick it there in one step.",
-      "ja": "「その他：」の行の「RGB プロテクタ」をクリックし、アプリを選び、アプリごとの時間を決めて、「今すぐテスト」で確認してください。除外リストにある RGB アプリには [Move to RGB protector] が表示され、リストから外す、ブロックする、チェックを付けるの 3 つを一度に行えます。",
+      "ja": "「その他：」の行の「RGB プロテクタ」をクリックし、アプリを選び、アプリごとの時間を決めて、「今すぐテスト」で確認してください。除外リストにある RGB アプリには [RGB プロテクタに移す] が表示され、リストから外す、ブロックする、チェックを付けるの 3 つを一度に行えます。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -10090,7 +10090,7 @@
       "file": "ZeroHook.ps1",
       "scope": "top",
       "en": "MSI Mystic Light: MSI's LEDKeeper2 sets your saved lighting at sign-in and then keeps running in the background (about 120 MB). Block Everything turns it off like the other RGB apps; keep MSI Mystic Light ticked here so your lighting is still set at sign-in. None of MSI Center's other services or startup entries need to run (or stay on your Exclusions List) for RGB protector to set your lighting - open MSI Center only when you want to change it or use its other features.",
-      "ja": "MSI の LEDKeeper2 は、サインイン時に保存済みのライティングを設定し、そのままバックグラウンドで動き続けます（約 120 MB）。「すべてブロック」を使うと、ほかの RGB アプリと同じようにオフになります。サインイン時にライティングを設定するには、RGB プロテクタで MSI Mystic Light にチェックを付けたままにしてください。MSI Center のほかのサービスやスタートアップの項目は、動かしておく必要も、除外リストに入れる必要もありません。MSI Center は、ライティングを変えるときや、ほかの機能を使うときだけ開いてください。",
+      "ja": "MSI Mystic Light：MSI の LEDKeeper2 は、サインイン時に保存済みのライティングを設定し、そのままバックグラウンドで動き続けます（約 120 MB）。「すべてブロック」を使うと、ほかの RGB アプリと同じようにオフになります。サインイン時にライティングを設定するには、RGB プロテクタで MSI Mystic Light にチェックを付けたままにしてください。MSI Center のほかのサービスやスタートアップの項目は、動かしておく必要も、除外リストに入れる必要もありません。MSI Center は、ライティングを変えるときや、ほかの機能を使うときだけ開いてください。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -14701,6 +14701,866 @@
       "scope": "func:Get-NvUvPlayAutoClosePromptInfo",
       "en": "Note: NV-UV Play doesn't appear to have its Windows autostart task enabled yet - enable autostart inside NV-UV Play first.",
       "ja": "注：NV-UV Play は、まだ Windows の自動起動のタスクが有効になっていないようです。先に NV-UV Play の中で自動起動を有効にしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "RGB protector - ZeroHook",
+      "ja": "RGB プロテクタ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "EXPERIMENTAL",
+      "ja": "実験的",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "RGB protector",
+      "ja": "RGB プロテクタ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "Keep your lighting while your RGB apps stay blocked",
+      "ja": "RGB アプリをブロックしたまま、光り方を保ちます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "Save",
+      "ja": "保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "Test now",
+      "ja": "今すぐテスト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "Saves, then starts the ticked apps, waits, and closes them, just like at sign-in",
+      "ja": "保存してから、チェックしたアプリを起動し、待ってから閉じます。サインイン時と同じ動きです",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.x.09",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-RgbProtectorWindow",
+      "en": "Ticked apps are saved right away. Click Save after changing the seconds.",
+      "ja": "チェックしたアプリはすぐに保存されます。秒数を変えたら「保存」を押してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Turn on RGB protector",
+      "ja": "RGB プロテクタをオンにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Auto-Run is off. RGB protector runs as part of Auto-Run, so turn Auto-Run on as well.",
+      "ja": "自動実行がオフです。RGB プロテクタは自動実行の一部として動くので、自動実行もオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "On: the apps ticked below are started at sign-in.",
+      "ja": "オン：下でチェックしたアプリを、サインイン時に起動します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Off: your RGB apps stay blocked and are not started at sign-in.",
+      "ja": "オフ：RGB アプリはブロックしたままで、サインイン時にも起動しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "HOW IT WORKS",
+      "ja": "しくみ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Your RGB apps stay blocked, so they don't run in the background while you play. While running, they keep polling sensors and talking to your RAM, motherboard and fans to update lighting and temperatures. Those small, constant interruptions can cost 1% lows and cause uneven frame pacing.",
+      "ja": "RGB アプリはブロックしたままなので、ゲーム中にバックグラウンドで動きません。RGB アプリは動いている間、ライティングと温度を更新するために、センサを監視し続け、メモリ、マザーボード、ファンと通信し続けます。こうした小さな割り込みが絶えず起きると、1% lows が下がり、フレームペーシングが不安定になることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "About a minute after you sign in, Auto-Run starts the apps ticked below, waits while they send your lighting to your devices, then closes them and their services again.",
+      "ja": "サインインの約 1 分後に、自動実行が下でチェックしたアプリを起動し、光り方を機器に送る間待ってから、アプリとそのサービスを再び閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Their startup entries stay off the whole time, so a crash or power cut changes nothing.",
+      "ja": "アプリのスタートアップの項目はずっとオフのままなので、クラッシュや停電があっても何も変わりません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "WHAT TO EXPECT",
+      "ja": "どうなるか",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Lighting your devices can hold on their own stays, usually a static colour on motherboard headers, RAM and fans. That is also how it looks until RGB protector starts your apps after sign-in.",
+      "ja": "機器が自分で保持できる光り方は残ります。多くは、マザーボードのヘッダ、メモリ、ファンの固定色です。サインイン後に RGB プロテクタがアプリを起動するまでも、この状態です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Animated effects, and devices that need the app running (many keyboards and mice), go back to their own default when the app closes.",
+      "ja": "アニメーションの効果や、アプリの実行が必要な機器（キーボードやマウスの多く）は、アプリが閉じると、それぞれの既定の状態に戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Your lighting appears about a minute after sign-in, not straight away.",
+      "ja": "光り方が反映されるのは、サインインの直後ではなく、約 1 分後です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "TIP",
+      "ja": "ヒント",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "If your devices have onboard memory (Corsair Device Memory Mode, Logitech On-Board Memory Mode), save your lighting there. Then they keep it without the app.",
+      "ja": "機器にオンボードメモリがある場合（Corsair の Device Memory Mode、Logitech の On-Board Memory Mode）は、光り方をそこに保存してください。そうすれば、アプリなしでも保持されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Click Test now to see the result before your next restart. It works whether RGB protector is on or off.",
+      "ja": "「今すぐテスト」を押すと、次の再起動の前に結果を確認できます。RGB プロテクタがオンでもオフでも使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "YOUR RGB APPS",
+      "ja": "RGB アプリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Corsair iCUE: only its service is installed here, not the iCUE app. SignalRGB controls Corsair devices and closes that service, so ZeroHook leaves iCUE out while SignalRGB is ticked. You can untick it.",
+      "ja": "Corsair iCUE：この PC には、iCUE アプリではなく、サービスだけがインストールされています。SignalRGB は Corsair の機器を制御し、そのサービスを閉じるので、SignalRGB にチェックがある間は、ZeroHook は iCUE を対象から外します。チェックを外してかまいません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "SignalRGB also controls Corsair devices and closes iCUE's service (CorsairDeviceControlService) when both run, with a 'Conflicting Process Closed' message. Keep only one ticked unless you need iCUE for a device SignalRGB doesn't support.",
+      "ja": "SignalRGB も Corsair の機器を制御するので、両方を動かすと、iCUE のサービス（CorsairDeviceControlService）を閉じ、「Conflicting Process Closed」のメッセージを出します。SignalRGB が対応していない機器のために iCUE が必要な場合を除き、どちらか 1 つだけにチェックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "SignalRGB and OpenRGB both control the same RGB devices, so whichever sets the lighting last wins and the other may report a conflict. Keep only one ticked unless each one handles different devices.",
+      "ja": "SignalRGB と OpenRGB は同じ RGB 機器を制御するので、最後に光り方を設定したほうが勝ち、もう一方は競合を報告することがあります。それぞれが別の機器を担当する場合を除き、どちらか 1 つだけにチェックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Takes $($App.Name) off your Exclusions List, blocks it from starting with Windows and ticks it here, so RGB protector handles it instead.",
+      "ja": "$($App.Name) を除外リストから外し、Windows と一緒に起動しないようにブロックして、ここでチェックを付けます。以後は RGB プロテクタが扱います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "[Move to RGB protector]",
+      "ja": "[RGB プロテクタに移す]",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "$($targetRow.Name) moved to RGB protector and ticked.",
+      "ja": "$($targetRow.Name) を RGB プロテクタに移し、チェックを付けました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "$($targetRow.Name) moved to RGB protector and ticked. Turn on RGB protector at the top to use it at sign-in.",
+      "ja": "$($targetRow.Name) を RGB プロテクタに移し、チェックを付けました。サインイン時に使うには、上で RGB プロテクタをオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": " Close it before clicking Test now.",
+      "ja": "「今すぐテスト」を押す前に、このアプリを閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Checking RGB apps...",
+      "ja": "RGB アプリを確認しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "TESTED",
+      "ja": "確認済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "SHOULD WORK",
+      "ja": "動作見込み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Confirmed working on real PCs.",
+      "ja": "実際の PC で動作を確認済みです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Should work the same way, but hasn't been confirmed on a real PC yet. Use Test now to check.",
+      "ja": "同じように動くはずですが、まだ実際の PC では確認されていません。「今すぐテスト」で確かめてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Close after",
+      "ja": "閉じるまで",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Seconds the app gets to set your lighting ($RgbProtectorMinWait to $RgbProtectorMaxWait). Raise it if your lights are not set in time.",
+      "ja": "アプリが光り方を設定するための秒数です ($RgbProtectorMinWait ～ $RgbProtectorMaxWait)。光り方が間に合わない場合は増やしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "s",
+      "ja": "秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Saved: $(if ($shown.Count) { $shown -join ', ' } else { 'チェックしたアプリなし' }).",
+      "ja": "保存しました：$(if ($shown.Count) { $shown -join ', ' } else { 'チェックしたアプリなし' })",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "This Windows account has no admin rights. An RGB app whose program needs them can't be started for it, so ZeroHook skips that app and its lighting isn't set.$(if ($noAdminApps.Count) { \"この PC では $($noAdminApps -join ', ') が該当します。\" }) Test now shows what was skipped.",
+      "ja": "この Windows アカウントには管理者権限がありません。管理者権限が必要な RGB アプリは、このアカウントでは起動できないため、ZeroHook はそのアプリを飛ばし、光り方は設定されません。$(if ($noAdminApps.Count) { \"この PC では $($noAdminApps -join ', ') が該当します。\" }) 「今すぐテスト」で、飛ばしたアプリを確認できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "OTHER RGB APPS",
+      "ja": "その他の RGB アプリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "RGB protector doesn't start these. Here's why, and what to do instead.",
+      "ja": "RGB プロテクタは、これらのアプリを起動しません。理由と、代わりにできることを示します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "The hardware keeps your lighting without the app, so blocking it is all that's needed.",
+      "ja": "アプリがなくても機器が光り方を保持するので、ブロックするだけで十分です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "These devices only show your lighting while the app runs, so there is nothing to start and close.",
+      "ja": "これらの機器は、アプリが動いている間しか光り方を表示しないので、起動して閉じても意味がありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "The app does more than lighting (fans, pumps), so closing it after sign-in isn't safe.",
+      "ja": "このアプリはライティング以外（ファン、ポンプ）も制御するので、サインイン後に閉じるのは安全ではありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Found on this PC",
+      "ja": "この PC で見つかりました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Not found on this PC",
+      "ja": "この PC では見つかりません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Blocks it from starting with Windows, like the other RGB apps. Untick to put it back.",
+      "ja": "ほかの RGB アプリと同じように、Windows と一緒に起動しないようにブロックします。チェックを外すと元に戻します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Saved.",
+      "ja": "保存しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "A test is still running. Wait until it has closed the apps, then try again.",
+      "ja": "テストがまだ実行中です。アプリが閉じられるまで待ってから、もう一度試してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Tick an app that was found on this PC first.",
+      "ja": "先に、この PC で見つかったアプリにチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Testing: watch your lights. ZeroHook closes the apps after up to $maxWait s.",
+      "ja": "テスト中：ライトを見ていてください。ZeroHook は最大 $maxWait 秒後にアプリを閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Test finished. Your lights now show what you will get after sign-in.",
+      "ja": "テストが終わりました。今のライトが、サインイン後に見える状態です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Test finished with $failed problem(s). See the activity log.",
+      "ja": "テストが終わりましたが、$failed 件の問題がありました。アクティビティログを見てください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Nothing was tested. See the activity log.",
+      "ja": "何もテストされませんでした。アクティビティログを見てください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.st.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-RgbProtectorAppStatus",
+      "en": "Not found on this PC",
+      "ja": "この PC では見つかりません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.st.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-RgbProtectorAppStatus",
+      "en": "On your Exclusions List, so it already starts with Windows",
+      "ja": "除外リストにあるため、すでに Windows と一緒に起動します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.st.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-RgbProtectorAppStatus",
+      "en": "Found, but skipped: $([IO.Path]::GetFileName($App.Launch.Exe)) needs admin rights, which this account doesn't have",
+      "ja": "見つかりましたが、飛ばします：$([IO.Path]::GetFileName($App.Launch.Exe)) には管理者権限が必要で、このアカウントにはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.st.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-RgbProtectorAppStatus",
+      "en": "Found: only the Corsair service (CorsairDeviceControlService), not the iCUE app",
+      "ja": "見つかりました：Corsair のサービス（CorsairDeviceControlService）だけで、iCUE アプリはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.st.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-RgbProtectorAppStatus",
+      "en": "starts $([IO.Path]::GetFileName($App.Launch.Exe))",
+      "ja": "$([IO.Path]::GetFileName($App.Launch.Exe)) を起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.st.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-RgbProtectorAppStatus",
+      "en": "$($App.Services.Count) service(s)",
+      "ja": "サービス $($App.Services.Count) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.st.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-RgbProtectorAppStatus",
+      "en": "Found: ",
+      "ja": "見つかりました：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "A test is still running. Wait until it has closed the apps, then try again.",
+      "ja": "テストがまだ実行中です。アプリが閉じられるまで待ってから、もう一度試してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "$(($names[0..2]) -join ', ') and $($names.Count - 3) more",
+      "ja": "$(($names[0..2]) -join ', ') ほか $($names.Count - 3) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "$($toRemove.Count) item$(if ($toRemove.Count -ne 1) { 's' }): $nameSummary",
+      "ja": "$($toRemove.Count) 件：$nameSummary",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "`n`nThis includes the startup entry keeping $($p.Name)'s services on the Exclusions List.",
+      "ja": "`n`nこれには、$($p.Name) のサービスを除外リストに残しているスタートアップの項目も含まれます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "`n`nRGB protector runs LEDKeeper2 on its own, so none of MSI Center's other services or startup entries need to stay on (or on your Exclusions List) for Mystic Light lighting to work.",
+      "ja": "`n`nRGB プロテクタは LEDKeeper2 を単独で動かすので、Mystic Light の光り方のために、MSI Center のほかのサービスやスタートアップの項目をオンのままにする（除外リストに残す）必要はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "$(($otherNames[0..2]) -join ', ') and $($otherNames.Count - 3) more",
+      "ja": "$(($otherNames[0..2]) -join ', ') ほか $($otherNames.Count - 3) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "Also take MSI Center's other $($otherMsiAll.Count) item$(if ($otherMsiAll.Count -ne 1) { 's' }) off your Exclusions List and block $(if ($otherMsiAll.Count -eq 1) { 'それ' } else { 'それら' }) ($otherSummary; not needed for RGB protector)",
+      "ja": "MSI Center のほかの $($otherMsiAll.Count) 件も除外リストから外し、$(if ($otherMsiAll.Count -eq 1) { 'それ' } else { 'それら' }) をブロックする（$otherSummary。RGB プロテクタには不要です）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "This takes $($p.Name) off your Exclusions List ($itemCountText), blocks it from starting with Windows and ticks it in RGB protector.$extraNote`n`nRGB protector will then start it after sign-in to set your lighting and close it again. If you kept $($p.Name) for features that need it running (such as macros, DPI, fan curves or animated effects), click Cancel.$msiInfoNote",
+      "ja": "$($p.Name) を除外リストから外し（$itemCountText）、Windows と一緒に起動しないようにブロックして、RGB プロテクタでチェックを付けます。$extraNote`n`n以後は、RGB プロテクタがサインイン後にこのアプリを起動して光り方を設定し、再び閉じます。動いている必要がある機能（マクロ、DPI、ファンカーブ、アニメーションの効果など）のために $($p.Name) を残していた場合は、「キャンセル」を押してください。$msiInfoNote",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "RGB protector - ZeroHook",
+      "ja": "RGB プロテクタ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "Move $($p.Name) to RGB protector?",
+      "ja": "$($p.Name) を RGB プロテクタに移しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "Move to RGB protector",
+      "ja": "RGB プロテクタに移す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.mv.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.01",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "ASRock boards keep the lighting set in Polychrome Sync on their own, even with the app closed or uninstalled. Block Everything is all you need.",
+      "ja": "ASRock のマザーボードは、アプリを閉じても、アンインストールしても、Polychrome Sync で設定した光り方を自分で保持します。「すべてブロック」だけで十分です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.02",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turn on On-Board Memory Mode for your device in G HUB (gear icon on the device's page). The device then keeps its lighting and settings without G HUB running.",
+      "ja": "G HUB で、機器の On-Board Memory Mode をオンにしてください（機器のページの歯車のアイコン）。そうすれば、G HUB が動いていなくても、機器が光り方と設定を保持します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.03",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Set your Kingston FURY RGB memory from your motherboard's RGB app instead (MSI Mystic Light, ASUS Aura, Gigabyte RGB Fusion or ASRock Polychrome). Kingston supports all four, and RGB protector starts the MSI, ASUS and Gigabyte ones.",
+      "ja": "Kingston FURY の RGB メモリは、代わりにマザーボードの RGB アプリ（MSI Mystic Light、ASUS Aura、Gigabyte RGB Fusion、ASRock Polychrome）から設定してください。Kingston は 4 つすべてに対応しており、RGB プロテクタは MSI、ASUS、Gigabyte のものを起動します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.04",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "G.SKILL memory doesn't keep its lighting after a shutdown: it shows its default effect until Trident Z Lighting Control sets it again at sign-in. Set your G.SKILL memory from your motherboard's RGB app instead (MSI Mystic Light, ASUS Aura, Gigabyte RGB Fusion or ASRock Polychrome), and RGB protector starts the MSI, ASUS and Gigabyte ones. To keep using Trident Z Lighting Control, add it to the Exclusions List.",
+      "ja": "G.SKILL のメモリは、シャットダウン後に光り方を保持しません。サインイン時に Trident Z Lighting Control が設定し直すまで、既定の効果を表示します。代わりにマザーボードの RGB アプリ（MSI Mystic Light、ASUS Aura、Gigabyte RGB Fusion、ASRock Polychrome）から G.SKILL のメモリを設定してください。RGB プロテクタは MSI、ASUS、Gigabyte のものを起動します。Trident Z Lighting Control を使い続けるなら、除外リストに追加してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.05",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Razer devices don't keep custom lighting in their memory: as soon as Synapse closes they go back to their built-in effect (usually spectrum cycling). To keep your Razer lighting, add Synapse to the Exclusions List.",
+      "ja": "Razer の機器は、カスタムの光り方をメモリに保持しません。Synapse が閉じるとすぐに、組み込みの効果（多くはスペクトラムサイクリング）に戻ります。Razer の光り方を保つには、Synapse を除外リストに追加してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.06",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "GG's Prism lighting isn't saved on the devices, so it only shows while GG runs. To keep it, add GG to the Exclusions List.",
+      "ja": "GG の Prism の光り方は機器に保存されないので、GG が動いている間しか表示されません。保つには、GG を除外リストに追加してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.07",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "L-Connect 3 also controls your fan speeds. After it closes, the fans stay at the last speed it set, so closing it after sign-in could leave them slow while you play. ZeroHook leaves L-Connect 3 running.",
+      "ja": "L-Connect 3 はファンの回転数も制御します。閉じた後、ファンは最後に設定された回転数のままになるので、サインイン後に閉じると、ゲーム中もファンが遅いままになるおそれがあります。ZeroHook は L-Connect 3 を動かしたままにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.info.08",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "CAM also runs your fan and pump curves, so it has to keep running, and ZeroHook doesn't block it. If you only use CAM for lighting (your cooling runs from the motherboard or BIOS), tick Block NZXT CAM.",
+      "ja": "CAM はファンとポンプのカーブも動かしているので、動かし続ける必要があり、ZeroHook はブロックしません。CAM をライティングだけに使っている（冷却はマザーボードや BIOS で制御している）なら、「NZXT CAM をブロック」にチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgb.nz.01",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Block NZXT CAM",
+      "ja": "NZXT CAM をブロック",
       "count": 1,
       "status": "done",
       "note": ""
