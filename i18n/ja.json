@@ -4,5 +4,276 @@
     "appVersion": "1.3.9",
     "commit": "c68d97e"
   },
-  "entries": []
+  "entries": [
+    {
+      "id": "main.tab.blocker",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Bloat &amp; Overlay Blocker",
+      "ja": "不要アプリ・オーバーレイのブロック",
+      "count": 1,
+      "status": "done",
+      "note": "製品名を訳す案を仮採用（DESIGN.md 12章）"
+    },
+    {
+      "id": "main.tab.liveHooks",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Live DLL Hooks",
+      "ja": "ライブ DLL フック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.tab.defender",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Defender Exclusions",
+      "ja": "Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.tab.pcDiagnostics",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "PC Diagnostics",
+      "ja": "PC 診断",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.tab.windowsErrors",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Windows Errors",
+      "ja": "Windows のエラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.top.guide",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Guide",
+      "ja": "ガイド",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.top.patchNotes",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Patch notes",
+      "ja": "更新履歴",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.top.patchNotes.tip",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "What's new in this version",
+      "ja": "このバージョンの変更点",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.top.systemScan",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Share System Scan",
+      "ja": "システムスキャンを共有",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.top.diagnostics",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Diagnostics &#x25BE;",
+      "ja": "診断 &#x25BE;",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.diag.saveReport",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Save Report",
+      "ja": "レポートを保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.diag.openLogs",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Open Logs",
+      "ja": "ログを開く",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.diag.openLogs.tip",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Open the ZeroHook logs folder",
+      "ja": "ZeroHook のログフォルダを開きます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.footer.buildLabel",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "$AppBuildLabel  |  Made by GS  |",
+      "ja": "$AppBuildLabel 日本語版  |  作成：GS  |",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.button.blockEverything",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Everything",
+      "ja": "すべてブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.button.blockOverlaysOnly",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Overlay Hooks Only",
+      "ja": "オーバーレイのフックだけブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.button.blockSelected",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Block Selected...",
+      "ja": "選んでブロック…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.button.exclusions",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Exclusions List...",
+      "ja": "除外リスト…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.button.exclusions.tip",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Choose items that must never be blocked",
+      "ja": "ブロックしない項目を選びます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.button.restoreEverything",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Restore Everything",
+      "ja": "すべて元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.button.restoreSelected",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Main",
+      "en": "Restore Selected...",
+      "ja": "選んで元に戻す…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "splash.starting",
+      "file": "launcher/ZeroHookLauncher.cs",
+      "scope": "cs:LauncherSplash",
+      "en": "Starting...",
+      "ja": "起動中…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.top.diagnostics.codeDebug",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DebugModeButton",
+      "en": "Diagnostics (debug on) $arrow",
+      "ja": "診断（デバッグ中） $arrow",
+      "count": 1,
+      "status": "done",
+      "note": "起動後に XAML の値を上書きするコード側の文字列"
+    },
+    {
+      "id": "main.top.diagnostics.code",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DebugModeButton",
+      "en": "Diagnostics $arrow",
+      "ja": "診断 $arrow",
+      "count": 1,
+      "status": "done",
+      "note": "起動後に XAML の値を上書きするコード側の文字列"
+    },
+    {
+      "id": "main.tab.defender.codeCount",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DefenderTabTitle",
+      "en": "Defender Exclusions ($Count)",
+      "ja": "Defender の除外 ($Count)",
+      "count": 1,
+      "status": "done",
+      "note": "起動後に XAML の値を上書きするコード側の文字列"
+    },
+    {
+      "id": "main.tab.defender.code",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-DefenderTabTitle",
+      "en": "Defender Exclusions",
+      "ja": "Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": "起動後に XAML の値を上書きするコード側の文字列"
+    },
+    {
+      "id": "main.top.patchNotes.code",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Patch notes (v$AppDisplayVersion)",
+      "ja": "更新履歴 (v$AppDisplayVersion)",
+      "count": 1,
+      "status": "done",
+      "note": "起動後に XAML の値を上書きするコード側の文字列"
+    }
+  ]
 }

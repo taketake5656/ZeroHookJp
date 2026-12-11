@@ -152,9 +152,17 @@ function Get-ZhPsLiterals {
             $docs.Add([pscustomobject]@{ Scope = $scope; Line = $ext.StartLineNumber; Ast = $n })
             foreach ($m in $Script:XamlAttrRx.Matches($raw)) {
                 $g = $m.Groups[2]
+                # この属性を持つ要素の x:Name（コードで上書きされるかどうかの判定に使う）
+                $tagStart = $raw.LastIndexOf('<', $m.Index)
+                $tagEnd = $raw.IndexOf('>', $m.Index)
+                $elName = ''
+                if ($tagStart -ge 0 -and $tagEnd -gt $tagStart) {
+                    $nm = [regex]::Match($raw.Substring($tagStart, $tagEnd - $tagStart), 'x:Name="(\w+)"')
+                    if ($nm.Success) { $elName = $nm.Groups[1].Value }
+                }
                 $start = $ext.StartOffset + $g.Index
                 $list.Add([pscustomobject]@{
-                        Kind = 'xaml'; Scope = $scope; Attr = $m.Groups[1].Value
+                        Kind = 'xaml'; Scope = $scope; Attr = $m.Groups[1].Value; Element = $elName
                         Start = $start; Length = $g.Length; Content = $g.Value
                         Line = (Get-ZhLineNumber $lineStarts $start); Ast = $null
                     })
@@ -426,7 +434,11 @@ function Invoke-ZhDictionary {
                     $Issues.Add((New-ZhIssue 'error' 'placeholder' $id ("プレースホルダが違う。en: [" + ($pe.Tokens -join ', ') + "] / ja: [" + ($pj.Tokens -join ', ') + "]")))
                     $bad = $true
                 }
-                if ((Get-ZhSortedJoin $pe.Named) -cne (Get-ZhSortedJoin $pj.Named)) {
+                # &amp; を「と」「・」に書き換えて減らすのは認める（GLOSSARY.md 2.2）。増えたり別のものになったときだけ警告
+                $rest = New-Object System.Collections.Generic.List[string]
+                foreach ($x in $pe.Named) { $rest.Add($x) }
+                $extra = @($pj.Named | Where-Object { -not $rest.Remove($_) })
+                if ($extra.Count -gt 0) {
                     $Issues.Add((New-ZhIssue 'warning' 'entity' $id ("実体参照の数が違う（&amp; を「と」に書き換えた場合などは問題ない）。en: [" + ($pe.Named -join ', ') + "] / ja: [" + ($pj.Named -join ', ') + "]")))
                 }
                 foreach ($prob in (Test-ZhEscaping $ja $kind)) { $Issues.Add((New-ZhIssue 'error' 'escape' $id $prob)); $bad = $true }
@@ -490,6 +502,126 @@ function Test-ZhXamlDoc {
     } catch {
         return $_.Exception.Message
     }
+}
+
+# ---------------------------------------------------------------- 候補の抽出
+
+$Script:ArgCommands = @('Step-BugReportProgress', 'Show-ZeroHookMessage', 'New-UiText', 'New-UiPill', 'Add-UiCard',
+    'New-GuideStatePill', 'New-GuideLine', 'Add-GuideCard', 'Add-GuideTerms', 'Add-GuideIntro', 'Set-UiProgressWaiting')
+$Script:LogCommands = @('Add-Log', 'Add-HookLog')
+$Script:ExcludedFunctions = @('Get-PatchNotes', 'Get-BugReportText', 'Export-SystemScanForGS')
+$Script:WordRx = [regex]'[A-Za-z].*[A-Za-z]'
+
+# 文字列がどこで使われているか：arg / log / assign / $null（候補でない）
+function Get-ZhStringRole {
+    param($Ast)
+    $p = $Ast.Parent
+    while ($null -ne $p) {
+        if ($p -is [System.Management.Automation.Language.CommandAst]) {
+            $name = $p.GetCommandName()
+            if ($Script:ArgCommands -contains $name) { return 'arg' }
+            if ($Script:LogCommands -contains $name) { return 'log' }
+            return $null
+        }
+        if ($p -is [System.Management.Automation.Language.AssignmentStatementAst]) {
+            if ($p.Left.Extent.Text -match '\.(Text|Content|ToolTip|Header|Title)$') { return 'assign' }
+            return $null
+        }
+        if ($p -is [System.Management.Automation.Language.FunctionDefinitionAst]) { return $null }
+        $p = $p.Parent
+    }
+    return $null
+}
+
+# 比較（-eq、-match、-in、switch など）に使われている文字列の中身の集合
+function Get-ZhComparedStrings {
+    param($Ast)
+    $set = New-Object 'System.Collections.Generic.HashSet[string]' ([StringComparer]::Ordinal)
+    $isStr = {
+        param($x)
+        ($x -is [System.Management.Automation.Language.StringConstantExpressionAst]) -or
+        ($x -is [System.Management.Automation.Language.ExpandableStringExpressionAst])
+    }
+    $cmpRx = '^(I|C)?(eq|ne|match|notmatch|like|notlike|in|notin|contains|notcontains)$'
+    foreach ($b in $Ast.FindAll({ param($n) $n -is [System.Management.Automation.Language.BinaryExpressionAst] }, $true)) {
+        if ([string]$b.Operator -notmatch $cmpRx) { continue }
+        foreach ($side in @($b.Left, $b.Right)) {
+            if (& $isStr $side) { [void]$set.Add([string]$side.Value) }
+            elseif ($side -is [System.Management.Automation.Language.ArrayLiteralAst]) {
+                foreach ($el in $side.Elements) { if (& $isStr $el) { [void]$set.Add([string]$el.Value) } }
+            }
+        }
+    }
+    foreach ($sw in $Ast.FindAll({ param($n) $n -is [System.Management.Automation.Language.SwitchStatementAst] }, $true)) {
+        foreach ($cl in $sw.Clauses) { if (& $isStr $cl.Item1) { [void]$set.Add([string]$cl.Item1.Value) } }
+    }
+    return ,$set
+}
+
+# 画面に出そうな文字列の候補を返す（scope と en でまとめる）
+function Get-ZhCandidates {
+    param([string]$Root = (Get-ZhRepoRoot), [string]$DictionaryPath)
+    if (-not $DictionaryPath) { $DictionaryPath = Join-Path $Root 'i18n\ja.json' }
+    $entries = @(Get-ZhProp (Read-ZhJson $DictionaryPath) 'entries' @())
+    $byKey = @{}
+    foreach ($e in $entries) {
+        $k = Get-ZhEntryKey $e
+        if (-not $byKey.ContainsKey($k)) { $byKey[$k] = $e }
+    }
+
+    $rows = New-Object System.Collections.Generic.List[object]
+    $index = @{}
+    $addRow = {
+        param($file, $lit, $kind, $cmp, $over = $false)
+        $key = $file + $Script:Sep + $lit.Scope + $Script:Sep + $lit.Content
+        if ($index.ContainsKey($key)) { $index[$key].count++; return }
+        $status = 'new'; $id = ''
+        $e = $null
+        foreach ($k in @($key, ($file + $Script:Sep + 'global' + $Script:Sep + $lit.Content))) {
+            if ($byKey.ContainsKey($k)) { $e = $byKey[$k]; break }
+        }
+        if ($e) { $status = [string](Get-ZhProp $e 'status' ''); $id = [string](Get-ZhProp $e 'id' '') }
+        $row = [pscustomobject]@{
+            file = $file; scope = $lit.Scope; kind = $kind; line = $lit.Line; count = 1
+            cmp = $(if ($cmp) { 'cmp' } else { '' }); override = $(if ($over) { 'override' } else { '' }); en = $lit.Content; status = $status; id = $id
+        }
+        $index[$key] = $row
+        $rows.Add($row)
+    }
+
+    $text = (Read-ZhTextFile (Join-Path $Root 'ZeroHook.ps1')).Text
+    $parsed = Get-ZhPsLiterals $text
+    $cmpSet = Get-ZhComparedStrings $parsed.Ast
+    # コードで「$名前.Content = ...」や「FindName("名前").Text = ...」のように代入している要素と属性
+    $overridden = New-Object 'System.Collections.Generic.HashSet[string]' ([StringComparer]::OrdinalIgnoreCase)
+    $ovRx = [regex]'(?:\$(?:Script:)?(\w+)|FindName\("(\w+)"\))\.(Text|Content|ToolTip|Title|Header)\s*=(?!=)'
+    foreach ($m in $ovRx.Matches($text)) {
+        $nm = $m.Groups[1].Value
+        if (-not $nm) { $nm = $m.Groups[2].Value }
+        [void]$overridden.Add($nm + '.' + $m.Groups[3].Value)
+    }
+    foreach ($lit in $parsed.Literals) {
+        if (-not $Script:WordRx.IsMatch($lit.Content)) { continue }
+        if ($lit.Kind -eq 'xaml') {
+            if ($lit.Content.StartsWith('{')) { continue }
+            $ov = ($lit.Element -and $overridden.Contains($lit.Element + '.' + $lit.Attr))
+            & $addRow 'ZeroHook.ps1' $lit 'xaml' $false $ov
+            continue
+        }
+        if ($lit.Scope -like 'func:*' -and $Script:ExcludedFunctions -contains $lit.Scope.Substring(5)) { continue }
+        $role = Get-ZhStringRole $lit.Ast
+        if (-not $role) { continue }
+        & $addRow 'ZeroHook.ps1' $lit $role ($cmpSet.Contains([string]$lit.Ast.Value))
+    }
+
+    $csFile = 'launcher/ZeroHookLauncher.cs'
+    $cs = Get-ZhCsLiterals (Read-ZhTextFile (Join-Path $Root $csFile)).Text
+    foreach ($lit in $cs.Literals) {
+        if ($lit.Scope -ne 'cs:LauncherSplash') { continue }
+        if (-not $Script:WordRx.IsMatch($lit.Content)) { continue }
+        & $addRow $csFile $lit 'cs' $false
+    }
+    return ,($rows.ToArray())
 }
 
 # ---------------------------------------------------------------- 全体
@@ -649,4 +781,4 @@ function Write-ZhReport {
 
 Export-ModuleMember -Function Get-ZhRepoRoot, Get-ZhSourceFiles, Get-ZhProp, Read-ZhTextFile, Write-ZhTextFile, Read-ZhJson,
     Get-ZhPsLiterals, Get-ZhCsLiterals, Get-ZhPlaceholders, Test-ZhEscaping, Invoke-ZhCodePatches, Invoke-ZhDictionary,
-    Invoke-ZhTranslation, Write-ZhReport, Test-ZhXamlDoc
+    Invoke-ZhTranslation, Write-ZhReport, Test-ZhXamlDoc, Get-ZhCandidates
