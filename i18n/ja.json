@@ -3274,6 +3274,2096 @@
       "count": 2,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "welcome.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WelcomeWindow",
+      "en": "Welcome - ZeroHook",
+      "ja": "ようこそ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WelcomeWindow",
+      "en": "Welcome to ZeroHook",
+      "ja": "ZeroHook へようこそ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WelcomeWindow",
+      "en": "A few tips before you start",
+      "ja": "はじめる前に知っておくとよいこと",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "RECOMMENDED FIRST STEP",
+      "ja": "最初におすすめの手順",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "Tick every option in the Block row under the buttons, then click Block Everything. It blocks overlay hooks, vendor services, startup apps and background tasks in one go, plus everything the options cover. Before it starts, it asks which overlays and apps you want to keep. Hover over an option to see what it turns off. Worth knowing: with Updaters ticked, Chrome and Edge no longer update in the background; open their About page to update them. NVIDIA telemetry is fine to tick as long as you don't need to open the NVIDIA app: while it's ticked, the app shows an error instead of opening. Untick it in ZeroHook to open the app again.",
+      "ja": "ボタンの下の「ブロック：」の行にある項目をすべてオンにして、「すべてブロック」をクリックしてください。オーバーレイのフック、メーカー製のサービス、スタートアップ アプリ、バックグラウンドのタスクと、オンにした項目の対象を、まとめてブロックします。始める前に、残したいオーバーレイやアプリを選べます。項目にマウスを合わせると、何をオフにするかが表示されます。なお、「自動更新ツール」をオンにすると、Chrome と Edge はバックグラウンドで更新されなくなります。更新するには、ブラウザの「バージョン情報」のページを開いてください。「NVIDIA テレメトリ」は、NVIDIA App を開く必要がなければオンにして問題ありません。オンの間は、NVIDIA App を開こうとするとエラーになります。また開けるようにするには、ZeroHook でオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "AUTO-RUN TURNS ON WITH IT",
+      "ja": "自動実行も一緒にオンになります",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "Block Everything also turns on Auto-Run, which re-applies your blocks a minute after every sign-in. Steam and app updates turn some of them back on, and Auto-Run keeps them blocked. Click Auto-Run (above the activity log) to turn it off.",
+      "ja": "「すべてブロック」を実行すると、自動実行もオンになり、サインインのたびに 1 分後にブロックをもう一度適用します。Steam やアプリの更新でブロックの一部が戻ることがありますが、自動実行がブロックした状態を保ちます。オフにするには、ログ欄の上の「自動実行」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "USING RGB LIGHTING? TURN ON RGB PROTECTOR",
+      "ja": "RGB ライティングを使っている場合は RGB プロテクタをオンに",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "Block Everything stops your RGB app starting with Windows. RGB protector (in the More row below the Block checkboxes) then starts it about a minute after you sign in, lets it set your lighting and closes it again. With no RGB app polling your hardware while you play, your 1% lows get a boost.",
+      "ja": "「すべてブロック」を実行すると、RGB アプリは Windows と一緒に起動しなくなります。RGB プロテクタ（「ブロック：」の下の「その他：」の行）は、サインインの約 1 分後に RGB アプリを起動し、ライティングを設定させてから閉じます。プレイ中に RGB アプリがハードウェアを監視しなくなるので、1% lows が向上します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "THEN RESTART WINDOWS",
+      "ja": "そのあと Windows を再起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "After the restart, check that everything still works: RGB lighting, mouse and keyboard software, controllers.",
+      "ja": "再起動したら、RGB ライティング、マウスやキーボードのソフト、コントローラなどが、これまでどおり動くか確認してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "YOU CAN CLOSE ZEROHOOK",
+      "ja": "ZeroHook は閉じても大丈夫です",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "Once it's set up, ZeroHook doesn't need to stay open or run in the background: just close it. Auto-Run does its work at every sign-in. With Install updates automatically ticked (bottom right), Auto-Run also updates ZeroHook at sign-in and applies any new blocks a new version adds.",
+      "ja": "設定が終われば、ZeroHook を開いたままにしたり、バックグラウンドで動かしたりする必要はありません。そのまま閉じてください。自動実行は、サインインのたびに動きます。「更新を自動でインストール」（右下）をオンにしておくと、自動実行がサインイン時に ZeroHook も更新し、新しいバージョンで増えたブロックも適用します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "SOMETHING STOPPED WORKING?",
+      "ja": "何かが動かなくなったら",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "welcome.c.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WelcomeWindow",
+      "en": "Nothing is deleted, so trying costs you nothing. Use Restore Selected to bring back just that item and add it to the Exclusions List, untick an option to put back what it changed, or Restore Everything to undo it all. A PlayStation or Switch controller that stopped working in a Steam game needs the Steam overlay: keep it with Exclusions List > Steam overlay.",
+      "ja": "何も削除しないので、安心して試せます。「選んで元に戻す…」を使うと、その項目だけを元に戻して除外リストに追加できます。項目をオフにすると、その項目が変えたものが元に戻ります。「すべて元に戻す」を使うと、全部元に戻ります。Steam のゲームで PlayStation や Switch のコントローラが動かなくなったときは、Steam オーバーレイが必要です。「除外リスト…」の「Steam オーバーレイ」で残してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "Before you block everything - ZeroHook",
+      "ja": "すべてブロックする前に - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "Anything you want to keep?",
+      "ja": "残しておきたいものはありますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "Block Everything blocks all of these on this PC. Tick the ones you use and want to keep: they go on your Exclusions List and keep working. In a group with several apps, you can then untick the ones you don't use. Exclusions List... changes this any time.",
+      "ja": "「すべてブロック」は、この PC にある次のものをすべてブロックします。使っていて残したいものにチェックを付けてください。除外リストに追加され、これまでどおり動きます。アプリが複数あるグループでは、使わないものだけチェックを外せます。「除外リスト…」でいつでも変更できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "Keep in mind: everything you keep stays hooked into your games or keeps running next to them, and that costs 1% lows. The more you keep, the less of ZeroHook's gain you'll see.",
+      "ja": "注意：残したものは、ゲームにフックしたまま、またはゲームと並んで動き続けるので、1% lows が下がります。多く残すほど、ZeroHook の効果は小さくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "FPS cost",
+      "ja": "FPS への影響",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "See how much keeping each overlay or background app typically costs in FPS, frame time and 1% lows",
+      "ja": "オーバーレイやバックグラウンドアプリを残すと、FPS、フレームタイム、1% lows に一般にどのくらい影響するかを表示します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepChoiceWindow",
+      "en": "Block Everything",
+      "ja": "すべてブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.c.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepChoiceWindow",
+      "en": "Keep:",
+      "ja": "残す：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.c.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepChoiceWindow",
+      "en": "   not on this PC",
+      "ja": "   この PC にはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.c.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepChoiceWindow",
+      "en": "  not on this PC",
+      "ja": "  この PC にはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.c.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepChoiceWindow",
+      "en": "   $($g.Items.Count) item$(if ($g.Items.Count -ne 1) { 's' })",
+      "ja": "   $($g.Items.Count) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Steam overlay",
+      "ja": "Steam オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Shift+Tab in games, screenshots and chat. Keep it too if you play Steam games with a PlayStation, Switch or other non-Xbox controller: Steam Input needs the overlay in games that only support Xbox controllers.",
+      "ja": "ゲーム中の Shift+Tab、スクリーンショット、チャット。PlayStation や Switch など、Xbox 以外のコントローラで Steam のゲームを遊ぶ場合も残してください。Xbox コントローラだけに対応したゲームでは、Steam 入力がオーバーレイを必要とします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Discord overlay",
+      "ja": "Discord オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Discord's voice chat and notifications in games.",
+      "ja": "ゲーム中に表示される Discord のボイスチャットと通知。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "NVIDIA app and overlay",
+      "ja": "NVIDIA App とオーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "The NVIDIA app's overlay (Alt+Z): Instant Replay, recording, screenshots and its performance overlay, and with Updaters ticked the app's update checks. The app itself only opens while NVIDIA telemetry is unticked.",
+      "ja": "NVIDIA App のオーバーレイ（Alt+Z）。インスタントリプレイ、録画、スクリーンショット、パフォーマンス表示のほか、「自動更新ツール」をオンにしている場合は NVIDIA App の更新確認も含みます。NVIDIA App 自体は、「NVIDIA テレメトリ」がオフのときだけ開けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "AMD overlay",
+      "ja": "AMD オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "AMD Software's in-game overlay: recording, Instant Replay and its metrics.",
+      "ja": "AMD Software のゲーム内オーバーレイ。録画、インスタントリプレイ、パフォーマンス表示。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "RTSS app and overlay",
+      "ja": "RTSS アプリとオーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "RivaTuner Statistics Server (RTSS): the on-screen FPS counter and frame limiter that MSI Afterburner uses, and RTSS starting with Windows.",
+      "ja": "RivaTuner Statistics Server（RTSS）。MSI Afterburner が使う画面上の FPS 表示とフレームリミッタ、および Windows と一緒に RTSS を起動する設定。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Recording & streaming",
+      "ja": "録画と配信",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "OBS, Streamlabs and Medal game capture, and Xbox Game Bar's recording (Game DVR).",
+      "ja": "OBS、Streamlabs、Medal のゲームキャプチャと、Xbox Game Bar の録画（Game DVR）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Overwolf and the in-game apps that run on it.",
+      "ja": "Overwolf と、その上で動くゲーム内アプリ。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "RGB & peripherals",
+      "ja": "RGB と周辺機器",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Lighting, mouse and keyboard software (macros, DPI). Only need the lighting? Leave this unticked and turn on RGB protector instead.",
+      "ja": "ライティング、マウス、キーボードのソフト（マクロ、DPI など）。ライティングだけでよい場合は、チェックを付けずに RGB プロテクタをオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Controller software",
+      "ja": "コントローラのソフト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "DualSense and other controller tools: adaptive triggers, haptics, remapping. For Steam Input (PlayStation, Switch and other non-Xbox controllers in Steam games), tick Steam overlay above too.",
+      "ja": "DualSense などのコントローラ用ツール（アダプティブトリガー、ハプティクス、ボタン割り当て）。Steam 入力（Steam のゲームで PlayStation や Switch など Xbox 以外のコントローラを使う機能）を使う場合は、上の「Steam オーバーレイ」にもチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "Cloud storage",
+      "ja": "クラウドストレージ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.g.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepChoiceGroups",
+      "en": "OneDrive, Dropbox and Google Drive starting with Windows, so your files sync right after sign-in.",
+      "ja": "OneDrive、Dropbox、Google ドライブを Windows と一緒に起動し、サインイン直後にファイルを同期します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.a.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepAppLabel",
+      "en": "OBS and Streamlabs",
+      "ja": "OBS と Streamlabs",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.a.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepAppLabel",
+      "en": "OpenRGB and SignalRGB",
+      "ja": "OpenRGB と SignalRGB",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.a.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepAppLabel",
+      "en": "ATK and VGN",
+      "ja": "ATK と VGN",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.a.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepAppLabel",
+      "en": "Other FPS counters",
+      "ja": "その他の FPS 表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.p.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PresentKeepCostGroups",
+      "en": "Motherboard software",
+      "ja": "マザーボードのソフト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.p.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PresentKeepCostGroups",
+      "en": "RGB & peripheral suites",
+      "ja": "RGB と周辺機器のソフト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.p.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PresentKeepCostGroups",
+      "en": "Background game launchers",
+      "ja": "バックグラウンドのゲームランチャ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.p.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PresentKeepCostGroups",
+      "en": "Windows extras, AI, telemetry & updaters",
+      "ja": "Windows の追加機能、AI、テレメトリ、自動更新ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.p.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PresentKeepCostGroups",
+      "en": "Hardware monitors",
+      "ja": "ハードウェアモニタ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "What keeping overlays and apps costs - ZeroHook",
+      "ja": "オーバーレイやアプリを残した場合の影響 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "What does each one cost?",
+      "ja": "それぞれの影響はどのくらい？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "Typical ballpark ranges from independent testing and community captures (not measured on this PC).",
+      "ja": "第三者の検証やコミュニティの計測による、おおよその目安です（この PC で測った値ではありません）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "Why numbers vary: a 0.2 ms hook is barely noticeable at 60 FPS (~1%), but costs ~6% at 300 FPS - and hooks stack on Present(). Background suites and sensor polling don't hook games, but wake CPU cores or stall GPU/SMBus drivers every polling tick, hitting 1% and 0.1% lows.",
+      "ja": "数値に幅がある理由：0.2 ms のフックは、60 FPS ではほとんど気になりません（約 1%）が、300 FPS では約 6% の低下になります。また、フックは Present() に積み重なります。常駐ソフトやセンサの監視はゲームにフックしませんが、監視のたびに CPU コアを起こしたり GPU / SMBus ドライバを待たせたりするので、1% lows と 0.1% lows が下がります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "Overlays &amp; hooks",
+      "ja": "オーバーレイとフック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "Motherboard &amp; background",
+      "ja": "マザーボードと常駐アプリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-KeepCostInfoWindow",
+      "en": "You can change what you keep any time in Exclusions List...",
+      "ja": "残すものは、「除外リスト…」でいつでも変更できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.c.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepCostInfoWindow",
+      "en": "On this PC",
+      "ja": "この PC にあり",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.c.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepCostInfoWindow",
+      "en": "Why: ",
+      "ja": "理由：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.c.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepCostInfoWindow",
+      "en": "Tip: ",
+      "ja": "ヒント：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.c.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-KeepCostInfoWindow",
+      "en": "Note: ",
+      "ja": "補足：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Steam overlay",
+      "ja": "Steam オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Low-Medium",
+      "ja": "小～中",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Hook + Vulkan layer active",
+      "ja": "フックと Vulkan レイヤが有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~1-3% avg (~0.1-0.3 ms/frame), higher in Vulkan & high-FPS games",
+      "ja": "平均 約 1～3%（1 フレーム 約 0.1～0.3 ms）。Vulkan や高 FPS のゲームではさらに大きい",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Steam client UI (steamwebhelper)",
+      "ja": "Steam の画面（steamwebhelper）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~200-500 MB RAM + occasional background GPU wake-ups",
+      "ja": "RAM 約 200～500 MB、ときどき GPU を使用",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "gameoverlayrenderer64.dll and Steam's Vulkan layer wrap every frame's Present() call; even if you never press Shift+Tab, the hook stays in the game's render path.",
+      "ja": "gameoverlayrenderer64.dll と Steam の Vulkan レイヤが、毎フレームの Present() の呼び出しに割り込みます。Shift+Tab を一度も押さなくても、フックはゲームの描画処理に残ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Keep only if you use Shift+Tab, Steam screenshots, or Steam Input for PlayStation, Switch or other non-Xbox controllers.",
+      "ja": "Shift+Tab や Steam のスクリーンショット、または PlayStation や Switch など Xbox 以外のコントローラで Steam 入力を使う場合だけ残してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Discord overlay",
+      "ja": "Discord オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Medium",
+      "ja": "中",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Hook + Vulkan layer idle",
+      "ja": "フックと Vulkan レイヤ（待機中）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~0.5-2% avg (~0.1-0.25 ms/frame)",
+      "ja": "平均 約 0.5～2%（1 フレーム 約 0.1～0.25 ms）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Voice overlay / popups animating",
+      "ja": "ボイス表示や通知の表示中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~1-4% avg + noticeable 1% and 0.1% low dips",
+      "ja": "平均 約 1～4%、1% / 0.1% lows も目立って低下",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Discord Clips enabled",
+      "ja": "Discord のクリップが有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Continuous capture overhead via Windows Graphics Capture",
+      "ja": "Windows Graphics Capture による常時キャプチャの負荷",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "DiscordHook64.dll hooks DirectX/Vulkan Present() and syncs with Discord's Chromium process; animated speaking indicators and popups add frame-time spikes.",
+      "ja": "DiscordHook64.dll が DirectX / Vulkan の Present() にフックし、Discord の Chromium プロセスと同期します。発言中の表示や通知が動くと、フレームタイムが跳ね上がります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Whether you keep or block the overlay, turn off Discord > Settings > Clips > Enable Clipping unless you use Clips, and under Settings > Game Overlay turn off Enable Overlay and Enable Legacy Overlay (or turn off Overlay Notifications and unpin the Voice widget if you keep it).",
+      "ja": "オーバーレイを残す場合もブロックする場合も、クリップを使わなければ Discord の「設定 > クリップ」でクリップを無効にしてください。また「設定 > ゲームオーバーレイ」で、オーバーレイとレガシーオーバーレイを無効にしてください（残す場合は、通知の表示をオフにし、ボイスのウィジェットのピン留めを外してください）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "NVIDIA app and overlay",
+      "ja": "NVIDIA App とオーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Low idle / High active",
+      "ja": "待機中は小／使用中は大",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Overlay off, nvspcap64.dll loaded",
+      "ja": "オーバーレイはオフ、nvspcap64.dll は読み込み済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~0-1.5% avg (~0.05-0.2 ms/frame)",
+      "ja": "平均 約 0～1.5%（1 フレーム 約 0.05～0.2 ms）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Performance HUD visible",
+      "ja": "パフォーマンス HUD を表示中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~1-3% avg (~0.1-0.4 ms/frame)",
+      "ja": "平均 約 1～3%（1 フレーム 約 0.1～0.4 ms）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Instant Replay (ShadowPlay) on",
+      "ja": "インスタントリプレイ（ShadowPlay）がオン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~2-5% avg (~0.2-0.6 ms) + ~300-600 MB VRAM",
+      "ja": "平均 約 2～5%（1 フレーム 約 0.2～0.6 ms）、VRAM 約 300～600 MB",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Game Filters & Photo Mode on",
+      "ja": "ゲームフィルタとフォトモードがオン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~2-15% avg (~0.3-1.5+ ms), worst on older app builds; active RTX HDR / Dynamic Vibrance ~3-8%",
+      "ja": "平均 約 2～15%（1 フレーム 約 0.3～1.5 以上 ms）。古い NVIDIA App では特に大きい。RTX HDR / ダイナミック バイブランスの使用中は約 3～8%",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "nvspcap64.dll sits on the game's Present() path; sensor polling, NVENC capture copies, temp disk writes and filter hooks cause 1% and 0.1% low spikes (worse with Desktop Capture on).",
+      "ja": "nvspcap64.dll は、ゲームの Present() の経路に入り込みます。センサの監視、NVENC のキャプチャのコピー、一時ファイルの書き込み、フィルタのフックが、1% / 0.1% lows の急な低下を起こします（デスクトップキャプチャがオンだとさらに悪化）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "If you keep it, turn off Game Filters and Photo Mode in NVIDIA App Settings unless you use RTX HDR or filters, disable Instant Replay when not clipping, and keep the Alt+R Statistics HUD off (or on Basic/FPS instead of Advanced GPU power/sensor polling).",
+      "ja": "残す場合は、RTX HDR やフィルタを使わなければ NVIDIA App の設定でゲームフィルタとフォトモードをオフにしてください。クリップを撮らないときはインスタントリプレイを無効にし、Alt+R の統計 HUD もオフにしてください（または、GPU の電力やセンサを監視する詳細表示ではなく、基本 / FPS 表示に）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "AMD overlay",
+      "ja": "AMD オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Overlay off, amddvr64 / amdihk64",
+      "ja": "オーバーレイはオフ、amddvr64 / amdihk64",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~0-2% avg (~0.05-0.25 ms/frame)",
+      "ja": "平均 約 0～2%（1 フレーム 約 0.05～0.25 ms）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Metrics overlay visible",
+      "ja": "パフォーマンス表示を使用中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Instant Replay / recording on",
+      "ja": "インスタントリプレイ / 録画がオン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~2-5% avg (~0.2-0.6 ms) + ~300-500 MB VRAM",
+      "ja": "平均 約 2～5%（1 フレーム 約 0.2～0.6 ms）、VRAM 約 300～500 MB",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "amdihk64.dll and amddvr64.dll hook Present() while AMD Software runs, even with the in-game overlay switched off; metrics polling and replay buffers add periodic frame-time hitches.",
+      "ja": "AMD Software の実行中は、ゲーム内オーバーレイをオフにしていても、amdihk64.dll と amddvr64.dll が Present() にフックします。パフォーマンスの監視とリプレイのバッファで、フレームタイムが定期的に乱れます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "You can keep AMD Software for GPU tuning while still blocking its overlay hook via ZeroHook's AMD overlay checkbox; if you keep the overlay, turn off Instant Replay and the Metrics overlay (Ctrl+Shift+O) when not in use.",
+      "ja": "ZeroHook の「AMD オーバーレイ」をオンにすると、GPU の調整用に AMD Software を残したまま、オーバーレイのフックだけをブロックできます。オーバーレイを残す場合は、使わないときにインスタントリプレイとパフォーマンス表示（Ctrl+Shift+O）をオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "RTSS app and overlay",
+      "ja": "RTSS アプリとオーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Very low (limiter) / Medium (heavy OSD)",
+      "ja": "ごく小（リミッタ）／中（重い OSD）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Frame limiter / basic FPS counter",
+      "ja": "フレームリミッタ / 基本の FPS 表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~0-1% avg (~0.05-0.15 ms/frame); limiter often improves pacing",
+      "ja": "平均 約 0～1%（1 フレーム 約 0.05～0.15 ms）。リミッタでフレームペーシングが良くなることも多い",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Full OSD + heavy sensor polling",
+      "ja": "OSD の全表示と多数のセンサ監視",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~1-3% avg + 1% / 0.1% low spikes on every polling tick",
+      "ja": "平均 約 1～3%、監視のたびに 1% / 0.1% lows が低下",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "MSI Afterburner Power percent on",
+      "ja": "MSI Afterburner の Power percent がオン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~0-2% avg, but 10-30+ ms GPU driver stalls each polling tick (heavy 1% / 0.1% low dips)",
+      "ja": "平均 約 0～2%。ただし監視のたびに GPU ドライバが 10～30 ms 以上止まる（1% / 0.1% lows が大きく低下）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "RTSS itself is one of the lightest overlays, but polling GPU power and thermal sensors (especially MSI Afterburner's Power percent graph) can stall the driver every polling interval.",
+      "ja": "RTSS 自体は最も軽いオーバーレイの 1 つです。ただし、GPU の電力や温度センサの監視（特に MSI Afterburner の Power percent のグラフ）が、監視のたびにドライバを待たせることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Fine to keep if you want RTSS's frame limiter or basic FPS readout; in MSI Afterburner, untick the Power percent graph checkmark (not just OSD).",
+      "ja": "RTSS のフレームリミッタや基本の FPS 表示を使うなら、残して問題ありません。MSI Afterburner では、Power percent のグラフのチェック自体を外してください（OSD だけでなく）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "For frame pacing and FPS limiting on NVIDIA G-Sync / VRR displays, I recommend ",
+      "ja": "NVIDIA G-Sync / VRR ディスプレイでのフレームペーシングと FPS 制限には、代わりに ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.50",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": " instead - it fixes NVIDIA Reflex and improves frame pacing a lot.",
+      "ja": " をおすすめします。NVIDIA Reflex の問題を直し、フレームペーシングを大きく改善します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.51",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Recording & streaming",
+      "ja": "録画と配信",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.52",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Game Bar / idle capture hooks",
+      "ja": "Game Bar / 待機中のキャプチャのフック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.53",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Active OBS / Streamlabs / Medal / DVR",
+      "ja": "OBS / Streamlabs / Medal / DVR の使用中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.54",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~2-8% avg + ~300-800 MB VRAM + encoder load",
+      "ja": "平均 約 2～8%、VRAM 約 300～800 MB、エンコーダの負荷",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.55",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Medal / Streamlabs UI in background",
+      "ja": "Medal / Streamlabs の画面（バックグラウンド）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.56",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~300-700 MB RAM (Chromium/Electron) + extra CPU wake-ups",
+      "ja": "RAM 約 300～700 MB（Chromium / Electron）、CPU の負荷も増加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.57",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Game capture copies every rendered frame off the GPU and runs encoding plus ring-buffer writes; background clippers keep that load running for your whole session.",
+      "ja": "ゲームキャプチャは、描画したフレームをすべて GPU からコピーし、エンコードとバッファへの書き込みを行います。常駐のクリップツールは、プレイ中ずっとこの負荷をかけ続けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.58",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Keep only the specific tool you actively record with (let ZeroHook block the others), and close OBS or Medal when you aren't capturing.",
+      "ja": "実際に録画に使うツールだけを残し（ほかは ZeroHook でブロック）、キャプチャしないときは OBS や Medal を閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.59",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "High",
+      "ja": "大",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.60",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Overwolf client + in-game apps",
+      "ja": "Overwolf 本体とゲーム内アプリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.61",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~3-10% avg (~0.4-1.5+ ms/frame) + heavy 1% / 0.1% low hit",
+      "ja": "平均 約 3～10%（1 フレーム 約 0.4～1.5 以上 ms）、1% / 0.1% lows も大きく低下",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.62",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Memory footprint",
+      "ja": "メモリ使用量",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.63",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~300-800 MB RAM (Chromium overlay + per-game web add-ons)",
+      "ja": "RAM 約 300～800 MB（Chromium のオーバーレイとゲームごとの Web アドオン）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.64",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Runs a full Chromium browser overlay plus JavaScript add-ons (trackers, maps, ads, auto-clippers) hooked directly into the game window.",
+      "ja": "Chromium ブラウザを丸ごと使ったオーバーレイと JavaScript のアドオン（トラッカー、マップ、広告、自動クリップ）が、ゲームのウィンドウに直接フックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.65",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Keep only if you rely on a specific in-game tracker; otherwise block it and open mod managers only while installing mods.",
+      "ja": "特定のゲーム内トラッカーが必要な場合だけ残してください。それ以外はブロックし、Mod マネージャは Mod を入れるときだけ開いてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.66",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Controller software",
+      "ja": "コントローラのソフト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.67",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Very low",
+      "ja": "ごく小",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.68",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "DualSense / remapping tools",
+      "ja": "DualSense / ボタン割り当てツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.69",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~0-1% avg + light USB/HID polling (~30-120 MB RAM)",
+      "ja": "平均 約 0～1%、軽い USB / HID の監視（RAM 約 30～120 MB）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.70",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Runs outside the game's render pipeline with minimal CPU cost unless the tool also draws its own overlay or polls sensors aggressively.",
+      "ja": "ゲームの描画処理の外で動き、CPU の負荷もわずかです。ただし、ツールが独自のオーバーレイを表示したり、センサを頻繁に監視したりする場合は別です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.71",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Safe to keep if you use adaptive triggers, haptics or remapping. For Steam Input on PlayStation/Switch controllers, keep Steam overlay too.",
+      "ja": "アダプティブトリガー、ハプティクス、ボタン割り当てを使うなら、残して問題ありません。PlayStation / Switch のコントローラで Steam 入力を使う場合は、Steam オーバーレイも残してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.72",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Separate from controller software: many games poll all 4 Windows XInput slots every frame. Leaving an unused controller plugged in made empty-slot checks ~6x slower in ZeroHook's test (~0.2 ms/frame, ~4% avg and 1% lows at 240 FPS in CPU-bound games). Playing with mouse and keyboard? Unplug unused controllers (or switch wireless ones off).",
+      "ja": "コントローラのソフトとは別の話ですが、多くのゲームは Windows の XInput の 4 つのスロットを毎フレーム確認します。ZeroHook のテストでは、使わないコントローラをつないだままにすると、空きスロットの確認が約 6 倍遅くなりました（1 フレーム約 0.2 ms。CPU がボトルネックのゲームの 240 FPS 時で、平均と 1% lows が約 4% 低下）。マウスとキーボードで遊ぶときは、使わないコントローラを外して（無線なら電源を切って）ください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.73",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Motherboard software",
+      "ja": "マザーボードのソフト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.74",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Medium-High",
+      "ja": "中～大",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.75",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~1-5% CPU churn + frequent 1% / 0.1% low micro-stutters",
+      "ja": "CPU 約 1～5%、1% / 0.1% lows の細かいカクつきが頻発",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.76",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Background services & helpers",
+      "ja": "バックグラウンドのサービスとヘルパ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.77",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~5-15+ services/processes (~200-800 MB RAM)",
+      "ja": "サービス / プロセス 約 5～15 個以上（RAM 約 200～800 MB）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.78",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Armoury Crate, MSI Center, GCC, NZXT CAM",
+      "ja": "Armoury Crate、MSI Center、GCC、NZXT CAM",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.79",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Installs multi-service stacks that continuously poll SMBus/EC sensors, fan controllers, RGB headers and telemetry, waking CPU cores and stalling hardware buses mid-game.",
+      "ja": "多数のサービスを入れて、SMBus / EC のセンサ、ファン、RGB、テレメトリを常に監視します。ゲーム中に CPU コアを起こし、ハードウェアのバスを待たせます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.80",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Set fan curves in BIOS and avoid motherboard companion suites when you can. Only need lighting? Let ZeroHook block the suite and turn on RGB protector instead - it applies your lighting at sign-in, then closes it.",
+      "ja": "ファンの設定は BIOS で行い、できるだけマザーボードの付属ソフトは使わないでください。ライティングだけが必要なら、ソフトは ZeroHook でブロックし、RGB プロテクタをオンにしてください。サインイン時にライティングを適用してから、ソフトを閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.81",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "RGB & peripheral suites",
+      "ja": "RGB と周辺機器のソフト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.82",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "iCUE, Synapse, G HUB, SteelSeries GG...",
+      "ja": "iCUE、Synapse、G HUB、SteelSeries GG など",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.83",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~1-4% CPU churn + noticeable 1% / 0.1% low micro-stutters",
+      "ja": "CPU 約 1～4%、1% / 0.1% lows の細かいカクつきが目立つ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.84",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~150-600+ MB RAM across helper services and UI processes",
+      "ja": "RAM 約 150～600 MB 以上（ヘルパのサービスと画面のプロセスの合計）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.85",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Doesn't hook games directly, but constantly polls USB/SMBus devices and sends lighting updates every few milliseconds, waking CPU cores while you play.",
+      "ja": "ゲームに直接フックはしませんが、USB / SMBus のデバイスを常に監視し、数ミリ秒ごとにライティングを更新するので、プレイ中に CPU コアを起こします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.86",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Save mouse DPI and bindings to onboard memory when your gear supports it. Only want your lighting? Let ZeroHook block the RGB app and turn on RGB protector instead - it applies your lighting at sign-in, then closes the RGB app.",
+      "ja": "対応する機器なら、マウスの DPI やボタンの割り当てを本体のメモリに保存してください。ライティングだけが必要なら、RGB アプリは ZeroHook でブロックし、RGB プロテクタをオンにしてください。サインイン時にライティングを適用してから、RGB アプリを閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.87",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Windows extras, AI, telemetry & updaters",
+      "ja": "Windows の追加機能、AI、テレメトリ、自動更新ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.88",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Low avg / Periodic spikes",
+      "ja": "平均は小／定期的に急増",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.89",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Widgets, Search WebView2, Phone Link, AI",
+      "ja": "ウィジェット、検索の WebView2、スマートフォン連携、AI",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.90",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~200-700+ MB RAM, background GPU/VRAM load + periodic CPU/disk wake-ups",
+      "ja": "RAM 約 200～700 MB 以上、バックグラウンドの GPU / VRAM の負荷、定期的な CPU / ディスクの負荷",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.91",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Telemetry & background updaters",
+      "ja": "テレメトリと自動更新ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.92",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Sudden disk/CPU spikes mid-session during scheduled checks",
+      "ja": "定期的な確認のとき、プレイ中に急なディスク / CPU の負荷",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.93",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Background WebView2 apps run their own Chromium GPU processes (holding VRAM and doing GPU work next to your game), while telemetry collectors and browser/app auto-updaters wake up on timers during gameplay, competing for CPU cache and disk I/O.",
+      "ja": "常駐する WebView2 アプリは、それぞれ Chromium の GPU プロセスを動かします（VRAM を占有し、ゲームの横で GPU を使用）。さらに、テレメトリの収集やブラウザ / アプリの自動更新がプレイ中にタイマーで動き、CPU キャッシュとディスク I/O を奪い合います。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.94",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Tick Windows extras, AI services, Telemetry, Browser AI models and Updaters in the Block row to keep them quiet while you play (Chrome and Edge still update via their About page).",
+      "ja": "「ブロック：」の行の「Windows の追加機能」「AI サービス」「テレメトリ」「ブラウザの AI モデル」「自動更新ツール」をオンにすると、プレイ中に動かなくなります（Chrome と Edge は「バージョン情報」のページから更新できます）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.95",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Hardware monitors",
+      "ja": "ハードウェアモニタ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.96",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Low avg / High spikes",
+      "ja": "平均は小／急増は大",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.97",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "HWiNFO64, HWMonitor, GPU-Z, AIDA64...",
+      "ja": "HWiNFO64、HWMonitor、GPU-Z、AIDA64 など",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.98",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~1-3% CPU churn + 10-30+ ms GPU/SMBus stalls each polling tick",
+      "ja": "CPU 約 1～3%、監視のたびに GPU / SMBus が 10～30 ms 以上停止",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.99",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "2+ monitors running together",
+      "ja": "2 つ以上のモニタを同時に使用",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.100",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Contend on the same sensor locks (heavier 1% / 0.1% low hitches)",
+      "ja": "同じセンサを取り合う（1% / 0.1% lows の乱れがさらに大きい）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.101",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Continuous GPU, CPU and motherboard SMBus/EC polling every 1-2 s uses the same NVIDIA power APIs as MSI Afterburner and locks hardware buses while games are rendering.",
+      "ja": "GPU、CPU、マザーボードの SMBus / EC を 1～2 秒ごとに監視し続けます。MSI Afterburner と同じ NVIDIA の電力 API を使い、ゲームの描画中にハードウェアのバスをロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.102",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Best used for diagnostics and closed before playing; if you keep HWiNFO open, right-click its GPU Power sensors > Disable Monitoring or raise the polling interval.",
+      "ja": "調査のときだけ使い、プレイ前に閉じるのがおすすめです。HWiNFO を開いたままにする場合は、GPU Power のセンサを右クリックして「Disable Monitoring」を選ぶか、監視の間隔を長くしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.103",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Background game launchers",
+      "ja": "バックグラウンドのゲームランチャ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.104",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Extra launchers open (Epic, EA, Riot...)",
+      "ja": "ほかのランチャも起動中（Epic、EA、Riot など）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.105",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~300-800 MB RAM each (Chromium/Electron) + CPU/GPU wake-ups",
+      "ja": "それぞれ RAM 約 300～800 MB（Chromium / Electron）、CPU / GPU の負荷",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.106",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Steam web views (steamwebhelper)",
+      "ja": "Steam の Web 表示（steamwebhelper）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.107",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~200-500 MB RAM + hardware-accelerated store/library pages",
+      "ja": "RAM 約 200～500 MB、ストア / ライブラリの GPU アクセラレーション",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.108",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Modern launchers embed full Chromium browsers that run animations, store feeds, video previews and update checks even when minimized to the system tray.",
+      "ja": "最近のランチャは Chromium ブラウザを内蔵していて、通知領域に最小化していても、アニメーション、ストアの表示、動画のプレビュー、更新の確認を続けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.109",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Use ZeroHook's Game launchers button to stop unused launchers starting with Windows, and turn on Steam web helper to disable GPU acceleration in Steam's Chromium views.",
+      "ja": "ZeroHook の「ゲームランチャ」ボタンで、使わないランチャが Windows と一緒に起動しないようにしてください。「Steam Web ヘルパ」をオンにすると、Steam の Chromium 表示の GPU アクセラレーションを無効にできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.110",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Cloud storage",
+      "ja": "クラウドストレージ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.111",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Low (spikes on sync)",
+      "ja": "小（同期時に急増）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.112",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Idle at sign-in (OneDrive, Dropbox...)",
+      "ja": "サインイン時の待機中（OneDrive、Dropbox など）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.113",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "~0% avg FPS + ~100-300 MB RAM",
+      "ja": "FPS は平均 約 0%、RAM 約 100～300 MB",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.114",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "While syncing or indexing files",
+      "ja": "ファイルの同期やインデックス作成中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.115",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Brief disk and CPU stutter spikes in 1% and 0.1% lows",
+      "ja": "ディスクと CPU の負荷で、1% / 0.1% lows が一時的に低下",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.116",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "Doesn't hook games, but syncing game saves, shader caches or screenshots in Documents or AppData mid-game triggers sudden disk I/O and CPU spikes.",
+      "ja": "ゲームにフックはしませんが、「ドキュメント」や AppData にあるセーブデータ、シェーダキャッシュ、スクリーンショットをプレイ中に同期すると、ディスク I/O と CPU の負荷が急に上がります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "cost.e.117",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-KeepCostInfoEntries",
+      "en": "If you don't need automatic sync right after sign-in, let ZeroHook stop auto-start and open your cloud app only when you want files synced.",
+      "ja": "サインイン直後の自動同期が不要なら、ZeroHook で自動起動を止め、同期したいときだけクラウドのアプリを開いてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "Looking for RGB apps...",
+      "ja": "RGB アプリを探しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "your RGB apps",
+      "ja": "RGB アプリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "Block Everything stopped $names from starting with Windows. RGB apps left running keep polling your hardware while you play, so this gives your 1% lows a boost, but after a restart your lighting is only what your devices hold on their own.`n`n",
+      "ja": "「すべてブロック」により、$names は Windows と一緒に起動しなくなりました。RGB アプリは動いている間ずっとハードウェアを監視するので、止めると 1% lows が向上します。ただし、再起動後のライティングは、各機器が自分で覚えているものだけになります。`n`n",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "RGB protector gets your lighting back: about a minute after you sign in, it starts your RGB apps, lets them set your lighting and closes them again.`n`n",
+      "ja": "RGB プロテクタを使うと、ライティングが元に戻ります。サインインの約 1 分後に RGB アプリを起動し、ライティングを設定させてから閉じます。`n`n",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "Set up RGB protector opens its window with your RGB apps ticked: turn it on at the top. Test now shows the result before you restart.",
+      "ja": "「RGB プロテクタを設定」を押すと、RGB アプリにチェックが付いた状態で設定画面が開きます。画面の上部でオンにしてください。「今すぐテスト」で、再起動の前に結果を確認できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "RGB protector - ZeroHook",
+      "ja": "RGB プロテクタ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "Using RGB lighting? Turn on RGB protector",
+      "ja": "RGB ライティングを使っていますか？ RGB プロテクタをオンにできます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "Set up RGB protector",
+      "ja": "RGB プロテクタを設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "rgbOffer.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "Not now",
+      "ja": "今はしない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-FirstBlockRestartPrompt",
+      "en": "Restart your PC - ZeroHook",
+      "ja": "PC の再起動 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-FirstBlockRestartPrompt",
+      "en": "Restart your PC to finish setup",
+      "ja": "PC を再起動して設定を完了してください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-FirstBlockRestartPrompt",
+      "en": "Save any open work before choosing Restart now.",
+      "ja": "「今すぐ再起動」を押す前に、作業中のデータを保存してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-FirstBlockRestartPrompt",
+      "en": "Restart now",
+      "ja": "今すぐ再起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-FirstBlockRestartPrompt",
+      "en": "Restart later",
+      "ja": "あとで再起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.c.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-FirstBlockRestartPrompt",
+      "en": "ZeroHook has blocked your overlays, background services, startup apps and settings, and turned Auto-Run on.`n`n",
+      "ja": "オーバーレイ、バックグラウンドのサービス、スタートアップ アプリ、設定をブロックし、自動実行をオンにしました。`n`n",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.c.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-FirstBlockRestartPrompt",
+      "en": "Restart Windows once so anything already running in memory clears out and all changes take effect. After restarting, you don't need to keep ZeroHook open.",
+      "ja": "Windows を一度再起動すると、すでにメモリ上で動いているものが消え、すべての変更が有効になります。再起動後は、ZeroHook を開いたままにする必要はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.c.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-FirstBlockRestartPrompt",
+      "en": "`n`nRGB protector is on and will apply your lighting automatically about a minute after sign-in, then close the RGB app again.",
+      "ja": "`n`nRGB プロテクタがオンなので、サインインの約 1 分後に自動でライティングを適用し、RGB アプリを閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.c.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-FirstBlockRestartPrompt",
+      "en": "Restart your PC",
+      "ja": "PC の再起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.c.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-FirstBlockRestartPrompt",
+      "en": "Could not start restart",
+      "ja": "再起動できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "restart.c.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-FirstBlockRestartPrompt",
+      "en": "Windows didn't start the restart automatically ($errCtx). Please restart from the Start menu when you're ready.",
+      "ja": "Windows の再起動を自動で始められませんでした（$errCtx）。都合のよいときに、スタートメニューから再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "keep.p.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-FirstBlockKeepChoice",
+      "en": "Looking at what Block Everything would block...",
+      "ja": "「すべてブロック」の対象を調べています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.plural.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "$folderCnt folder$(if ($folderCnt -ne 1) { 's' }), $fileCnt file$(if ($fileCnt -ne 1) { 's' })  |  $($state.ManagedPathCount) added by ZeroHook",
+      "ja": "フォルダ $folderCnt 件、ファイル $fileCnt 件  |  ZeroHook が追加：$($state.ManagedPathCount) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.plural.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-DefenderExclusionsTab",
+      "en": "$($state.Processes.Count) process$(if ($state.Processes.Count -ne 1) { 'es' } else { '' })",
+      "ja": "プロセス $($state.Processes.Count) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.running.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Set-RunningCardText",
+      "en": "Open now: $($appNames -join ', ') ($count process$(if ($count -ne 1) { 'es' })). Click for tips - ZeroHook never closes open apps on its own.",
+      "ja": "現在開いています：$($appNames -join ', ') （$count プロセス）。クリックするとヒントを表示します。ZeroHook が開いているアプリを自動で閉じることはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "main.running.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Set-RunningCardText",
+      "en": "`n`nWorth checking: $($warns -join '; ').",
+      "ja": "`n`n確認したいもの：$($warns -join '; ') 。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }

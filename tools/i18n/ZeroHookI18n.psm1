@@ -261,6 +261,8 @@ function Get-ZhBalancedEnd {
 # 訳文で保たなければならないトークン（プレースホルダ）を取り出す
 #   Tokens：$変数、$(...)、${...}、{0}、`n などのエスケープ、&#x...; など
 #   Named ：&amp; などの名前付き実体参照（警告のみ）
+# 英語の複数形の語尾だけを付けるトークン：$(if (...) { 's' })、$(if (...) { 'es' } else { '' }) など
+$Script:PluralRx = '(?i)^\$\(if \([^{}]*\) \{\s*[''"]e?s[''"]\s*\}(\s*else\s*\{\s*(''''|"")\s*\})?\)$'
 function Get-ZhPlaceholders {
     param([string]$s, [string]$Kind)
     $tokens = New-Object System.Collections.Generic.List[string]
@@ -430,7 +432,9 @@ function Invoke-ZhDictionary {
             foreach ($kind in $kinds) {
                 $pe = Get-ZhPlaceholders $en $kind
                 $pj = Get-ZhPlaceholders $ja $kind
-                if ((Get-ZhSortedJoin $pe.Tokens) -cne (Get-ZhSortedJoin $pj.Tokens)) {
+                # 英語の複数形の s / es を付けるだけのトークンは、日本語では使わない（GLOSSARY.md 2.3）
+                $need = [string[]]@($pe.Tokens | Where-Object { $_ -cnotmatch $Script:PluralRx })
+                if ((Get-ZhSortedJoin $need) -cne (Get-ZhSortedJoin $pj.Tokens)) {
                     $Issues.Add((New-ZhIssue 'error' 'placeholder' $id ("プレースホルダが違う。en: [" + ($pe.Tokens -join ', ') + "] / ja: [" + ($pj.Tokens -join ', ') + "]")))
                     $bad = $true
                 }
