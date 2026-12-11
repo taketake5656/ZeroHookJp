@@ -334,6 +334,11 @@ function Test-ZhEscaping {
             while ($i -lt $s.Length) {
                 $ch = $s[$i]
                 if ($ch -eq [char]'`') { $i += 2; continue }
+                # $(...) の中は引用符を使える。中身が原文と同じことはプレースホルダの検査で確かめる
+                if ($ch -eq [char]'$' -and $i + 1 -lt $s.Length -and $s[$i + 1] -eq [char]'(') {
+                    $e = Get-ZhBalancedEnd $s ($i + 1)
+                    if ($e -gt $i) { $i = $e + 1; continue }
+                }
                 if ($quotes -contains $ch) {
                     if ($i + 1 -lt $s.Length -and ($quotes -contains $s[$i + 1])) { $i += 2; continue }
                     $problems.Add('エスケープしていない " がある（`" と書く。“ ” も PowerShell では引用符になる）'); break
@@ -654,7 +659,7 @@ function Invoke-ZhTranslation {
     }
 
     # 辞書の形式
-    $keys = @{}
+    $keys = New-Object System.Collections.Hashtable ([StringComparer]::Ordinal)
     $idSeen = @{}
     $usable = New-Object System.Collections.Generic.List[object]
     foreach ($e in $entries) {

@@ -63,6 +63,14 @@
       "replace": "$BtnToggleLiveMonitor.Content = \"監視を停止\"",
       "count": 2,
       "reason": "同じ範囲に診断ログ用の \"Stop watching\" があり、辞書で訳すとログまで変わるため、ボタンの表示だけを変える"
+    },
+    {
+      "id": "picker.verb",
+      "file": "ZeroHook.ps1",
+      "find": "$when = if ($Verb -eq \"Block\") { \"unless\" } else { \"if\" }",
+      "replace": "$when = if ($Verb -eq \"Block\") { \"以外は\" } else { \"は\" }; $Verb = switch ($Verb) { \"Block\" { \"ブロックしてください\" } \"Restore\" { \"元に戻してください\" } default { \"残してください\" } }",
+      "count": 1,
+      "reason": "「Keep / Restore / Block these if / unless ...」を英語の部品から組み立てているため、日本語の語順に合う部品に変える（$Verb は判定が済んだ後に置き換える）"
     }
   ]
 }

@@ -5364,6 +5364,956 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "picker.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "Search by app or name...",
+      "ja": "アプリや名前で検索…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "Quick select:",
+      "ja": "まとめて選択：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "Check all",
+      "ja": "すべて選択",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "Check every item in the list (only the ones that match your search, if you searched)",
+      "ja": "リストのすべての項目にチェックを付けます（検索中は、検索に一致する項目だけ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "Uncheck all",
+      "ja": "すべて解除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "Uncheck every item in the list (only the ones that match your search, if you searched)",
+      "ja": "リストのすべての項目のチェックを外します（検索中は、検索に一致する項目だけ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "FPS cost",
+      "ja": "FPS への影響",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.x.09",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ItemPicker",
+      "en": "See how much keeping each overlay or background app typically costs in FPS, frame time and 1% lows",
+      "ja": "オーバーレイやバックグラウンドアプリを残すと、FPS、フレームタイム、1% lows に一般にどのくらい影響するかを表示します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "$checked $CheckedWord  |  $($entries.Count) still active",
+      "ja": "$checked $CheckedWord  |  有効な項目 $($entries.Count) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "$checked $CheckedWord  |  $blockedTotal currently blocked  |  $($entries.Count) total",
+      "ja": "$checked $CheckedWord  |  ブロック済み $blockedTotal 件  |  全 $($entries.Count) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "ALREADY EXCLUDED",
+      "ja": "除外済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "Already on your Exclusions List: Block actions and Auto-Run leave these alone. Uncheck one to have it blocked again.",
+      "ja": "すでに除外リストにある項目です。ブロックの操作や自動実行の対象になりません。チェックを外すと、またブロックされるようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "Was off",
+      "ja": "元からオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "Blocked",
+      "ja": "ブロック済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "Kept",
+      "ja": "残す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "ACTIVE",
+      "ja": "有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "Already off before ZeroHook first saw it, so ZeroHook didn't change it. Ticking it here switches it on.`n$($txt.Tip)",
+      "ja": "ZeroHook が最初に確認したときにはすでにオフだったので、ZeroHook は変更していません。ここでチェックを付けると、オンになります。`n$($txt.Tip)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "was off",
+      "ja": "was off 元からオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "blocked",
+      "ja": "blocked ブロック済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.c.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ItemPicker",
+      "en": "active",
+      "ja": "active 有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "your account",
+      "ja": "このアカウント",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "all users, 32-bit",
+      "ja": "全ユーザ、32 ビット",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "all users",
+      "ja": "全ユーザ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Network add-on DLL",
+      "ja": "ネットワーク機能の DLL",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Overlay DLL",
+      "ja": "オーバーレイの DLL",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "$dllWhat in $(Compress-PathMiddle (Hide-Username ([IO.Path]::GetDirectoryName(\"$($raw.FullName)\"))))",
+      "ja": "$dllWhat  -  $(Compress-PathMiddle (Hide-Username ([IO.Path]::GetDirectoryName(\"$($raw.FullName)\"))))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Vulkan layer",
+      "ja": "Vulkan レイヤ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Windows setting",
+      "ja": "Windows の設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Service ($($raw.Name))",
+      "ja": "サービス（$($raw.Name)）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Service",
+      "ja": "サービス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Starts with Windows, $(& $scopeOf \"$($raw.RunPath)\")",
+      "ja": "Windows と一緒に起動、$(& $scopeOf \"$($raw.RunPath)\")",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Startup folder, your account",
+      "ja": "スタートアップ フォルダ、このアカウント",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Startup folder, all users",
+      "ja": "スタートアップ フォルダ、全ユーザ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Scheduled task in \\$folder",
+      "ja": "タスク スケジューラのタスク  -  \\$folder",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.t.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PickerItemText",
+      "en": "Scheduled task",
+      "ja": "タスク スケジューラのタスク",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.k.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PolicyItemKindLabel",
+      "en": "Browser setting",
+      "ja": "ブラウザの設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.k.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PolicyItemKindLabel",
+      "en": "Steam setting",
+      "ja": "Steam の設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.k.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PolicyItemKindLabel",
+      "en": "Diagnostic log",
+      "ja": "診断ログ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.k.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PolicyItemKindLabel",
+      "en": "Network adapter",
+      "ja": "ネットワーク アダプタ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.k.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PolicyItemKindLabel",
+      "en": "Power plan",
+      "ja": "電源プラン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.k.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-PolicyItemKindLabel",
+      "en": "Windows setting",
+      "ja": "Windows の設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "RGB & peripherals",
+      "ja": "RGB と周辺機器",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "RGB, mouse and keyboard software (MSI, ASUS, Corsair, Razer, Logitech, SteelSeries, SignalRGB ...). $Verb these $when you need their lighting, macros or DPI settings.",
+      "ja": "RGB、マウス、キーボードのソフト（MSI、ASUS、Corsair、Razer、Logitech、SteelSeries、SignalRGB など）。ライティング、マクロ、DPI の設定が必要な場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Controller / gamepad",
+      "ja": "コントローラ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "DualSense and other controller software (does not include the Steam overlay; Steam Input uses Steam overlay). $Verb it $when you use adaptive triggers, haptics or remapping.",
+      "ja": "DualSense などのコントローラ用ソフト（Steam オーバーレイは含みません。Steam 入力は Steam オーバーレイを使います）。アダプティブトリガー、ハプティクス、ボタン割り当てを使う場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Steam overlay",
+      "ja": "Steam オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Steam's in-game overlay (Shift+Tab chat, screenshots, purchases). PlayStation, Switch and other non-Xbox controllers need it too in Steam games that only support Xbox controllers (Steam Input). $Verb it $when you use either.",
+      "ja": "Steam のゲーム内オーバーレイ（Shift+Tab のチャット、スクリーンショット、購入）。PlayStation や Switch など Xbox 以外のコントローラで、Xbox コントローラだけに対応した Steam のゲームを遊ぶとき（Steam 入力）にも必要です。どちらかを使う場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Discord overlay",
+      "ja": "Discord オーバーレイ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Discord's in-game overlay (voice chat display and notifications in game). $Verb it $when you use it.",
+      "ja": "Discord のゲーム内オーバーレイ（ボイスチャットの表示と通知）。使う場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Recording & streaming",
+      "ja": "録画と配信",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "OBS, Streamlabs and Medal game capture, NVIDIA and AMD recording and overlay hooks, and Xbox Game Bar recording (Game DVR). $Verb these $when you record or stream games.",
+      "ja": "OBS、Streamlabs、Medal のゲームキャプチャ、NVIDIA と AMD の録画とオーバーレイのフック、Xbox Game Bar の録画（Game DVR）。ゲームを録画、配信する場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "FPS counter",
+      "ja": "FPS 表示",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "RivaTuner (RTSS) and other on-screen FPS counters, often used with MSI Afterburner. $Verb these $when you want an FPS counter in games.",
+      "ja": "RivaTuner（RTSS）などの画面上の FPS 表示。MSI Afterburner と一緒によく使われます。ゲームで FPS を表示したい場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Cloud storage",
+      "ja": "クラウドストレージ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "OneDrive, Dropbox and Google Drive starting with Windows. $Verb these $when you want your files to sync right after sign-in.",
+      "ja": "OneDrive、Dropbox、Google ドライブを Windows と一緒に起動する設定。サインイン直後にファイルを同期したい場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "AI assistants",
+      "ja": "AI アシスタント",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "The Claude and ChatGPT background services, the Claude, Gemini and Microsoft Copilot apps at startup, Office Actions Server, and Windows AI Components Host (Recall, Click to Do). $Verb these $when you use their local agent features or Recall, or want Claude or Copilot to start with Windows.",
+      "ja": "Claude と ChatGPT のバックグラウンドサービス、Claude / Gemini / Microsoft Copilot の自動起動、Office Actions Server、Windows AI Components Host（リコール、クリックして実行）。ローカルのエージェント機能やリコールを使う場合や、Claude や Copilot を Windows と一緒に起動したい場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Background updaters",
+      "ja": "自動更新ツール",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Browser and driver updaters (Edge, Google, Firefox, AMD ...), apps your motherboard's BIOS installs at every start (WPBT) and companion apps Windows installs for devices you plug in. $Verb these $when you want apps to update or install in the background.",
+      "ja": "ブラウザやドライバの自動更新ツール（Edge、Google、Firefox、AMD など）、マザーボードの BIOS が起動のたびに入れるアプリ（WPBT）、接続したデバイス用に Windows が入れるアプリ。バックグラウンドで更新やインストールをしたい場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "Edge starting at sign-in (startup boost) and running after you close it (background mode). $Verb these $when you want Edge to open faster or its web apps and extensions to keep running. Edge's Secure DNS stays on automatic either way.",
+      "ja": "サインイン時の Edge の起動（スタートアップ ブースト）と、閉じた後の常駐（バックグラウンド モード）。Edge を速く開きたい場合や、Web アプリや拡張機能を動かし続けたい場合$when、$Verb。Edge のセキュア DNS は、どちらの場合も自動のままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.q.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-AppQuickSelectPresets",
+      "en": "AMD Software starting with Windows, AMD Noise Suppression and AMD's CPU metrics task. $Verb these $when you use Noise Suppression or a tuning profile that AMD Software applies at sign-in.",
+      "ja": "AMD Software の自動起動、AMD Noise Suppression、AMD の CPU 計測タスク。Noise Suppression や、AMD Software がサインイン時に適用する調整プロファイルを使う場合$when、$Verb。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Loading items...",
+      "ja": "項目を読み込んでいます…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Everything ZeroHook blocked",
+      "ja": "ZeroHook がブロックしたものすべて",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "DLL hooks, Vulkan, Game Bar",
+      "ja": "DLL フック、Vulkan、Game Bar",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Services, startup, tasks, settings",
+      "ja": "サービス、スタートアップ、タスク、設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Restore Selected - ZeroHook",
+      "ja": "選んで元に戻す - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Restore selected items",
+      "ja": "選んだ項目を元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Check the items you want to put back, then click Restore Selected. They go back to how they were before ZeroHook blocked them. 'Was off' marks an item that was already off before ZeroHook: the quick selects skip it, and ticking it yourself switches it on.",
+      "ja": "元に戻したい項目にチェックを付けて、「元に戻す」を押してください。ZeroHook がブロックする前の状態に戻ります。「元からオフ」は、ZeroHook を使う前からオフだった項目です。「まとめて選択」の対象にはならず、自分でチェックを付けるとオンになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Restore Selected",
+      "ja": "元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "selected to restore",
+      "ja": "件を元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Restoring...",
+      "ja": "元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.r.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Loading active items...",
+      "ja": "有効な項目を読み込んでいます…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Block Selected - ZeroHook",
+      "ja": "選んでブロック - ZeroHook",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Nothing left to block",
+      "ja": "ブロックできるものはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Everything ZeroHook can block is blocked already or on your Exclusions List. The items of an option you haven't ticked aren't listed here: tick the option to block them.",
+      "ja": "ZeroHook がブロックできるものは、すべてブロック済みか、除外リストにあります。オフになっている項目の対象は、ここには出ません。ブロックするには、その項目をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Everything still active",
+      "ja": "有効なものすべて",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "DLL hooks, Vulkan, Game Bar",
+      "ja": "DLL フック、Vulkan、Game Bar",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Services, startup, tasks, settings",
+      "ja": "サービス、スタートアップ、タスク、設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Block selected items",
+      "ja": "選んだ項目をブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Check the items you want to block, then click Block Selected. Only items that are still active are listed. Items on your Exclusions List aren't, and neither are the items of an option you haven't ticked: tick the option to block those. If you turn Auto-Run on afterwards, ZeroHook lets you choose whether to keep only your blocked items or block everything.",
+      "ja": "ブロックしたい項目にチェックを付けて、「ブロック」を押してください。まだ有効な項目だけを表示しています。除外リストにある項目と、オフになっている項目の対象は表示しません（ブロックするには、その項目をオンにしてください）。あとで自動実行をオンにすると、ブロックした項目だけを保つか、すべてブロックするかを選べます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Block Selected",
+      "ja": "ブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "selected to block",
+      "ja": "件をブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Blocking...",
+      "ja": "ブロックしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.b.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Loading Exclusions List...",
+      "ja": "除外リストを読み込んでいます…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Exclusions List - ZeroHook",
+      "ja": "除外リスト - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Exclusions list",
+      "ja": "除外リスト",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Checked items are never blocked. Saving puts back any newly checked item that ZeroHook blocked. Unchecked items are blocked again the next time you run a Block action.",
+      "ja": "チェックを付けた項目はブロックされません。保存すると、新しくチェックを付けた項目のうち ZeroHook がブロックしたものを元に戻します。チェックを外した項目は、次にブロックするときに、またブロックされます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Save Exclusions",
+      "ja": "除外リストを保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "excluded",
+      "ja": "件を除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Saving Exclusions List...",
+      "ja": "除外リストを保存しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Restoring newly excluded items...",
+      "ja": "新しく除外した項目を元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "picker.e.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
