@@ -127,6 +127,14 @@
       "replace": "{ '（実行中）' }",
       "count": 1,
       "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "wt.needsRestart",
+      "file": "ZeroHook.ps1",
+      "find": "[regex]::Match($shortNote, '(?i)needs restart')",
+      "replace": "[regex]::Match($shortNote, '(?i)needs restart|要再起動')",
+      "count": 1,
+      "reason": "ShortNote の「要再起動」を英語版と同じく黄色で強調するため"
     }
   ]
 }

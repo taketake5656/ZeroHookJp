@@ -12754,6 +12754,926 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "wt.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WindowsTweaksWindow",
+      "en": "Windows tweaks - ZeroHook",
+      "ja": "Windows の調整 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WindowsTweaksWindow",
+      "en": "Optional Windows tweaks",
+      "ja": "任意の Windows の調整",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WindowsTweaksWindow",
+      "en": "All off by default and 100% reversible. Read each description before turning a tweak on - none of these are required, and unticking or Restore Everything puts each item back the way it was before ZeroHook.",
+      "ja": "既定ではすべてオフで、完全に元に戻せます。オンにする前に、それぞれの説明を読んでください。どれも必須ではありません。チェックを外すか「すべて元に戻す」を使えば、それぞれの項目は ZeroHook を使う前の状態に戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WindowsTweaksWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WindowsTweaksWindow",
+      "en": "Save",
+      "ja": "保存",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-WindowsTweaksWindow",
+      "en": "Block Everything and Auto-Run follow your ticked tweaks. Exclusions List is respected.",
+      "ja": "「すべてブロック」と自動実行は、チェックした調整に従います。除外リストの項目は除きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Reading Windows tweaks...",
+      "ja": "Windows の調整を読み込んでいます…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Windows default",
+      "ja": "Windows の既定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Not present on ARM64",
+      "ja": "ARM64 にはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Windows 11 23H2+ only",
+      "ja": "Windows 11 23H2 以降のみ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Windows 11 only",
+      "ja": "Windows 11 のみ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Desktops only (saves battery)",
+      "ja": "デスクトップのみ（バッテリを節約するため）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "No supported PCI NIC properties found",
+      "ja": "対応する PCI の NIC の設定が見つかりません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Not present on this PC",
+      "ja": "この PC にはありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "On your Exclusions List",
+      "ja": "除外リストにあります",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Applied",
+      "ja": "適用済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Off (Hibernate off)",
+      "ja": "オフ（休止状態がオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Partially applied",
+      "ja": "一部だけ適用",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Currently tracked by FTH on this PC ($(@($fthInfo.Entries).Count)): $names",
+      "ja": "この PC で FTH が現在記録しているアプリ ($(@($fthInfo.Entries).Count))：$names",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Detected on this PC: ",
+      "ja": "この PC で見つかったもの：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Off",
+      "ja": "オフ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Minimum savings",
+      "ja": "省電力（最小）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Moderate savings",
+      "ja": "省電力（中）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Maximum savings",
+      "ja": "省電力（最大）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Value $($o.CurValue)",
+      "ja": "値 $($o.CurValue)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "USB 3 LPM: $lpmLbl",
+      "ja": "USB 3 LPM：$lpmLbl",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Off (Disabled)",
+      "ja": "オフ（無効）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "On (Enabled)",
+      "ja": "オン（有効）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Selective Suspend: $susLbl",
+      "ja": "セレクティブ サスペンド：$susLbl",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Current AC: $($parts -join '  |  ')",
+      "ja": "現在の設定（電源接続時）：$($parts -join '  |  ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Moderate power savings",
+      "ja": "省電力（中）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Maximum power savings",
+      "ja": "省電力（最大）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Value $($pObj.CurValue)",
+      "ja": "値 $($pObj.CurValue)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Current AC setting: $curLabel",
+      "ja": "現在の設定（電源接続時）：$curLabel",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Active plan: $($pObj.SchemeName)  |  $curText",
+      "ja": "使用中の電源プラン：$($pObj.SchemeName)  |  $curText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Current state: Off (Hibernation is disabled on this PC)",
+      "ja": "現在の状態：オフ（この PC では休止状態が無効です）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Current state: On (Shut down hibernates kernel/drivers; Hibernate available)",
+      "ja": "現在の状態：オン（シャットダウン時にカーネルとドライバを休止状態にします。休止状態も使えます）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Current state: Off (clean cold boots; Hibernate still available)",
+      "ja": "現在の状態：オフ（毎回クリーンに起動します。休止状態は使えます）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "this change",
+      "ja": "この変更",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "these changes",
+      "ja": "これらの変更",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Restart Windows after saving for $changeWord to take full effect: $($pending -join ', ').",
+      "ja": "保存した後、$changeWord を完全に反映するには Windows を再起動してください：$($pending -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Applying Windows tweaks...",
+      "ja": "Windows の調整を適用しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Restoring",
+      "ja": "元に戻しています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Applying",
+      "ja": "適用しています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "$verb $name...",
+      "ja": "$verb：$name…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Refreshing dashboard...",
+      "ja": "ダッシュボードを更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Windows tweaks",
+      "ja": "Windows の調整",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Restart your PC",
+      "ja": "PC を再起動してください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Your Windows tweaks were saved. Restart Windows for $changeWord to take full effect:`n`n$listText",
+      "ja": "Windows の調整を保存しました。$changeWord を完全に反映するには、Windows を再起動してください：`n`n$listText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.01",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Fault Tolerant Heap (FTH) off",
+      "ja": "Fault Tolerant Heap（FTH）をオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.02",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "x64 Windows only, needs restart",
+      "ja": "x64 版 Windows のみ、要再起動",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.03",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Stops Windows adding games to Fault Tolerant Heap after repeated crashes. FTH adds heavy memory checks that can cut FPS and cause stutters until cleared. Turning this on clears any existing FTH entries right away and prevents new ones after a restart. Safe for gaming; older crash-prone apps lose that automatic workaround.",
+      "ja": "クラッシュが続いたゲームを、Windows が Fault Tolerant Heap の対象に加えないようにします。FTH は重いメモリチェックを加えるため、記録が消えるまで FPS が下がったり、カクついたりすることがあります。オンにすると、今ある FTH の記録をすぐに消し、再起動後は新しい記録を作らせません。ゲームには安全です。クラッシュしやすい古いアプリは、この自動の回避策を使えなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.04",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Sleep Study and Power Efficiency Diagnostics off",
+      "ja": "スリープ スタディと電力効率の診断をオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.05",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Best for desktops",
+      "ja": "デスクトップ向け",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.06",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns off Windows' Modern Standby Sleep Study and power diagnostic trace logs plus the Power Efficiency Diagnostics scheduled task. Safe on desktops; leave this off on a laptop or handheld if you use powercfg /sleepstudy to check battery drain.",
+      "ja": "Windows のモダンスタンバイのスリープ スタディ、電源の診断トレースのログ、電力効率の診断のスケジュールされたタスクをオフにします。デスクトップでは安全です。ノート PC や携帯型ゲーム機で、powercfg /sleepstudy を使ってバッテリの減り方を調べるなら、オフのままにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.08",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Needs restart",
+      "ja": "要再起動",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.09",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Lowers the CPU share Windows' Multimedia Class Scheduler reserves for background tasks from 20% to 10% (the lowest value Windows allows), letting games and audio use up to 90% under heavy CPU load. Modest effect; takes effect after a restart.",
+      "ja": "Windows のマルチメディア クラス スケジューラ（MMCSS）がバックグラウンドのタスク用に確保する CPU の割合を、20% から 10%（Windows で設定できる最小値）に下げます。CPU の負荷が高いときに、ゲームと音声が最大 90% まで使えるようになります。効果は控えめです。再起動後に反映されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.10",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Windows Dynamic Lighting off",
+      "ja": "Windows の動的ライティングをオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.11",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Windows 11 23H2+",
+      "ja": "Windows 11 23H2 以降",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.12",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns off Windows 11's built-in RGB lighting controller (Settings > Personalization > Dynamic Lighting). Useful if it conflicts with your RGB app or hardware-saved lighting. Leave this off if you use Windows Dynamic Lighting to control your RGB instead of vendor apps.",
+      "ja": "Windows 11 に組み込まれた RGB ライティングの制御（「設定」→「個人用設定」→「動的ライティング」）をオフにします。RGB アプリや、ハードウェアに保存した光り方とぶつかる場合に役立ちます。メーカーのアプリではなく Windows の動的ライティングで RGB を制御しているなら、オフのままにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.13",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Network adapter (NIC) power-saving off",
+      "ja": "ネットワーク アダプタ（NIC）の省電力をオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.14",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns off Ethernet power-saving features exposed by your PCI network driver (such as Energy-Efficient Ethernet, Green Ethernet, DMA Coalescing and System Idle Power Saver). Can reduce network latency spikes and periodic micro-stutters in online games. Adds slight idle power draw on laptops. Takes effect after a restart; your exact original adapter values are saved for Restore.",
+      "ja": "PCI のネットワーク ドライバが提供する有線 LAN の省電力機能（Energy-Efficient Ethernet、Green Ethernet、DMA Coalescing、System Idle Power Saver など）をオフにします。オンラインゲームでの、ネットワークの遅延の急増や、定期的な小さなカクつきを減らせることがあります。ノート PC では、待機中の消費電力が少し増えます。再起動後に反映されます。アダプタの元の値はそのまま保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.15",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "USB power-saving off: Selective Suspend & USB 3 LPM (AC power)",
+      "ja": "USB の省電力をオフ：セレクティブ サスペンドと USB 3 LPM（電源接続時）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.16",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Desktops only, no restart needed",
+      "ja": "デスクトップのみ、再起動不要",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.17",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns off Windows' USB Selective Suspend and USB 3 Link Power Management (U1/U2 link sleep) on AC power in your active power plan so Windows stops putting USB hubs, mice, keyboards, headsets and USB DACs to sleep between inputs. Desktops only (disabled on laptops and handhelds to save battery). Takes effect immediately; your exact original power-plan values are saved for Restore.",
+      "ja": "使用中の電源プランで、電源接続時の USB のセレクティブ サスペンドと USB 3 のリンク電源管理（U1/U2 のリンクのスリープ）をオフにします。これで Windows は、入力の合間に USB ハブ、マウス、キーボード、ヘッドセット、USB DAC をスリープさせなくなります。デスクトップのみです（ノート PC と携帯型ゲーム機では、バッテリを節約するため使えません）。すぐに反映されます。電源プランの元の値はそのまま保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.18",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "PCIe Link State Power Management off (AC power)",
+      "ja": "PCIe のリンク状態の電源管理（ASPM）をオフ（電源接続時）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.19",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns off PCI Express Active State Power Management (ASPM) on AC power in your active power plan so GPUs and NVMe drives don't enter low-power PCIe link states and wake with latency spikes. Desktops only (disabled on laptops and handhelds to save battery). Takes effect immediately; your exact original power-plan value is saved for Restore.",
+      "ja": "使用中の電源プランで、電源接続時の PCI Express のアクティブ状態電源管理（ASPM）をオフにします。これで GPU や NVMe ドライブが PCIe の低電力のリンク状態に入らず、復帰時の遅延の急増が起きなくなります。デスクトップのみです（ノート PC と携帯型ゲーム機では、バッテリを節約するため使えません）。すぐに反映されます。電源プランの元の値はそのまま保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.20",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Windows Fast Startup off",
+      "ja": "Windows の高速スタートアップをオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.21",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "No restart needed; keeps Hibernate",
+      "ja": "再起動不要、休止状態は残る",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.22",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns off Windows Fast Startup (HiberbootEnabled = 0) while leaving normal Hibernate intact. With Fast Startup on, Shut down hibernates the kernel and drivers instead of doing a clean cold boot, which can carry stale GPU/NVMe driver states, multi-day uptime and stuck Windows Updates across shutdowns. Cold boot takes ~2-4 seconds longer on an NVMe SSD. Takes effect on your next Shut down; your original value is saved for Restore.",
+      "ja": "通常の休止状態はそのままにして、Windows の高速スタートアップ（HiberbootEnabled = 0）をオフにします。高速スタートアップがオンだと、シャットダウン時にクリーンな起動をせず、カーネルとドライバを休止状態にします。そのため、GPU や NVMe のドライバの古い状態、何日も続く稼働時間、止まったままの Windows Update が、シャットダウンをまたいで残ることがあります。NVMe SSD では、起動が 2～4 秒ほど長くなります。次のシャットダウンから反映されます。元の値は保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.23",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "File Explorer background preloading off",
+      "ja": "エクスプローラーのバックグラウンドでの事前読み込みをオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.24",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Windows 11; sign-out or restart Explorer",
+      "ja": "Windows 11、サインアウトかエクスプローラーの再起動で反映",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.25",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns off Windows 11's File Explorer background preloading (Folder Options > View > 'Enable window preloading for faster launch times', ShouldPrelaunchFileExplorer = 0). Stops Windows pre-launching a hidden File Explorer window in the background, saving ~35-70 MB of RAM at the cost of a slightly slower first File Explorer open (~100-200 ms). Works on Home, Pro and Enterprise without locking Folder Options. Takes effect after signing out or restarting Explorer; your original value is saved for Restore.",
+      "ja": "Windows 11 のエクスプローラーのバックグラウンドでの事前読み込み（「フォルダ オプション」→「表示」→「起動時間を短縮するためにウィンドウの事前読み込みを有効にする」、ShouldPrelaunchFileExplorer = 0）をオフにします。Windows が隠れたエクスプローラーのウィンドウを裏で先に起動しなくなり、メモリを約 35～70 MB 節約できます。その代わり、最初にエクスプローラーを開くときが少し（約 100～200 ミリ秒）遅くなります。Home、Pro、Enterprise で使え、フォルダ オプションをロックしません。サインアウトするかエクスプローラーを再起動すると反映されます。元の値は保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.26",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Win32 Long Paths enabled",
+      "ja": "Win32 の長いパスを有効化",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.27",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Needs restart; helps modded games",
+      "ja": "要再起動、MOD を入れたゲームに役立つ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.28",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Removes Windows' legacy 260-character file path limit for long-path-aware apps (LongPathsEnabled = 1, same as Windows' 'Enable Win32 long paths' setting). Prevents path-too-long errors with deeply nested modded games (Vortex, MO2, Wabbajack, Steam Workshop), Git repos and 7-Zip archives. Safe for older apps (Windows only lifts the limit for apps that opt in via their manifest, so legacy apps and some File Explorer dialogs still use 260 characters). Needs a restart; your original value is saved for Restore.",
+      "ja": "長いパスに対応したアプリについて、Windows の古いファイルパスの 260 文字の制限を外します（LongPathsEnabled = 1。Windows の「Win32 の長いパスを有効にする」と同じ設定です）。MOD を深い階層に入れたゲーム（Vortex、MO2、Wabbajack、Steam ワークショップ）、Git のリポジトリ、7-Zip のアーカイブで、パスが長すぎるエラーを防ぎます。古いアプリにも安全です（Windows はマニフェストで対応を宣言したアプリにだけ制限を外すので、古いアプリやエクスプローラーの一部のダイアログは 260 文字のままです）。再起動が必要です。元の値は保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.29",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Taskbar 'End task' button",
+      "ja": "タスク バーの「タスクを終了する」ボタン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.30",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Windows 11 23H2+; sign-out or restart Explorer",
+      "ja": "Windows 11 23H2 以降、サインアウトかエクスプローラーの再起動で反映",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.31",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Turns on Windows 11's built-in End task option in the taskbar right-click menu (Settings > System > For developers / Advanced > End task, TaskbarEndTask = 1) so you can force-close a frozen game straight from the taskbar without opening Task Manager. Does not turn on Windows Developer Mode. Note: it cannot force-close apps running as Administrator from a standard taskbar. Takes effect after signing out or restarting Explorer; your original value is saved for Restore.",
+      "ja": "Windows 11 に組み込まれた、タスク バーの右クリックメニューの「タスクを終了する」をオンにします（「設定」→「システム」→「開発者向け」/「詳細設定」→「タスクを終了する」、TaskbarEndTask = 1）。タスク マネージャーを開かなくても、固まったゲームをタスク バーから強制終了できます。Windows の開発者モードはオンにしません。注：通常のタスク バーからは、管理者として実行中のアプリは強制終了できません。サインアウトするかエクスプローラーを再起動すると反映されます。元の値は保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.32",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Startup app delay off (Explorer Serialize)",
+      "ja": "スタートアップ アプリの遅延をオフ（Explorer Serialize）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.33",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Best on SSDs; sign-in speed only, no FPS effect",
+      "ja": "SSD 向け、サインインが速くなるだけで FPS には影響なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.34",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Removes Windows Explorer's post-sign-in startup throttle (WaitForIdleState = 0 and StartupDelayInMSec = 0 under HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize). By default, Windows waits for CPU and disk idle (or a 10 s fallback) before launching user startup apps; setting both to 0 starts kept apps (like Steam, Discord or GPU tools) right after the desktop appears and helps them finish before ZeroHook's 60 s Auto-Run pass. Sign-in convenience only (no in-game FPS effect). Best on SSDs and modern CPUs: leave off on HDDs or slower PCs where launching everything at once can briefly lag the desktop. Undocumented Explorer setting; takes effect after sign-out or restart, and Restore removes both values.",
+      "ja": "サインイン後に Windows のエクスプローラーがスタートアップを遅らせる仕組みを外します（HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize の WaitForIdleState = 0 と StartupDelayInMSec = 0）。既定では、Windows は CPU とディスクが空くまで（または最大 10 秒）待ってから、ユーザのスタートアップ アプリを起動します。両方を 0 にすると、残したアプリ（Steam、Discord、GPU ツールなど）がデスクトップの表示直後に起動し、ZeroHook の自動実行（60 秒後）の前に起動を終えやすくなります。サインインが楽になるだけです（ゲーム中の FPS には影響しません）。SSD と最近の CPU 向けです。HDD や遅い PC では、一度に全部起動するとデスクトップが一時的に重くなることがあるので、オフのままにしてください。非公開のエクスプローラーの設定です。サインアウトか再起動で反映され、「元に戻す」で両方の値を削除します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.35",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Snipping Tool background running off",
+      "ja": "Snipping Tool のバックグラウンド動作をオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.36",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Windows 11; keeps Win+Shift+S working",
+      "ja": "Windows 11、Win+Shift+S は使える",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.37",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Adds Snipping Tool (Microsoft.ScreenSketch_8wekyb3d8bbwe) to Windows' AppPrivacy background-deny policy (matching Settings > Background app permissions: Never) to block its background tasks and automatic pre-launch. Win+Shift+S, Print Screen, clipboard copy and screenshot notifications keep working normally and closing the editor exits cleanly; note that Windows 11's quick Win+Shift+S / Print Screen capture can still leave hidden SnippingTool.exe copies running when the editor isn't opened and closed. Windows 11 only; unticking or Restore removes only this entry and hands control back to Windows Settings.",
+      "ja": "Snipping Tool（Microsoft.ScreenSketch_8wekyb3d8bbwe）を、Windows の AppPrivacy のバックグラウンド拒否のポリシーに追加し（「設定」→「バックグラウンド アプリのアクセス許可」の「常にオフ」と同じ）、バックグラウンドのタスクと自動の事前起動をブロックします。Win+Shift+S、Print Screen、クリップボードへのコピー、スクリーンショットの通知は普段どおり使え、エディタを閉じればきちんと終了します。ただし、Windows 11 の Win+Shift+S / Print Screen の簡易キャプチャでは、エディタを開いて閉じないと、隠れた SnippingTool.exe が残ることがあります。Windows 11 のみです。チェックを外すか「元に戻す」を使うと、この設定だけを削除し、制御を Windows の設定に戻します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.38",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Communications audio ducking off (Do nothing)",
+      "ja": "通話時の音量の自動調整をオフ（何もしない）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.39",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Stops Windows lowering game volume on voice chat",
+      "ja": "ボイスチャット中にゲームの音量を下げない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.40",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Sets Windows' Sound > Communications setting to 'Do nothing' (UserDuckingPreference = 3 under HKCU\\Software\\Microsoft\\Multimedia\\Audio). By default, Windows lowers game and media volume by 80% whenever it detects voice communications activity (such as Discord, Teams or mic calls). Quality-of-life tweak (no FPS effect); already-open voice apps may need a restart or sign-out to pick it up. Your original value is saved for Restore.",
+      "ja": "Windows の「サウンド」→「通信」の設定を「何もしない」にします（HKCU\\Software\\Microsoft\\Multimedia\\Audio の UserDuckingPreference = 3）。既定では、Windows は通話（Discord、Teams、マイクでの通話など）を検出するたびに、ゲームやメディアの音量を 80% 下げます。使い勝手のための調整です（FPS には影響しません）。すでに開いているボイスチャットのアプリは、再起動かサインアウトしないと反映されないことがあります。元の値は保存し、「元に戻す」で戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.41",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "SysMain (SuperFetch) service off",
+      "ja": "SysMain（SuperFetch）サービスをオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.42",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "SSDs only; mostly 8-16 GB RAM",
+      "ja": "SSD のみ、主にメモリ 8～16 GB",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof.43",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Disables Windows' SysMain (SuperFetch) service and its two maintenance tasks (ResPriStaticDbSync, WsSwapAssessmentTask), which pre-load frequently used apps into unused RAM and run working-set assessments in the background. SSDs only: leave this off if Windows or your games are on an HDD, where turning it off makes the PC noticeably slower. Mostly worth trying on 8-16 GB RAM SSD systems if you see background disk spikes in games; on 32 GB+ NVMe PCs it rarely changes FPS or stutters and can slightly slow down opening desktop apps.",
+      "ja": "Windows の SysMain（SuperFetch）サービスと、2 つのメンテナンスのタスク（ResPriStaticDbSync、WsSwapAssessmentTask）を無効にします。これらは、よく使うアプリを空いているメモリに先読みし、バックグラウンドでワーキングセットを評価します。SSD のみです。Windows やゲームが HDD にあるなら、オフにすると PC が目に見えて遅くなるので、オフのままにしてください。メモリ 8～16 GB の SSD の PC で、ゲーム中にバックグラウンドのディスクの負荷が急に上がる場合に、主に試す価値があります。メモリ 32 GB 以上の NVMe の PC では、FPS やカクつきはほとんど変わらず、デスクトップ アプリが少し開きにくくなることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "wt.prof2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "MMCSS background CPU reserve (20% -> 10%)",
+      "ja": "MMCSS のバックグラウンド用の CPU 確保（20% → 10%）",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
