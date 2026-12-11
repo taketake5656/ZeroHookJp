@@ -167,6 +167,14 @@
       "replace": "\"この PC では $($noAdminApps -join ', ') が該当します。\"",
       "count": 1,
       "reason": "文の中に埋め込まれたコードの文字列は辞書で訳せないため"
+    },
+    {
+      "id": "drs.foreignBody",
+      "file": "ZeroHook.ps1",
+      "find": "-Text \"$(if ($one) { 'This exclusion was' } else { 'These exclusions were' }) added by you or another program, not through ZeroHook:`n`n$($preview -join \"`n\")`n`nRemove $(if ($one) { 'it' } else { 'them' }) anyway?\"",
+      "replace": "-Text \"次の除外は、ZeroHook ではなく、あなたか別のプログラムが追加したものです：`n`n$($preview -join \"`n\")`n`nそれでも削除しますか？\"",
+      "count": 1,
+      "reason": "単数・複数で文を切り替えるコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
     }
   ]
 }

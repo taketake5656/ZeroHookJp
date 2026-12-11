@@ -9140,7 +9140,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Show-AboutInfoWindow",
       "en": "Exclude a whole game library, one game's folder, or a game's executables (.exe). Exclude Game Executables... lists every game with its most likely .exe for you to tick. + Pick Running Game... lists the detected games that are running; + Add Folder... and + Add Executable (.exe)... cover any other game.",
-      "ja": "ゲームのライブラリ全体、ゲームごとのフォルダ、実行ファイル (.exe) を除外できます。Exclude Game Executables... は、すべてのゲームと最も可能性の高い .exe の一覧から選べます。「+ 実行中のゲームを選ぶ…」は、実行中のゲームの一覧を表示します。それ以外のゲームには、「+ フォルダを追加…」と「+ 実行ファイル (.exe) を追加…」を使ってください。",
+      "ja": "ゲームのライブラリ全体、ゲームごとのフォルダ、実行ファイル (.exe) を除外できます。「ゲームの実行ファイルを除外…」は、すべてのゲームと最も可能性の高い .exe の一覧から選べます。「+ 実行中のゲームを選ぶ…」は、実行中のゲームの一覧を表示します。それ以外のゲームには、「+ フォルダを追加…」と「+ 実行ファイル (.exe) を追加…」を使ってください。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -9150,7 +9150,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Show-AboutInfoWindow",
       "en": "'Excluding a folder also excludes its game executables' does both at once and is on by default: + Exclude Folder on a library, Exclude All Libraries and + Folder on a game also exclude every .exe of each detected game in that folder, the files the game's Executables window lists, and removing such a folder's exclusion also removes the .exe exclusions ZeroHook added for the games in it. Untick it to exclude only folders.",
-      "ja": "「フォルダを除外するときに実行ファイルも除外する」設定は、既定でオンです。オンの場合、ライブラリの + Exclude Folder、Exclude All Libraries、ゲームの + Folder を使うと、そのフォルダにある検出済みのゲームの .exe もすべて除外します（Executables の画面に出るファイル）。フォルダの除外を削除すると、ZeroHook が追加した .exe の除外も削除されます。フォルダだけを除外したい場合は、オフにしてください。",
+      "ja": "「フォルダを除外するときに実行ファイルも除外する」設定は、既定でオンです。オンの場合、ライブラリの + Exclude Folder、Exclude All Libraries、ゲームの + Folder を使うと、そのフォルダにある検出済みのゲームの .exe もすべて除外します（「実行ファイル」の画面に出るファイル）。フォルダの除外を削除すると、ZeroHook が追加した .exe の除外も削除されます。フォルダだけを除外したい場合は、オフにしてください。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -15561,6 +15561,1256 @@
       "scope": "top",
       "en": "Block NZXT CAM",
       "ja": "NZXT CAM をブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "Game Executables - Defender Exclusions",
+      "ja": "ゲームの実行ファイル - Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "Tick the game's executables (.exe) to exclude them: Defender then doesn't scan the files the game opens while it runs. Untick one to remove its exclusion.",
+      "ja": "除外するゲームの実行ファイル (.exe) にチェックを付けてください。除外すると、ゲームの実行中に、ゲームが開くファイルを Defender がスキャンしなくなります。チェックを外すと、その除外を削除します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "This game's folder is already excluded, so an executable exclusion only adds the files the game opens outside it, such as shader caches and saved games.",
+      "ja": "このゲームのフォルダはすでに除外されています。そのため、実行ファイルを除外して増えるのは、ゲームがフォルダの外で開くファイル（シェーダキャッシュやセーブデータなど）だけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "Also exclude the ticked .exe files themselves (not needed when the game's folder is excluded)",
+      "ja": "チェックした .exe ファイル自体も除外する（ゲームのフォルダを除外している場合は不要）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "Browse .exe...",
+      "ja": ".exe を参照…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "Choose an .exe file in this game's folder yourself",
+      "ja": "このゲームのフォルダにある .exe ファイルを、自分で選びます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-GameExecutablesWindow",
+      "en": "Apply",
+      "ja": "適用",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "This game's folder no longer exists: $GamePath",
+      "ja": "このゲームのフォルダはもうありません：$GamePath",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Windows Defender Unavailable",
+      "ja": "Windows Defender を使用できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Windows Defender can't be reached",
+      "ja": "Windows Defender に接続できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "$GameName - Executables",
+      "ja": "$GameName - 実行ファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "No game executables (.exe) were found in this folder. Click Browse .exe... below to choose one yourself.",
+      "ja": "このフォルダには、ゲームの実行ファイル (.exe) が見つかりませんでした。下の「.exe を参照…」を押して、自分で選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "PROCESS EXCLUDED",
+      "ja": "プロセスを除外済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "FILE EXCLUDED",
+      "ja": "ファイルを除外済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "FOLDER EXCLUDED",
+      "ja": "フォルダを除外済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Choose executable for $GameName",
+      "ja": "$GameName の実行ファイルを選ぶ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Game executables (*.exe)|*.exe",
+      "ja": "ゲームの実行ファイル (*.exe)|*.exe",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Some executables could not be excluded: ",
+      "ja": "除外できなかった実行ファイルがあります：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Excluded $added executable$(if ($added -ne 1) { 's' }) for $GameName.",
+      "ja": "$GameName の実行ファイルを $added 件除外しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Not everything worked for ${GameName}: ",
+      "ja": "${GameName} で、うまくいかなかったものがあります：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "$added added",
+      "ja": "$added 件追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "$removed removed",
+      "ja": "$removed 件削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Updated Defender executable exclusions for ${GameName}: $($parts -join ', ').",
+      "ja": "${GameName} の Defender の実行ファイルの除外を更新しました：$($parts -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dge.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameExecutablesWindow",
+      "en": "Nothing changed for $GameName.",
+      "ja": "$GameName は何も変わりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Exclude Game Executables - Defender Exclusions",
+      "ja": "ゲームの実行ファイルを除外 - Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Exclude game executables",
+      "ja": "ゲームの実行ファイルを除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Tick the games whose executable (.exe) you want excluded. Windows Defender then doesn't scan the files that game opens while it runs, also outside its folder, such as shader caches and saved games.",
+      "ja": "実行ファイル (.exe) を除外したいゲームにチェックを付けてください。除外すると、そのゲームの実行中に、ゲームが開くファイルを、フォルダの外のもの（シェーダキャッシュやセーブデータなど）も含めて Windows Defender がスキャンしなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Each game is listed with its most likely executable. For a different one, use that game's Executables button. Defender no longer checks what an excluded game opens, so for security only tick games you trust and play now.",
+      "ja": "各ゲームには、最も可能性の高い実行ファイルを表示しています。別のファイルにしたいときは、そのゲームの「実行ファイル」ボタンを使ってください。除外したゲームが開くファイルは Defender が確認しなくなるので、安全のため、信頼できて今遊んでいるゲームだけにチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Quick select:",
+      "ja": "まとめて選択：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Also exclude the ticked .exe files themselves (not needed when the game's folder is excluded)",
+      "ja": "チェックした .exe ファイル自体も除外する（ゲームのフォルダを除外している場合は不要）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Exclude ticked",
+      "ja": "チェックしたものを除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.x.09",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderGameExecutablesPicker",
+      "en": "Untick all",
+      "ja": "すべてのチェックを外す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Windows Defender Unavailable",
+      "ja": "Windows Defender を使用できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Windows Defender can't be reached",
+      "ja": "Windows Defender に接続できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "No games are listed. Click Rescan Games, or clear the search box and the store filter.",
+      "ja": "一覧にゲームがありません。「ゲームを再スキャン」を押すか、検索欄とストアの絞り込みを解除してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Looking for game executables",
+      "ja": "ゲームの実行ファイルを探しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Exclude ticked ($ticked)",
+      "ja": "チェックしたものを除外 ($ticked)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Exclude ticked",
+      "ja": "チェックしたものを除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "$ticked of $($rows.Count) ticked",
+      "ja": "$($rows.Count) 件中 $ticked 件にチェック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "NOT EXCLUDED YET",
+      "ja": "未除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "EXECUTABLE ALREADY EXCLUDED",
+      "ja": "実行ファイルは除外済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "NO EXECUTABLE FOUND",
+      "ja": "実行ファイルが見つからない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "EXE EXCLUDED",
+      "ja": "EXE を除外済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "FOLDER EXCLUDED",
+      "ja": "フォルダを除外済",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "   +$($entry.More) more .exe in this game",
+      "ja": "   ほかに .exe が $($entry.More) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "No game .exe was found in $(Get-UserNameDisplayText $entry.GamePath). Use this game's Executables button and Browse .exe... to choose one.",
+      "ja": "$(Get-UserNameDisplayText $entry.GamePath) には、ゲームの .exe が見つかりませんでした。このゲームの「実行ファイル」ボタンから「.exe を参照…」で選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "All games ($($rows.Count))",
+      "ja": "すべてのゲーム ($($rows.Count))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Tick every game whose executable isn't excluded yet",
+      "ja": "実行ファイルをまだ除外していないゲームに、すべてチェックを付けます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Excluding game executables",
+      "ja": "ゲームの実行ファイルを除外しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Excluded $added of $($picked.Count) game executables. Not excluded: $($errs -join '; ')",
+      "ja": "$($picked.Count) 件中 $added 件のゲームの実行ファイルを除外しました。除外できなかったもの：$($errs -join '; ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderGameExecutablesPicker",
+      "en": "Excluded $added game executable$(if ($added -ne 1) { 's' }) in Windows Defender.",
+      "ja": "Windows Defender で、ゲームの実行ファイルを $added 件除外しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderProcessExclusionWindow",
+      "en": "Exclude Running Game in Defender - ZeroHook",
+      "ja": "実行中のゲームを Defender で除外 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderProcessExclusionWindow",
+      "en": "Choose what to exclude in Windows Defender for this game:",
+      "ja": "このゲームについて、Windows Defender で除外するものを選んでください：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderProcessExclusionWindow",
+      "en": "Also exclude the .exe file itself (only needed when the game's folder isn't excluded)",
+      "ja": "この .exe ファイル自体も除外する（ゲームのフォルダを除外していない場合だけ必要）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderProcessExclusionWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderProcessExclusionWindow",
+      "en": "Add Exclusions",
+      "ja": "除外を追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Defender Exclusions",
+      "ja": "Defender の除外",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Windows didn't say where this game's .exe is",
+      "ja": "Windows がこのゲームの .exe の場所を返しませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Windows didn't give the location of '$ProcessName'. This can happen with games protected by anti-cheat.`n`nFind the game in the list on the Defender Exclusions tab, or use + Add Folder... there.",
+      "ja": "Windows は「$ProcessName」の場所を返しませんでした。アンチチートで保護されたゲームでは、このようになることがあります。`n`n「Defender の除外」タブの一覧でゲームを探すか、そこで「+ フォルダを追加…」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Windows Defender Unavailable",
+      "ja": "Windows Defender を使用できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Windows Defender can't be reached",
+      "ja": "Windows Defender に接続できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Cannot Exclude",
+      "ja": "除外できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "This can't be excluded",
+      "ja": "これは除外できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Defender Exclusions - $ProcessName",
+      "ja": "Defender の除外 - $ProcessName",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "$ProcessName isn't one of your detected games. Only exclude it if it is a game. For another program, such as a browser, an exclusion means Defender stops checking the files it opens and saves.",
+      "ja": "$ProcessName は、検出したゲームではありません。ゲームの場合だけ除外してください。ブラウザなど、ほかのプログラムを除外すると、そのプログラムが開いたり保存したりするファイルを Defender が確認しなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Exclude the game's folder",
+      "ja": "ゲームのフォルダを除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "(No game folder found)",
+      "ja": "（ゲームのフォルダが見つかりません）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Already excluded in Windows Defender.",
+      "ja": "Windows Defender で除外済みです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Already excluded: it is inside $(Get-UserNameDisplayText $folderCovered)",
+      "ja": "除外済みです：$(Get-UserNameDisplayText $folderCovered) の中にあります",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Defender stops scanning every file in this folder and its subfolders.",
+      "ja": "このフォルダとサブフォルダのすべてのファイルを、Defender がスキャンしなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Exclude the game's executable (as a process)",
+      "ja": "ゲームの実行ファイルを除外（プロセスとして）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Already excluded, as a process and as a file.",
+      "ja": "プロセスとしても、ファイルとしても除外済みです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Already excluded as a process.",
+      "ja": "プロセスとして除外済みです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Defender stops scanning the files this game opens while it runs, such as shader caches and saves.",
+      "ja": "このゲームの実行中に、ゲームが開くファイル（シェーダキャッシュやセーブデータなど）を Defender がスキャンしなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "folder '$gameFolder'",
+      "ja": "フォルダ「$gameFolder」",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "executable '$(Split-Path $normExe -Leaf)'",
+      "ja": "実行ファイル「$(Split-Path $normExe -Leaf)」",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "file '$(Split-Path $normExe -Leaf)'",
+      "ja": "ファイル「$(Split-Path $normExe -Leaf)」",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Could not add the Windows Defender exclusions: ",
+      "ja": "Windows Defender の除外を追加できませんでした：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Could not update Windows Defender",
+      "ja": "Windows Defender を更新できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": "Added to Windows Defender exclusions: ",
+      "ja": "Windows Defender の除外に追加しました：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dpe.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderProcessExclusionWindow",
+      "en": " and ",
+      "ja": "、",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRunningGamePicker",
+      "en": "Pick Running Game - Defender Exclusions",
+      "ja": "実行中のゲームを選ぶ - Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRunningGamePicker",
+      "en": "Pick a running game",
+      "ja": "実行中のゲームを選ぶ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRunningGamePicker",
+      "en": "Games from your detected libraries that are running now. Click Select to choose whether to exclude the game's folder, its executable, or both.",
+      "ja": "検出したライブラリのゲームのうち、いま実行中のものです。「選択」を押して、ゲームのフォルダ、実行ファイル、またはその両方を除外するかを選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRunningGamePicker",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRunningGamePicker",
+      "en": "Pick Running Game",
+      "ja": "実行中のゲームを選ぶ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRunningGamePicker",
+      "en": "No running games found",
+      "ja": "実行中のゲームが見つかりません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRunningGamePicker",
+      "en": "No game from your detected libraries is running right now. Start the game first.`n`nFor a game ZeroHook didn't detect, use + Add Folder... or + Add Executable (.exe)... instead.",
+      "ja": "検出したライブラリのゲームは、いま実行されていません。先にゲームを起動してください。`n`nZeroHook が検出していないゲームは、代わりに「+ フォルダを追加…」か「+ 実行ファイル (.exe) を追加…」を使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drp.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRunningGamePicker",
+      "en": "Select",
+      "ja": "選択",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove Selected - Defender Exclusions",
+      "ja": "選んで削除 - Defender の除外",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove selected exclusions",
+      "ja": "選んだ除外を削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRemoveSelectedWindow",
+      "en": "Tick the Windows Defender exclusions to remove. The ones with a ZeroHook badge were added through ZeroHook. The others were added by you or another program.",
+      "ja": "削除する Windows Defender の除外にチェックを付けてください。ZeroHook のバッジがあるものは、ZeroHook で追加したものです。それ以外は、あなたか別のプログラムが追加したものです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRemoveSelectedWindow",
+      "en": "Quick select:",
+      "ja": "まとめて選択：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRemoveSelectedWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove selected",
+      "ja": "選んだものを削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-DefenderRemoveSelectedWindow",
+      "en": "Untick all",
+      "ja": "すべてのチェックを外す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Windows Defender Unavailable",
+      "ja": "Windows Defender を使用できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Windows Defender can't be reached",
+      "ja": "Windows Defender に接続できません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Windows Defender has no folder, file or executable exclusions on this PC.",
+      "ja": "この PC の Windows Defender には、フォルダ、ファイル、実行ファイルの除外がありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove selected ($ticked)",
+      "ja": "選んだものを削除 ($ticked)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove selected",
+      "ja": "選んだものを削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "$ticked of $($rows.Count) ticked",
+      "ja": "$($rows.Count) 件中 $ticked 件にチェック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "ADDED THROUGH ZEROHOOK",
+      "ja": "ZeroHook で追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "ADDED BY YOU OR ANOTHER PROGRAM",
+      "ja": "あなたか別のプログラムが追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "FOLDER",
+      "ja": "フォルダ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "FILE",
+      "ja": "ファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "PROCESS",
+      "ja": "プロセス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "MISSING",
+      "ja": "見つからない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Added by ZeroHook",
+      "ja": "ZeroHook が追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Tick every exclusion that was added through ZeroHook",
+      "ja": "ZeroHook で追加した除外に、すべてチェックを付けます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Missing on disk",
+      "ja": "ディスクにない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Tick every exclusion whose folder or file no longer exists",
+      "ja": "フォルダやファイルがもうない除外に、すべてチェックを付けます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "  ... and $($foreign.Count - 10) more",
+      "ja": "  …ほか $($foreign.Count - 10) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove Windows Defender Exclusions",
+      "ja": "Windows Defender の除外を削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove $($foreign.Count) exclusion$(if (-not $one) { 's' }) ZeroHook didn't add?",
+      "ja": "ZeroHook が追加していない除外を $($foreign.Count) 件削除しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Remove",
+      "ja": "削除",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Removing Windows Defender exclusions",
+      "ja": "Windows Defender の除外を削除しています",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": ", with $($inside.Count) game executable$(if ($inside.Count -ne 1) { 's' }) ZeroHook had excluded in the removed folders",
+      "ja": "（削除したフォルダの中で ZeroHook が除外していたゲームの実行ファイル $($inside.Count) 件も含む）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Removed $($r.Removed) of $($r.Total) exclusions$alsoText. Not removed: $(Join-DefenderErrorTexts $r.Errors)",
+      "ja": "$($r.Total) 件中 $($r.Removed) 件の除外を削除しました$alsoText。削除できなかったもの：$(Join-DefenderErrorTexts $r.Errors)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "drs.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-DefenderRemoveSelectedWindow",
+      "en": "Removed $($r.Removed) Windows Defender exclusion$(if ($r.Removed -ne 1) { 's' })$alsoText.",
+      "ja": "Windows Defender の除外を $($r.Removed) 件削除しました$alsoText。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.btn.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Exclude Game Executables...",
+      "ja": "ゲームの実行ファイルを除外…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.btn.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Executables ($exeCount)",
+      "ja": "実行ファイル ($exeCount)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "dgp.btn.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-DefenderGamesPanel",
+      "en": "Executables",
+      "ja": "実行ファイル",
       "count": 1,
       "status": "done",
       "note": ""
