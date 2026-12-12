@@ -22140,7 +22140,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Open-InExplorer",
       "en": "File Explorer",
-      "ja": "エクスプローラ",
+      "ja": "エクスプローラー",
       "count": 1,
       "status": "done",
       "note": ""
@@ -22160,7 +22160,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Open-InExplorer",
       "en": "ZeroHook runs as the admin account whose password was typed at the Windows prompt, and this is in that account's folder:`n`n$(Get-UserNameDisplayText $Path)`n`nWindows doesn't let another account open it in File Explorer.",
-      "ja": "ZeroHook は、Windows の確認画面でパスワードを入力した管理者アカウントで実行されていて、これはそのアカウントのフォルダの中にあります：`n`n$(Get-UserNameDisplayText $Path)`n`nWindows では、別のアカウントのフォルダをエクスプローラで開けません。",
+      "ja": "ZeroHook は、Windows の確認画面でパスワードを入力した管理者アカウントで実行されていて、これはそのアカウントのフォルダの中にあります：`n`n$(Get-UserNameDisplayText $Path)`n`nWindows では、別のアカウントのフォルダをエクスプローラーで開けません。",
       "count": 1,
       "status": "done",
       "note": ""
