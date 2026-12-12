@@ -423,6 +423,70 @@
       "replace": "\"測定中… 残り ${rem} 秒。PC を放置してください$(if ($ctx.TraceTool) { \"（カーネルトレース：$($ctx.TraceTool)）\" })\"",
       "count": 1,
       "reason": "文の中に埋め込まれたコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "restore.itemsWord",
+      "file": "ZeroHook.ps1",
+      "find": "$itemsWord = \"item$(if ($ours.Count -ne 1) { 's' })\"",
+      "replace": "$itemsWord = \"件\"",
+      "count": 1,
+      "reason": "件数の単位を日本語にする（英語の複数形を使わない）"
+    },
+    {
+      "id": "autorun.aWord",
+      "file": "ZeroHook.ps1",
+      "find": "$aWord = if ($otherActive.Count -eq 1) { \"item\" } else { \"items\" }",
+      "replace": "$aWord = \"件\"",
+      "count": 1,
+      "reason": "件数の単位を日本語にする（英語の複数形を使わない）"
+    },
+    {
+      "id": "restore.legacyAll",
+      "file": "ZeroHook.ps1",
+      "find": "\"Everything ZeroHook blocked is switched on again ($($ours.Count) $itemsWord): $kindsText.`n`nA version before $UndoRecordSince blocked $(if ($ours.Count -ne 1) { 'these' } else { 'this' }), and it didn't note how items were before. Services go back to Automatic, and startup entries and tasks are enabled. From now on ZeroHook notes how each item was, and Restore puts it back that way.\"",
+      "replace": "\"ZeroHook がブロックしたものを、すべてオンに戻します ($($ours.Count) $itemsWord)：$kindsText。`n`nこれらは $UndoRecordSince より前のバージョンでブロックされたため、ブロック前の状態が記録されていません。サービスは「自動」に戻し、スタートアップの項目とタスクは有効にします。今後は ZeroHook が各項目の状態を記録し、元に戻すときはその状態に戻します。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "restore.legacySome",
+      "file": "ZeroHook.ps1",
+      "find": "\"`n`n$legacyCount of them $(if ($legacyCount -ne 1) { 'were' } else { 'was' }) blocked by a version before $UndoRecordSince, which didn't note how items were. $(if ($legacyCount -ne 1) { 'They are' } else { 'It is' }) switched on: services go back to Automatic, and startup entries and tasks are enabled.\"",
+      "replace": "\"`n`nそのうち $legacyCount 件は $UndoRecordSince より前のバージョンでブロックされたため、ブロック前の状態が記録されていません。これらはオンに戻します。サービスは「自動」に戻し、スタートアップの項目とタスクは有効にします。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "restore.otherAccounts",
+      "file": "ZeroHook.ps1",
+      "find": "\" That goes for every Windows account on this PC: $otherAutoRun other account$(if ($otherAutoRun -ne 1) { 's have' } else { ' has' }) Auto-Run on, which would re-apply $(if ($otherAutoRun -ne 1) { 'their' } else { 'its' }) blocks at $(if ($otherAutoRun -ne 1) { 'their' } else { 'its' }) next sign-in. What belongs to another account alone (its startup apps, Game DVR and the settings Windows keeps per account) stays as it is until ZeroHook is opened in that account.\"",
+      "replace": "\"これは、この PC のすべての Windows アカウントが対象です。ほかの $otherAutoRun 個のアカウントでも自動実行がオンになっていて、そのままだと次のサインイン時にブロックがもう一度適用されるためです。アカウントだけのもの（スタートアップのアプリ、Game DVR、Windows がアカウントごとに保存する設定）は、そのアカウントで ZeroHook を開くまで、そのままです。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "import.rgb",
+      "file": "ZeroHook.ps1",
+      "find": "\"  - RGB protector: $(if ($opts.PSObject.Properties['RgbProtector'] -and [bool]$opts.RgbProtector) { \"On ($($validRgb.Count) apps)\" } else { 'Off' })\"",
+      "replace": "\"  - RGB プロテクタ：$(if ($opts.PSObject.Properties['RgbProtector'] -and [bool]$opts.RgbProtector) { \"オン（$($validRgb.Count) 個のアプリ）\" } else { 'オフ' })\"",
+      "count": 1,
+      "reason": "埋め込みの文字列を含むため、行全体をパッチで訳す"
+    },
+    {
+      "id": "import.excl",
+      "file": "ZeroHook.ps1",
+      "find": "\"  - Exclusions List: $($importedExcl.Count) item(s) ($matchedHere found on this PC$(if ($unmatchedHere -gt 0) { \", $unmatchedHere for apps not installed here - skipped automatically\" }))\"",
+      "replace": "\"  - 除外リスト：$($importedExcl.Count) 件（この PC で見つかったもの $matchedHere 件$(if ($unmatchedHere -gt 0) { \"、この PC にないアプリのもの $unmatchedHere 件は自動で除外\" })）\"",
+      "count": 1,
+      "reason": "埋め込みの文字列を含むため、行全体をパッチで訳す"
+    },
+    {
+      "id": "update.okText",
+      "file": "ZeroHook.ps1",
+      "find": "-OkText \"Install update\" -CancelText \"Not now\"",
+      "replace": "-OkText \"更新をインストール\" -CancelText \"Not now\"",
+      "count": 1,
+      "reason": "同じ文字列が診断ログの Context にもあるため、ボタンの表示だけをパッチで訳す"
     }
   ]
 }

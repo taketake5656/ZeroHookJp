@@ -21960,7 +21960,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Invoke-AddLiveHookGameMode",
       "en": "`n`nRemove in the Game Mode list window (first tab) takes it off again, and so does Restore Everything.",
-      "ja": "`n`n最初のタブの「ゲームモードの一覧」ウィンドウの「削除」で外せます。「すべて元に戻す」でも外れます。",
+      "ja": "`n`n最初のタブの「ゲームモード一覧」ウィンドウの「削除」で外せます。「すべて元に戻す」でも外れます。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -21970,7 +21970,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Invoke-AddLiveHookGameMode",
       "en": "Game Mode list",
-      "ja": "ゲームモードの一覧",
+      "ja": "ゲームモード一覧",
       "count": 2,
       "status": "done",
       "note": ""
@@ -22131,6 +22131,1366 @@
       "scope": "func:Invoke-CopyLiveHookSummary",
       "en": "Could not copy to clipboard",
       "ja": "クリップボードにコピーできませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Open-InExplorer",
+      "en": "File Explorer",
+      "ja": "エクスプローラ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Open-InExplorer",
+      "en": "The account that is signed in can't open this folder",
+      "ja": "サインイン中のアカウントでは、このフォルダを開けません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Open-InExplorer",
+      "en": "ZeroHook runs as the admin account whose password was typed at the Windows prompt, and this is in that account's folder:`n`n$(Get-UserNameDisplayText $Path)`n`nWindows doesn't let another account open it in File Explorer.",
+      "ja": "ZeroHook は、Windows の確認画面でパスワードを入力した管理者アカウントで実行されていて、これはそのアカウントのフォルダの中にあります：`n`n$(Get-UserNameDisplayText $Path)`n`nWindows では、別のアカウントのフォルダをエクスプローラで開けません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDebugMode",
+      "en": "Debug Mode stays on",
+      "ja": "デバッグモードはオンのままです",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDebugMode",
+      "en": "This session was started with -DebugLog, so debug logging stays on until ZeroHook is closed.",
+      "ja": "このセッションは -DebugLog を付けて起動されたため、ZeroHook を閉じるまでデバッグログはオンのままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDebugMode",
+      "en": "ZeroHook error",
+      "ja": "ZeroHook のエラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDebugMode",
+      "en": "Could not change Debug Mode",
+      "ja": "デバッグモードを切り替えられませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Save-Exclusions",
+      "en": "ZeroHook error",
+      "ja": "ZeroHook のエラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Save-Exclusions",
+      "en": "Could not save your Exclusions List",
+      "ja": "除外リストを保存できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Save-Exclusions",
+      "en": "ZeroHook could not write to:`n$targetFile`n`n$($_.Exception.Message)",
+      "ja": "ZeroHook は次の場所に書き込めませんでした：`n$targetFile`n`n$($_.Exception.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AmdOverlayOnFromLive",
+      "en": "AMD overlay - ZeroHook",
+      "ja": "AMD オーバーレイ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AmdOverlayOnFromLive",
+      "en": "Block AMD's overlay hook?",
+      "ja": "AMD のオーバーレイのフックをブロックしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AmdOverlayOnFromLive",
+      "en": "This turns on the AMD overlay option in the Block row: AMD's overlay hook (amdihk64.dll / amdihk32.dll) can't load into your games any more. AMD Software keeps running with its tuning and per-game settings; its in-game overlay, metrics overlay and recording stop working.`n`nRestart Windows afterwards: AMD Software and any open game keep the copy they already loaded until then.`n`nNot tested on many PCs yet. If something of AMD's stops working, untick AMD overlay to put everything back.",
+      "ja": "「ブロック：」の行の「AMD オーバーレイ」をオンにします。AMD のオーバーレイのフック（amdihk64.dll / amdihk32.dll）が、ゲームに読み込まれなくなります。AMD Software はチューニングやゲームごとの設定とともに動き続けますが、ゲーム内のオーバーレイ、メトリクスのオーバーレイ、録画は使えなくなります。`n`nあとで Windows を再起動してください。それまでは、AMD Software と開いているゲームは、すでに読み込んだものを使い続けます。`n`nまだ多くの PC では試されていません。AMD の機能が動かなくなった場合は、「AMD オーバーレイ」のチェックを外すと、すべて元に戻ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AmdOverlayOnFromLive",
+      "en": "Not now",
+      "ja": "今はしない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AmdOverlayOnFromLive",
+      "en": "Turn on",
+      "ja": "オンにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BonjourOnFromLive",
+      "en": "Block Bonjour's name lookup add-on?",
+      "ja": "Bonjour の名前解決のアドオンをブロックしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BonjourOnFromLive",
+      "en": "This turns on the Bonjour option in the Block row: Windows can't load Bonjour's network name lookup add-on (mdnsNSP.dll) into your games and other programs any more.`n`nIt only answers names that end in .local, so it costs your games nothing either way. iTunes, iCloud and Bonjour printing keep working: they talk to the Bonjour service directly. Other programs look up .local names with Windows' own resolver.",
+      "ja": "「ブロック：」の行の「Bonjour」をオンにします。Bonjour のネットワークの名前解決のアドオン（mdnsNSP.dll）が、ゲームやほかのプログラムに読み込まれなくなります。`n`nこのアドオンが答えるのは .local で終わる名前だけなので、どちらにしてもゲームへの負担はありません。iTunes、iCloud、Bonjour の印刷は、Bonjour のサービスと直接やり取りするので、そのまま使えます。ほかのプログラムは、Windows 自身の仕組みで .local の名前を解決します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BonjourOnFromLive",
+      "en": "Not now",
+      "ja": "今はしない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BonjourOnFromLive",
+      "en": "Turn on",
+      "ja": "オンにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "Help GS improve ZeroHook's block lists.",
+      "ja": "ZeroHook のブロックリストの改善に協力してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "Share System Scan",
+      "ja": "システムスキャンを共有",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "This saves a zip on your Desktop for GS with your services, background programs and how much CPU they use, scheduled tasks (plus Windows' telemetry/diagnostic task subfolders), startup entries, installed apps, drivers, Vulkan layers and non-Microsoft Winsock/AppInit injectors, which of them ZeroHook already handles, the crashes Windows recorded in the last 30 days (for blue screens, the program and drivers their crash files name), your PC's main parts (CPU, GPU, RAM, motherboard, active displays, page file and power plan), your antivirus, Game Mode and Defender exclusion counts (numbers only, no folder names), and your ZeroHook options.`n`nYour username, display name, email and PC name are hidden. No command lines, documents, browser data or passwords are included, and nothing is uploaded: send the zip to GS yourself (for example on Discord).`n`nIt takes 5 to 30 seconds. Create the scan now?",
+      "ja": "デスクトップに GS 用の zip を保存します。含まれるのは、サービス、バックグラウンドのプログラムとその CPU 使用量、タスクスケジューラのタスク（Windows のテレメトリと診断のタスクのサブフォルダを含む）、スタートアップの項目、インストール済みのアプリ、ドライバ、Vulkan のレイヤ、Microsoft 以外の Winsock/AppInit のインジェクタ、そのうち ZeroHook がすでに対応しているもの、過去 30 日に Windows が記録したクラッシュ（ブルースクリーンの場合は、クラッシュファイルに記録されたプログラムとドライバ）、PC の主な部品（CPU、GPU、RAM、マザーボード、使用中のディスプレイ、ページファイル、電源プラン）、ウイルス対策、ゲームモードと Defender の除外の数（数だけで、フォルダ名は含みません）、ZeroHook の設定です。`n`nユーザ名、表示名、メールアドレス、PC 名は伏せられます。コマンドライン、文書、ブラウザのデータ、パスワードは含まれず、何もアップロードされません。zip はご自身で GS に送ってください（Discord など）。`n`n5～30 秒かかります。今すぐスキャンを作成しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "No",
+      "ja": "いいえ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "Yes",
+      "ja": "はい",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "ZeroHook update",
+      "ja": "ZeroHook の更新",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "You're up to date",
+      "ja": "最新の状態です",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "You have the latest version of ZeroHook (v$AppDisplayVersion).",
+      "ja": "最新バージョンの ZeroHook（v$AppDisplayVersion）を使っています。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "ZeroHook could not check for updates.`n`n$errText",
+      "ja": "ZeroHook は更新を確認できませんでした。`n`n$errText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "Could not reach GitHub",
+      "ja": "GitHub に接続できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "ZeroHook update",
+      "ja": "ZeroHook の更新",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "ZeroHook v$label ($kindLabel) is available",
+      "ja": "ZeroHook v$label ($kindLabel) が公開されています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "You have v$AppDisplayVersion. ZeroHook restarts after installing; your blocks, exclusions and settings are kept.`n`nWhat's new:`n$notes",
+      "ja": "現在のバージョンは v$AppDisplayVersion です。インストール後に ZeroHook が再起動します。ブロック、除外、設定はそのまま残ります。`n`n新機能：`n$notes",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Not now",
+      "ja": "今はしない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.35",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Nothing was changed.`n`n$errCtx",
+      "ja": "何も変更されていません。`n`n$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.36",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "The update could not be installed",
+      "ja": "更新をインストールできませんでした",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.37",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Nothing was changed.`n`n$ErrMessage",
+      "ja": "何も変更されていません。`n`n$ErrMessage",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.38",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExportProfile",
+      "en": "Export ZeroHook Profile",
+      "ja": "ZeroHook のプロファイルをエクスポート",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.39",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExportProfile",
+      "en": "ZeroHook Profile (*.json)|*.json",
+      "ja": "ZeroHook のプロファイル (*.json)|*.json",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.40",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExportProfile",
+      "en": "Export Profile",
+      "ja": "プロファイルのエクスポート",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.41",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExportProfile",
+      "en": "Profile exported",
+      "ja": "プロファイルをエクスポートしました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.42",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExportProfile",
+      "en": "Saved your ZeroHook options, Windows tweaks, Game launchers, RGB protector choices and $(@($prof.Exclusions).Count) Exclusions List item(s) to:`n`n$(Get-UserNameDisplayText $dlg.FileName)`n`nUser profile paths were normalized to %USERPROFILE% so this file is safe to move to another PC.",
+      "ja": "ZeroHook のオプション、Windows の調整、ゲームランチャ、RGB プロテクタの選択と、除外リストの $(@($prof.Exclusions).Count) 件の項目を、次の場所に保存しました：`n`n$(Get-UserNameDisplayText $dlg.FileName)`n`nユーザプロファイルのパスは %USERPROFILE% に置き換えたので、このファイルは別の PC に移して使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.43",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExportProfile",
+      "en": "Could not export profile",
+      "ja": "プロファイルをエクスポートできませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.44",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Import ZeroHook Profile",
+      "ja": "ZeroHook のプロファイルをインポート",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.45",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "ZeroHook Profile (*.json)|*.json",
+      "ja": "ZeroHook のプロファイル (*.json)|*.json",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.46",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Import Profile",
+      "ja": "プロファイルのインポート",
+      "count": 5,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.47",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Invalid profile file",
+      "ja": "プロファイルのファイルが正しくありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.48",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "The selected file is empty or larger than 512 KB.",
+      "ja": "選んだファイルが空か、512 KB を超えています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.49",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Not a ZeroHook profile",
+      "ja": "ZeroHook のプロファイルではありません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.50",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "The selected JSON file does not have a valid ZeroHookProfile header.",
+      "ja": "選んだ JSON ファイルに、正しい ZeroHookProfile のヘッダがありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.51",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "From ZeroHook v$($prof.AppVersion) (exported $($prof.ExportedUtc)):",
+      "ja": "ZeroHook v$($prof.AppVersion) から（エクスポート日時 $($prof.ExportedUtc)）：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.52",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "  - Block row options & update/Defender checkboxes",
+      "ja": "  - 「ブロック：」の行のオプションと、更新と Defender のチェックボックス",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.53",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "  - Game launchers selected: $($validLaunchers.Count)",
+      "ja": "  - 選んだゲームランチャ：$($validLaunchers.Count)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.54",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "  - Windows tweaks selected: $($validTweaks.Count)",
+      "ja": "  - 選んだ Windows の調整：$($validTweaks.Count)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.55",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "This updates your saved ZeroHook settings and Exclusions List without running Block Everything yet. Continue?",
+      "ja": "保存済みの ZeroHook の設定と除外リストを更新します。「すべてブロック」はまだ実行しません。続けますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.56",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Import this ZeroHook profile?",
+      "ja": "この ZeroHook のプロファイルをインポートしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.57",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.58",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Profile imported",
+      "ja": "プロファイルをインポートしました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.59",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Your options and Exclusions List have been loaded.`n`nClick Block Everything (or Block Overlay Hooks Only) when you are ready to apply them on this PC.",
+      "ja": "設定と除外リストを読み込みました。`n`nこの PC に適用する準備ができたら、「すべてブロック」（または「オーバーレイのフックだけブロック」）をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.60",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Could not import profile",
+      "ja": "プロファイルをインポートできませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.61",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Turn off Power percent polling?",
+      "ja": "Power percent の取得をオフにしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.62",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "MSI Afterburner overwrites Profiles\\MSIAfterburner.cfg when it closes, so ZeroHook will briefly close MSI Afterburner, untick ONLY Power percent ($curNames), and reopen it.`n`nYour overclocks, undervolts, fan curves, OSD layout and every other sensor (including Power in Watts) stay untouched, and you can restore it any time.`n`nClose MSI Afterburner, disable Power percent, and reopen it now?",
+      "ja": "MSI Afterburner は終了時に Profiles\\MSIAfterburner.cfg を上書きするため、ZeroHook は MSI Afterburner をいったん閉じ、Power percent ($curNames) だけのチェックを外してから、もう一度開きます。`n`nオーバークロック、低電圧化、ファンカーブ、OSD のレイアウト、ほかのセンサ（Power のワット表示を含む）はそのままで、いつでも元に戻せます。`n`nMSI Afterburner を閉じて Power percent をオフにし、今すぐ開き直しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.63",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Disable & reopen",
+      "ja": "オフにして開き直す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.64",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 6,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.65",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "$($r.Error) You can untick Power percent manually in MSI Afterburner > Settings > Monitoring.",
+      "ja": "$($r.Error) MSI Afterburner の「Settings > Monitoring」で、Power percent のチェックを手動で外せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.66",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Could not update MSI Afterburner",
+      "ja": "MSI Afterburner を更新できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.67",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Restore Power percent polling?",
+      "ja": "Power percent の取得を元に戻しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.68",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "ZeroHook will briefly close MSI Afterburner, re-enable $($curAb.DisabledByZeroHook -join ', ') in Profiles\\MSIAfterburner.cfg, and reopen it.",
+      "ja": "ZeroHook は MSI Afterburner をいったん閉じ、Profiles\\MSIAfterburner.cfg の $($curAb.DisabledByZeroHook -join ', ') を再び有効にしてから、もう一度開きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.69",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Restore & reopen",
+      "ja": "元に戻して開き直す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.70",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Could not restore MSI Afterburner",
+      "ja": "MSI Afterburner を元に戻せませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.71",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Close MSI Afterburner automatically after sign-in?",
+      "ja": "サインイン後に MSI Afterburner を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.72",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "MSI Afterburner auto-close",
+      "ja": "MSI Afterburner の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.73",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Enable",
+      "ja": "有効にする",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.74",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Close ASUS GPU Tweak III automatically after sign-in?",
+      "ja": "サインイン後に ASUS GPU Tweak III を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.75",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "ASUS GPU Tweak III auto-close",
+      "ja": "ASUS GPU Tweak III の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.76",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Close EVGA Precision X1 automatically after sign-in?",
+      "ja": "サインイン後に EVGA Precision X1 を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.77",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "EVGA Precision X1 auto-close",
+      "ja": "EVGA Precision X1 の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.78",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "NV-UV Play auto-close",
+      "ja": "NV-UV Play の自動終了",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.79",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Close NV-UV Play automatically after sign-in?",
+      "ja": "サインイン後に NV-UV Play を自動で閉じますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.80",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "NVIDIA telemetry",
+      "ja": "NVIDIA のテレメトリ",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.81",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "This stops the NVIDIA app from opening until you untick it",
+      "ja": "チェックを外すまで、NVIDIA アプリが開かなくなります",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.82",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Block it",
+      "ja": "ブロックする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.83",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.84",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "$NvAppTelemetryWarning`n`nBlock it anyway?",
+      "ja": "$NvAppTelemetryWarning`n`nそれでもブロックしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.85",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "NVIDIA's telemetry library is no longer blocked. The NVIDIA app opens again after you restart your PC; until then it can still show 'There was a problem with NVIDIA App'.",
+      "ja": "NVIDIA のテレメトリのライブラリのブロックを解除しました。PC を再起動すると、NVIDIA アプリが再び開くようになります。それまでは「There was a problem with NVIDIA App」と表示されることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.86",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Restart your PC",
+      "ja": "PC を再起動してください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.87",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleSteamFossilize",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.88",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleOptionalCategory",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.89",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.90",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDeepDvc",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.91",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAmdOverlay",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.92",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleBonjour",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.93",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockOverlaysOnly",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.94",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ReapplyVulkanBlock",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.95",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockEverything",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.96",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Refreshing status...",
+      "ja": "状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.97",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDeepDvc",
+      "en": "Blocking RTX Dynamic Vibrance...",
+      "ja": "RTX Dynamic Vibrance をブロックしています…",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.98",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockOverlaysOnly",
+      "en": "Checking Auto-Run...",
+      "ja": "自動実行を確認しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.99",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockEverything",
+      "en": "Checking Auto-Run...",
+      "ja": "自動実行を確認しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.100",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "`n`nThe Windows Defender exclusions added through ZeroHook are removed too.",
+      "ja": "`n`nZeroHook で追加した Windows Defender の除外も削除します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.101",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "`n`nWindows Defender exclusions added through ZeroHook stay. The Defender Exclusions tab has a tick box to remove them here too.",
+      "ja": "`n`nZeroHook で追加した Windows Defender の除外は残ります。「Defender の除外」タブのチェックボックスで、ここで一緒に削除するように設定できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.102",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "`n`nThe game ZeroHook added to Windows' Game Mode list is taken off it again.",
+      "ja": "`n`nZeroHook が Windows のゲームモードの一覧に追加したゲームも、一覧から外します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.103",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "`n`nThe $gameListCount games ZeroHook added to Windows' Game Mode list are taken off it again.",
+      "ja": "`n`nZeroHook が Windows のゲームモードの一覧に追加した $gameListCount 個のゲームも、一覧から外します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.104",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Finding what to restore...",
+      "ja": "元に戻す項目を探しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.105",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "overlay DLLs, Vulkan layers, Game Bar/DVR settings, services, startup items, scheduled tasks, and Windows and browser settings",
+      "ja": "オーバーレイの DLL、Vulkan のレイヤ、Game Bar/DVR の設定、サービス、スタートアップの項目、タスクスケジューラのタスク、Windows とブラウザの設定",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.106",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "ZeroHook has nothing blocked right now.",
+      "ja": "ZeroHook がブロックしているものは、今はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.107",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Everything ZeroHook blocked goes back to how it was before ($($ours.Count) $itemsWord): $kindsText.",
+      "ja": "ZeroHook がブロックしたものを、すべてブロック前の状態に戻します ($($ours.Count) $itemsWord)：$kindsText。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.108",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Also switch on $($wasOff.Count) items that were already off before ZeroHook",
+      "ja": "ZeroHook を使う前からオフだった $($wasOff.Count) 件もオンにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.109",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Also switch on 1 item that was already off before ZeroHook",
+      "ja": "ZeroHook を使う前からオフだった 1 件もオンにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.110",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "  ... and $($wasOff.Count - 10) more. Restore Selected... lists them all as 'Was off'.",
+      "ja": "  …ほか $($wasOff.Count - 10) 件。「選んで元に戻す…」では、すべて「元からオフ」として表示されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.111",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Already off before ZeroHook, so left as they are unless you tick the box below:",
+      "ja": "ZeroHook を使う前からオフだったため、下のチェックボックスをオンにしない限り、そのままにします：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.112",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Already off before ZeroHook, so left as it is unless you tick the box below:",
+      "ja": "ZeroHook を使う前からオフだったため、下のチェックボックスをオンにしない限り、そのままにします：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.113",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Restore Everything still turns Auto-Run off.",
+      "ja": "「すべて元に戻す」では、自動実行もオフになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.114",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "This also turns Auto-Run off.",
+      "ja": "自動実行もオフになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.115",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Restore Everything",
+      "ja": "すべて元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.116",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Restore everything?",
+      "ja": "すべて元に戻しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.117",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Restore everything",
+      "ja": "すべて元に戻す",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.118",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.119",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Removing Auto-Run...",
+      "ja": "自動実行を削除しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.120",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Restoring...",
+      "ja": "元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.121",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Removing Windows Defender exclusions...",
+      "ja": "Windows Defender の除外を削除しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.122",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Taking games off Windows' Game Mode list...",
+      "ja": "Windows のゲームモードの一覧からゲームを外しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.123",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Updating Auto-Run...",
+      "ja": "自動実行を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.124",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Turn Auto-Run OFF - ZeroHook",
+      "ja": "自動実行をオフにする - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.125",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Turn Auto-Run off?",
+      "ja": "自動実行をオフにしますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.126",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Turn Auto-Run OFF",
+      "ja": "自動実行をオフにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.127",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Keep Auto-Run ON",
+      "ja": "自動実行をオンのままにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.128",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Turning Auto-Run off...",
+      "ja": "自動実行をオフにしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.129",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Checking current blocks...",
+      "ja": "現在のブロックを確認しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.130",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Turn Auto-Run ON - ZeroHook",
+      "ja": "自動実行をオンにする - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.131",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Nothing is blocked yet",
+      "ja": "まだ何もブロックしていません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.132",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "You haven't blocked any items yet, and there are $($otherActive.Count) active $aWord under your ticked options.`n`nTurning Auto-Run ON now will block all $($otherActive.Count) of them (except items on your Exclusions List) at your next sign-in.`n`nIf you only want to block specific items, click Cancel, use Block Selected... first, and then turn Auto-Run ON.",
+      "ja": "まだ何もブロックしていませんが、チェックしたオプションには、有効な項目が $($otherActive.Count) $aWord あります。`n`n今自動実行をオンにすると、次のサインイン時に、その $($otherActive.Count) 件をすべてブロックします（除外リストの項目は除きます）。`n`n特定の項目だけをブロックしたい場合は、「キャンセル」をクリックし、先に「選んでブロック…」を使ってから、自動実行をオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.133",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Turn Auto-Run ON anyway",
+      "ja": "それでも自動実行をオンにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.134",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.135",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Turning Auto-Run on...",
+      "ja": "自動実行をオンにしています…",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.136",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDebugMode",
+      "en": "Debug Mode",
+      "ja": "デバッグモード",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "act.p2.137",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Import",
+      "ja": "インポート",
       "count": 1,
       "status": "done",
       "note": ""
