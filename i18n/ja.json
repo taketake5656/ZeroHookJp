@@ -23494,6 +23494,206 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "misc.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-NvAppTelemetryNoticeOnce",
+      "en": "NVIDIA telemetry",
+      "ja": "NVIDIA のテレメトリ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-NvAppTelemetryNoticeOnce",
+      "en": "Block: NVIDIA telemetry stops the NVIDIA app from opening until you untick it",
+      "ja": "ブロック：NVIDIA のテレメトリは、チェックを外すまで NVIDIA アプリが開かなくなります",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "Add",
+      "ja": "追加",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-AddLiveHookGameMode",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "ON",
+      "ja": "オン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "OFF",
+      "ja": "オフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-CopyLiveHookSummary",
+      "en": "NOTHING TO COPY - Click Scan once or Start watching first",
+      "ja": "コピーするものがありません。先に「1 回スキャン」か「監視を開始」をクリックしてください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-CopyLiveHookSummary",
+      "en": "COPIED SUMMARY TO CLIPBOARD ($($target.Name))",
+      "ja": "概要をクリップボードにコピーしました ($($target.Name))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:New-GuideStatePill",
+      "en": "ON",
+      "ja": "オン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:New-GuideStatePill",
+      "en": "OFF",
+      "ja": "オフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "ACTIVE",
+      "ja": "有効",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "OFF",
+      "ja": "オフ",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "FTH list cleared. Restart any affected game for it to run at full speed again.",
+      "ja": "FTH の一覧をクリアしました。影響を受けたゲームを再起動すると、本来の速度で動くようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Refresh-WindowsErrorsTab",
+      "en": "CLEARED",
+      "ja": "クリア済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-UiAction",
+      "en": "ZeroHook error",
+      "ja": "ZeroHook のエラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-UiAction",
+      "en": "$errCtx`n`nClick Diagnostics > Save Report and send the file to GS.",
+      "ja": "$errCtx`n`n「診断」>「レポートを保存」をクリックして、ファイルを GS に送ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-UiAction",
+      "en": "$Name failed",
+      "ja": "失敗しました：$Name",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-Dashboard",
+      "en": "Scanning: $($scanNext[$Name])...",
+      "ja": "スキャン中：$($scanNext[$Name])…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.19",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "ZeroHook error",
+      "ja": "ZeroHook のエラー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "misc.p2.20",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Could not save the bug report",
+      "ja": "バグ報告を保存できませんでした",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }

@@ -487,6 +487,14 @@
       "replace": "-OkText \"更新をインストール\" -CancelText \"Not now\"",
       "count": 1,
       "reason": "同じ文字列が診断ログの Context にもあるため、ボタンの表示だけをパッチで訳す"
+    },
+    {
+      "id": "rgb.savedCat",
+      "file": "ZeroHook.ps1",
+      "find": "\"Saved: $($OptionalBlockCategories[$key].Label) $(if ($on) { 'on' } else { 'off' }).\"",
+      "replace": "\"保存しました：$($OptionalBlockCategories[$key].Label) を$(if ($on) { 'オン' } else { 'オフ' })にしました。\"",
+      "count": 1,
+      "reason": "埋め込みの文字列を含むため、行全体をパッチで訳す"
     }
   ]
 }
