@@ -527,6 +527,110 @@
       "replace": "\"  ($($items.Count) 件 - [+] をクリックすると表示)\"",
       "count": 1,
       "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "hook.blockedOnDisk",
+      "file": "ZeroHook.ps1",
+      "find": "\"$($file.Name) is blocked on disk. Restart the $(Get-HookTargetNoun) to unload it.\"",
+      "replace": "\"$($file.Name) をディスク上でブロックしました。外すには$(if ((Get-HookTargetNoun) -eq 'game') { 'ゲーム' } else { 'プログラム' })を再起動してください。\"",
+      "count": 1,
+      "reason": "対象の種類（game / program）を日本語にするため、文全体をパッチで訳す"
+    },
+    {
+      "id": "hook.folderTag",
+      "file": "ZeroHook.ps1",
+      "find": "$tag = \"<$(Get-HookTargetNoun)>\"",
+      "replace": "$tag = \"<$(if ((Get-HookTargetNoun) -eq 'game') { 'ゲーム' } else { 'プログラム' })>\"",
+      "count": 1,
+      "reason": "フォルダの表示の対象の種類を日本語にする"
+    },
+    {
+      "id": "hook.legendGrey",
+      "file": "ZeroHook.ps1",
+      "find": "\" = part of the $(Get-HookTargetNoun) or your drivers\"",
+      "replace": "\" = $(if ((Get-HookTargetNoun) -eq 'game') { 'ゲーム' } else { 'プログラム' })やドライバの一部\"",
+      "count": 1,
+      "reason": "対象の種類を日本語にするため、パッチで訳す"
+    },
+    {
+      "id": "hook.nounJa",
+      "file": "ZeroHook.ps1",
+      "find": "$nounTitle = (Get-Culture).TextInfo.ToTitleCase($noun)",
+      "replace": "$nounTitle = (Get-Culture).TextInfo.ToTitleCase($noun); $nounJa = if ($noun -eq \"game\") { \"ゲーム\" } else { \"プログラム\" }",
+      "count": 1,
+      "reason": "対象の種類の日本語名を用意する"
+    },
+    {
+      "id": "hook.pathLine",
+      "file": "ZeroHook.ps1",
+      "find": "\"  ${nounTitle}: $(Hide-Username $target.Path)\"",
+      "replace": "\"  ${nounJa}：$(Hide-Username $target.Path)\"",
+      "count": 1,
+      "reason": "対象の種類を日本語にする"
+    },
+    {
+      "id": "hook.startedLine",
+      "file": "ZeroHook.ps1",
+      "find": "\"  $($snap.Bitness) | started $(Format-SinceStart -StartedUtc $target.StartedUtc) ago$(if ($acText) { \" | Anti-cheat: $acText\" })\"",
+      "replace": "\"  $($snap.Bitness) | 起動から $(Format-SinceStart -StartedUtc $target.StartedUtc)$(if ($acText) { \" | アンチチート：$acText\" })\"",
+      "count": 1,
+      "reason": "埋め込みの文字列を含むため、行全体をパッチで訳す"
+    },
+    {
+      "id": "hook.blockAllTip",
+      "file": "ZeroHook.ps1",
+      "find": "-ToolTip \"Block every overlay DLL listed as NOT BLOCKED, the same way the Blocker tab does. They stay loaded until you restart the $noun.\"",
+      "replace": "-ToolTip \"NOT BLOCKED と表示されているオーバーレイの DLL を、ブロックのタブと同じ方法ですべてブロックします。${nounJa}を再起動するまでは読み込まれたままです。\"",
+      "count": 1,
+      "reason": "対象の種類を日本語にするため、パッチで訳す"
+    },
+    {
+      "id": "hook.activeOverlays",
+      "file": "ZeroHook.ps1",
+      "find": "\"$($activePaths.Count) overlay file$(if ($activePaths.Count -ne 1) { 's are' } else { ' is' }) loaded and not blocked: $($activeLabels -join ', ').\"",
+      "replace": "\"$($activePaths.Count) 個のオーバーレイのファイルが読み込まれていて、ブロックされていません：$($activeLabels -join ', ')。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "hook.loadedBeforeBlock",
+      "file": "ZeroHook.ps1",
+      "find": "\"The overlays are blocked on disk but were loaded before the block. Restart the $noun to unload them.\"",
+      "replace": "\"オーバーレイはディスク上でブロック済みですが、ブロックの前に読み込まれていました。外すには${nounJa}を再起動してください。\"",
+      "count": 1,
+      "reason": "対象の種類を日本語にするため、パッチで訳す"
+    },
+    {
+      "id": "hook.nothingToWorry",
+      "file": "ZeroHook.ps1",
+      "find": "\"Nothing to worry about: no overlays or hooks are loaded in this $noun.\"",
+      "replace": "\"心配はいりません。この${nounJa}には、オーバーレイもフックも読み込まれていません。\"",
+      "count": 1,
+      "reason": "対象の種類を日本語にするため、パッチで訳す"
+    },
+    {
+      "id": "hook.secNote",
+      "file": "ZeroHook.ps1",
+      "find": "-Message \"- $($sec.Note -replace '\\bgame\\b', $noun)\"",
+      "replace": "-Message \"- $($sec.Note -replace 'ゲーム', $nounJa)\"",
+      "count": 1,
+      "reason": "セクションの説明を日本語にしたので、対象の種類の置き換えも日本語にする"
+    },
+    {
+      "id": "hook.throttled",
+      "file": "ZeroHook.ps1",
+      "find": "\"$($reasons -join ' and ') on this process - Windows may be capping CPU clocks/cores and hurting FPS or 1% lows. Check Task Manager > Details.\"",
+      "replace": "\"このプロセスは $($reasons -join '、') です。Windows が CPU のクロックやコアを制限して、FPS や 1% Low が下がることがあります。タスク マネージャーの「詳細」で確認してください。\"",
+      "count": 1,
+      "reason": "埋め込みの文字列（and）を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "hook.queued",
+      "file": "ZeroHook.ps1",
+      "find": "\"($totalQueued file$(if ($totalQueued -ne 1) { 's' }) - click [+] to show)\"",
+      "replace": "\"($totalQueued ファイル - [+] をクリックすると表示)\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
     }
   ]
 }

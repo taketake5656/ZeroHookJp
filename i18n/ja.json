@@ -24684,6 +24684,676 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "log.p2.201",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockLiveHookDll",
+      "en": "File not found: $(Hide-Username $Path)",
+      "ja": "ファイルが見つかりません：$(Hide-Username $Path)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.202",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockLiveHookDll",
+      "en": "$($file.Name) is on the Exclusions List; remove it there first.",
+      "ja": "$($file.Name) は除外リストにあります。先に除外リストから外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.203",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExcludeLiveHookDll",
+      "en": "$([IO.Path]::GetFileName($Path)) is on the Exclusions List now; ZeroHook will not block it.",
+      "ja": "$([IO.Path]::GetFileName($Path)) を除外リストに追加しました。ZeroHook はこれをブロックしません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.204",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookLegend",
+      "en": "  Colours: ",
+      "ja": "  色：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.205",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookLegend",
+      "en": "red",
+      "ja": "赤",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.206",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookLegend",
+      "en": " = overlay or capture, ",
+      "ja": " = オーバーレイやキャプチャ、",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.207",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookLegend",
+      "en": "yellow",
+      "ja": "黄",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.208",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookLegend",
+      "en": " = mod or third-party DLL, ",
+      "ja": " = Mod や他社製の DLL、",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.209",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookLegend",
+      "en": "grey",
+      "ja": "灰",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.210",
+      "file": "ZeroHook.ps1",
+      "scope": "func:New-BlockDllLink",
+      "en": "Block this DLL now, the same way the Blocker tab does. It stays loaded until you restart the game or program.",
+      "ja": "ブロックのタブと同じ方法で、この DLL を今すぐブロックします。ゲームかプログラムを再起動するまでは読み込まれたままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.211",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "Overlay loaded: $($unblockableLabels -join ', '). ZeroHook doesn't block this file; turn the overlay off in its own app.",
+      "ja": "オーバーレイが読み込まれています：$($unblockableLabels -join ', ')。ZeroHook はこのファイルをブロックしません。そのアプリでオーバーレイをオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.212",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "Windows background recording (Game Bar's 'Record what happened') is on. Block Overlay Hooks Only on the first tab turns it off.",
+      "ja": "Windows のバックグラウンド録画（Game Bar の「起こったことを記録」）がオンです。最初のタブの「オーバーレイのフックだけブロック」でオフになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.213",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "No overlays loaded. The mods and third-party DLLs below are fine if you added them yourself.",
+      "ja": "オーバーレイは読み込まれていません。下の Mod や他社製の DLL は、自分で追加したものなら問題ありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.214",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "    Kept on purpose: $($keptLabels -join ', ') (Exclusions List or an option that is off).",
+      "ja": "    意図して残しているもの：$($keptLabels -join ', ')（除外リスト、またはオフになっているオプション）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.215",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "    Windows background recording is also on.",
+      "ja": "    Windows のバックグラウンド録画もオンです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.216",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "1 file",
+      "ja": "1 ファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.217",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "$($f.Modules.Count) files",
+      "ja": "$($f.Modules.Count) ファイル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.218",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "($countText - click [+] to show)",
+      "ja": "($countText - [+] をクリックすると表示)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.219",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": " (loaded after first scan)",
+      "ja": "（最初のスキャンのあとに読み込み）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.220",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "Keep this DLL: add it to the Exclusions List so Block Everything and Auto-Run leave it alone.",
+      "ja": "この DLL を残します。除外リストに追加して、「すべてブロック」と自動実行の対象から外します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.221",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-HookLogFromState",
+      "en": "- DLLs that load or unload from now on appear here with the time",
+      "ja": "- これから読み込まれたり外れたりする DLL を、時刻とともにここに表示します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.222",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "It is on Windows' game list: Windows recognised it by itself.",
+      "ja": "Windows のゲームの一覧に入っています（Windows が自動で認識）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.223",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "It is on Windows' game list: ZeroHook added it.",
+      "ja": "Windows のゲームの一覧に入っています（ZeroHook が追加）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.224",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "It is on Windows' game list: added with Game Bar or another tool.",
+      "ja": "Windows のゲームの一覧に入っています（Game Bar やほかのツールで追加）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.225",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "It is an Xbox app game, which Windows knows from the app.",
+      "ja": "Xbox アプリのゲームで、Windows はアプリから認識しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.226",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "It isn't on Windows' game list, so Windows shouldn't turn Game Mode on for it.",
+      "ja": "Windows のゲームの一覧に入っていないため、Windows はこのプログラムでゲームモードをオンにしないはずです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.227",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "Windows doesn't give ZeroHook this program's path (it is protected), so its place on Windows' game list can't be looked up.",
+      "ja": "このプログラムは保護されていて、Windows がパスを ZeroHook に渡さないため、ゲームの一覧での扱いを調べられません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.228",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "ZeroHook couldn't read where it stands on Windows' game list.",
+      "ja": "ZeroHook は、Windows のゲームの一覧での扱いを読み取れませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.229",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "NOT ON",
+      "ja": "オンにならず",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.230",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "IN FRONT WITHOUT IT",
+      "ja": "前面でもオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.231",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "Game Mode is switched off in Windows: Settings > Gaming > Game Mode.",
+      "ja": "Windows でゲームモードがオフになっています：「設定」>「ゲーム」>「ゲームモード」。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.232",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "It isn't on Windows' game list.",
+      "ja": "Windows のゲームの一覧に入っていません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.233",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "$listText If it was added while the game was running, restart the game.",
+      "ja": "$listText ゲームの実行中に追加した場合は、ゲームを再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.234",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "NOT ON. $($gm.Name) was in front for $($gm.NotOnSeconds) seconds and Windows didn't switch to Game Mode. $why",
+      "ja": "オンになりませんでした。$($gm.Name) が $($gm.NotOnSeconds) 秒間前面にありましたが、Windows はゲームモードに切り替えませんでした。$why",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.235",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": " It was on at $seenText.",
+      "ja": " $seenText にはオンでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.236",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "ON",
+      "ja": "オン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.237",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "LAST SEEN $seenText",
+      "ja": "最終確認 $seenText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.238",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "ON. Windows was in Game Mode with $($gm.Name) in front, last seen at $seenText.",
+      "ja": "オン。$($gm.Name) が前面にあるとき、Windows はゲームモードでした（最終確認 $seenText）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.239",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "OFF IN WINDOWS",
+      "ja": "Windows でオフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.240",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "Game Mode is switched off in Windows (Settings > Gaming > Game Mode), so no game gets it.",
+      "ja": "Windows でゲームモードがオフになっているため（「設定」>「ゲーム」>「ゲームモード」）、どのゲームでもオンになりません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.241",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "This version of Windows doesn't tell ZeroHook whether Game Mode is on.",
+      "ja": "このバージョンの Windows では、ゲームモードがオンかどうかを ZeroHook が確認できません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.242",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "Switch to the game now: it has to be the window in front for ZeroHook to see Game Mode.",
+      "ja": "今すぐゲームに切り替えてください。ZeroHook がゲームモードを確認するには、ゲームが前面にある必要があります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.243",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "To check whether Game Mode really turns on, click Start watching and switch to the game: it has to be the window in front for ZeroHook to see it.",
+      "ja": "ゲームモードが本当にオンになるか確認するには、「監視を開始」をクリックしてゲームに切り替えてください。ZeroHook が確認するには、ゲームが前面にある必要があります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.244",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "SWITCH TO THE GAME",
+      "ja": "ゲームに切り替えてください",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.245",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "START WATCHING TO CHECK",
+      "ja": "監視を開始して確認",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.246",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "NOT ON THE LIST",
+      "ja": "一覧にない",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.247",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "UNKNOWN",
+      "ja": "不明",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.248",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "XBOX APP GAME",
+      "ja": "Xbox アプリのゲーム",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.249",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "ON THE LIST",
+      "ja": "一覧にある",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.250",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-HookGameModeView",
+      "en": "Added to Windows' game list. If Game Mode doesn't turn on, restart the game: Windows may read its list only when a game starts. $checkText",
+      "ja": "Windows のゲームの一覧に追加しました。ゲームモードがオンにならない場合は、ゲームを再起動してください。Windows は、ゲームの起動時にしか一覧を読まないことがあります。$checkText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.251",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-HookGameMode",
+      "en": "Put this program on Windows' game list, the way Add in the Game Mode list window does. ZeroHook asks first.",
+      "ja": "ゲームモード一覧ウィンドウの「追加」と同じように、このプログラムを Windows のゲームの一覧に追加します。先に確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.252",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookFthLine",
+      "en": "Windows has Fault Tolerant Heap turned on for this program after past crashes, which can cut FPS and cause stutters. ",
+      "ja": "過去のクラッシュにより、Windows がこのプログラムで Fault Tolerant Heap をオンにしています。FPS が下がったり、カクついたりすることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.253",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookFthLine",
+      "en": "Clear Windows' Fault Tolerant Heap tracked program list via rundll32 fthsvc.dll,FthSysprepSpecialize. Restart the game afterwards.",
+      "ja": "Windows の Fault Tolerant Heap の追跡対象の一覧を、rundll32 fthsvc.dll,FthSysprepSpecialize でクリアします。そのあと、ゲームを再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.254",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookFthLine",
+      "en": "Fault Tolerant Heap list cleared. Restart the game for it to run at full speed again.",
+      "ja": "Fault Tolerant Heap の一覧をクリアしました。ゲームを再起動すると、本来の速度で動くようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.255",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookProcessHealthLines",
+      "en": "Efficiency Mode (EcoQoS) is ON",
+      "ja": "効率モード (EcoQoS) がオン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.256",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookProcessHealthLines",
+      "en": "priority is $($rt.PriorityName)",
+      "ja": "優先度が $($rt.PriorityName)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.257",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookProcessHealthLines",
+      "en": "Priority: $($rt.PriorityName)",
+      "ja": "優先度：$($rt.PriorityName)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.258",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookProcessHealthLines",
+      "en": "System timer: $tStr (default coarse tick - game has not requested high-res timer)",
+      "ja": "システムタイマ：$tStr（既定の粗い間隔。ゲームが高精度タイマを要求していません）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.259",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-HookProcessHealthLines",
+      "en": "System timer: $tStr",
+      "ja": "システムタイマ：$tStr",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.260",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "$($target.Name) (PID $($target.Id)) is no longer running.",
+      "ja": "$($target.Name) (PID $($target.Id)) は終了しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.261",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "$($target.Name) is protected by anti-cheat ($acText). Windows will not share its module list with other programs, so ZeroHook cannot list its DLLs. This is expected and not a ZeroHook error. Blocks set on the first tab still apply.",
+      "ja": "$($target.Name) はアンチチート ($acText) で保護されています。Windows がほかのプログラムにモジュールの一覧を渡さないため、ZeroHook はこの DLL を一覧にできません。これは想定どおりで、ZeroHook のエラーではありません。最初のタブで設定したブロックは有効です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.262",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": " Anti-cheat found: $acText.",
+      "ja": " 検出したアンチチート：$acText。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.263",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": "Module list unavailable for $($target.Name) (PID $($target.Id)): $($snap.Message)$acHint",
+      "ja": "$($target.Name) (PID $($target.Id)) のモジュールの一覧を取得できません：$($snap.Message)$acHint",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.264",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-HookMonitorStep",
+      "en": " - loaded $(Format-SinceStart -StartedUtc $target.StartedUtc) after it started",
+      "ja": " - 起動から $(Format-SinceStart -StartedUtc $target.StartedUtc) 後に読み込み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.265",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "hook into the game; you can usually turn these off",
+      "ja": "ゲームにフックします。たいていはオフにできます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.266",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "added by you or by another program",
+      "ja": "あなたかほかのプログラムが追加したもの",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.267",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "part of the game or your drivers - normal, nothing to fix",
+      "ja": "ゲームかドライバの一部。正常で、対処は不要です",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
