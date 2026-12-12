@@ -631,6 +631,14 @@
       "replace": "\"($totalQueued ファイル - [+] をクリックすると表示)\"",
       "count": 1,
       "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.dvcCopies",
+      "file": "ZeroHook.ps1",
+      "find": "\"Found the driver's copy and $($gameCopies.Count) cop$(if ($gameCopies.Count -eq 1) { 'y' } else { 'ies' }) shipped with your games.\"",
+      "replace": "\"ドライバのコピーと、ゲームに同梱された $($gameCopies.Count) 個のコピーが見つかりました。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
     }
   ]
 }

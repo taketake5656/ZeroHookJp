@@ -25354,6 +25354,556 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "log.p2.301",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDebugMode",
+      "en": "Detailed logging is on until $($Script:DebugExpiresUtc.ToLocalTime().ToString('yyyy-MM-dd HH:mm')). Reproduce the problem, then click Save Report.",
+      "ja": "$($Script:DebugExpiresUtc.ToLocalTime().ToString('yyyy-MM-dd HH:mm')) まで、詳しいログを記録します。問題を再現してから、「レポートを保存」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.302",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Restore-UnlistedVulkanLayers",
+      "en": "$($t.LogName) - an earlier version turned this layer off because of the folder it is in; ZeroHook leaves it alone now",
+      "ja": "$($t.LogName) - 以前のバージョンがフォルダを理由にオフにしたレイヤです。今の ZeroHook はこのレイヤに触れません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.303",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Restore-ArmouryCrateSeKept",
+      "en": "$($t.LogName) - put back, Armoury Crate SE needs it",
+      "ja": "$($t.LogName) - Armoury Crate SE に必要なため、元に戻しました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.304",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleStartMenuShortcut",
+      "en": "ZeroHook is in your Start menu now. Right-click it there to pin it to Start or the taskbar. It starts ZeroHook's own copy in $LocalInstallDir, which ZeroHook keeps up to date.",
+      "ja": "ZeroHook をスタートメニューに追加しました。右クリックすると、スタートやタスクバーにピン留めできます。起動するのは $LocalInstallDir にある ZeroHook のコピーで、ZeroHook が最新の状態に保ちます。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.305",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleStartMenuShortcut",
+      "en": "ZeroHook's Start menu shortcut was removed. A button you pinned to the taskbar or Start stays until you unpin it.",
+      "ja": "ZeroHook のスタートメニューのショートカットを削除しました。タスクバーやスタートにピン留めしたボタンは、ピン留めを外すまで残ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.306",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "ZeroHook v$label is available.",
+      "ja": "ZeroHook v$label が公開されています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.307",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Complete-UpdateCheck",
+      "en": "ZeroHook v$label is available. Click 'Update available' at the top to install it.",
+      "ja": "ZeroHook v$label が公開されています。上部の「更新があります」をクリックするとインストールできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.308",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "v$label could not be installed automatically; nothing was changed. Click 'Update available' at the top to try again. ($errCtx)",
+      "ja": "v$label を自動でインストールできませんでした。何も変更されていません。上部の「更新があります」をクリックして、もう一度試してください。($errCtx)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.309",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "Installing ZeroHook v$label automatically. ZeroHook will restart in a moment...",
+      "ja": "ZeroHook v$label を自動でインストールしています。まもなく ZeroHook が再起動します…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.310",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-InstallUpdate",
+      "en": "v$LabelText could not be installed automatically; nothing was changed. Click 'Update available' at the top to try again. ($ErrMessage)",
+      "ja": "v$LabelText を自動でインストールできませんでした。何も変更されていません。上部の「更新があります」をクリックして、もう一度試してください。($ErrMessage)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.311",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleCheckForUpdates",
+      "en": "ZeroHook will check GitHub for a newer version when it opens.",
+      "ja": "ZeroHook を開いたときに、GitHub で新しいバージョンを確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.312",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleCheckForUpdates",
+      "en": "ZeroHook will not contact GitHub on its own. Click 'Check for updates' at the top whenever you want to check.",
+      "ja": "ZeroHook が自分から GitHub に接続することはありません。確認したいときは、上部の「更新を確認」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.313",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAutoInstallUpdates",
+      "en": "Updates will install automatically when ZeroHook opens. ZeroHook restarts by itself when one is installed. Auto-Run also updates its own copy at sign-in, so new blocks apply even if you don't open ZeroHook.",
+      "ja": "ZeroHook を開いたときに、更新を自動でインストールします。インストールしたら ZeroHook は自動で再起動します。自動実行もサインイン時に自身のコピーを更新するので、ZeroHook を開かなくても新しいブロックが適用されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.314",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAutoInstallUpdates",
+      "en": "ZeroHook will ask before installing updates.",
+      "ja": "更新をインストールする前に確認します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.315",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ExportProfile",
+      "en": "Exported ZeroHook profile ($(@($prof.Exclusions).Count) exclusions, options, tweaks, launchers and RGB protector choices) to $(Hide-Username $dlg.FileName).",
+      "ja": "ZeroHook のプロファイル（除外 $(@($prof.Exclusions).Count) 件、オプション、調整、ランチャ、RGB プロテクタの選択）を $(Hide-Username $dlg.FileName) にエクスポートしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.316",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ImportProfile",
+      "en": "Imported ZeroHook profile ($($importedExcl.Count) exclusions, $($validTweaks.Count) Windows tweaks, $($validLaunchers.Count) Game launchers). Click Block Everything when ready to apply.",
+      "ja": "ZeroHook のプロファイル（除外 $($importedExcl.Count) 件、Windows の調整 $($validTweaks.Count) 件、ゲームランチャ $($validLaunchers.Count) 件）をインポートしました。適用する準備ができたら、「すべてブロック」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.317",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleRgbProtector",
+      "en": "RGB protector is off. Your RGB apps stay blocked and are no longer started at sign-in.",
+      "ja": "RGB プロテクタをオフにしました。RGB アプリはブロックされたままで、サインイン時に起動しなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.318",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleRgbProtector",
+      "en": "About a minute after you sign in, Auto-Run starts your RGB apps, waits while they set your lighting, then closes them.",
+      "ja": "サインインの約 1 分後に、自動実行が RGB アプリを起動し、ライティングが設定されるのを待ってから閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.319",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleRgbProtector",
+      "en": "No ticked RGB app was found on this PC (supported: $(@($RgbProtectorProfiles.Values | ForEach-Object { $_.Name }) -join ', ')). Check the list in the RGB protector window.",
+      "ja": "チェックした RGB アプリがこの PC に見つかりませんでした（対応アプリ：$(@($RgbProtectorProfiles.Values | ForEach-Object { $_.Name }) -join ', ')）。RGB プロテクタのウィンドウで一覧を確認してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.320",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleRgbProtector",
+      "en": "$($a.Name) - on your Exclusions List, so it already starts with Windows",
+      "ja": "$($a.Name) - 除外リストにあるため、すでに Windows と一緒に起動します",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.321",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleRgbProtector",
+      "en": "$($a.Name) - closes after $($a.Wait)s",
+      "ja": "$($a.Name) - $($a.Wait) 秒後に閉じます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.322",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleRgbProtector",
+      "en": "Auto-Run is off. RGB protector runs as part of Auto-Run, so turn Auto-Run on as well.",
+      "ja": "自動実行がオフです。RGB プロテクタは自動実行の一部として動くので、自動実行もオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.323",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleRgbProtector",
+      "en": "Animated effects, and devices that need the app running (many keyboards and mice), go back to their own default when the app closes. Use Test now in the RGB protector window to see the result.",
+      "ja": "アニメーションの効果と、アプリの実行が必要なデバイス（多くのキーボードやマウス）は、アプリが閉じると、デバイス自身の既定の状態に戻ります。結果は、RGB プロテクタのウィンドウの「今すぐテスト」で確認できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.324",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleSteamFossilize",
+      "en": "Steam Fossilize is blocked from the next Block action or Auto-Run.",
+      "ja": "次のブロックの操作か自動実行から、Steam Fossilize をブロックします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.325",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleSteamFossilize",
+      "en": "Removes any per-frame cost from Steam's pipeline-use recording. Steam stops collecting shader data for these games.",
+      "ja": "Steam のパイプラインの使用の記録による、フレームごとの負荷をなくします。Steam は、これらのゲームのシェーダのデータを集めなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.326",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleSteamFossilize",
+      "en": "Steam Fossilize is no longer blocked. Restoring anything blocked earlier...",
+      "ja": "Steam Fossilize のブロックを解除しました。以前にブロックしたものを元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.327",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleSteamFossilize",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.328",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleOptionalCategory",
+      "en": "No longer blocked. Restoring anything blocked earlier...",
+      "ja": "ブロックを解除しました。以前にブロックしたものを元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.329",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleOptionalCategory",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.330",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Blocking NVIDIA's telemetry library (NvTelemetryAPI64.dll and its bridge) so DLSS can't load it into your games...",
+      "ja": "DLSS が NVIDIA のテレメトリのライブラリ（NvTelemetryAPI64.dll とそのブリッジ）をゲームに読み込めないように、ブロックしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.331",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "No NVIDIA telemetry DLLs found.",
+      "ja": "NVIDIA のテレメトリの DLL は見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.332",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Restarted NVIDIA's background service, so it no longer uses the library: the NVIDIA app won't open while this is on. To use it again, untick this. Games that are already running keep the library until you close them. DLSS keeps working.",
+      "ja": "NVIDIA のバックグラウンドのサービスを再起動したため、サービスはこのライブラリを使わなくなりました。このオプションがオンの間は、NVIDIA アプリは開きません。使うときはチェックを外してください。すでに実行中のゲームは、閉じるまでライブラリを使い続けます。DLSS はそのまま動きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.333",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Restart Windows: programs that already loaded it keep it until then. DLSS keeps working. $nvTip",
+      "ja": "Windows を再起動してください。すでに読み込んだプログラムは、それまで使い続けます。DLSS はそのまま動きます。$nvTip",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.334",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "NVIDIA's telemetry library is no longer blocked. Restoring anything blocked earlier...",
+      "ja": "NVIDIA のテレメトリのライブラリのブロックを解除しました。以前にブロックしたものを元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.335",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.336",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Restarted NVIDIA's background service: the NVIDIA app opens again.",
+      "ja": "NVIDIA のバックグラウンドのサービスを再起動しました。NVIDIA アプリが再び開くようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.337",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleNvTelemetry",
+      "en": "Restart your PC: the NVIDIA app opens again after a restart.",
+      "ja": "PC を再起動してください。再起動すると、NVIDIA アプリが再び開くようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.338",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDeepDvc",
+      "en": "Blocking NVIDIA's RTX Dynamic Vibrance plugin so games can't load it with DLSS...",
+      "ja": "DLSS と一緒にゲームに読み込まれないように、NVIDIA の RTX Dynamic Vibrance のプラグインをブロックしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.339",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDeepDvc",
+      "en": "No RTX Dynamic Vibrance plugin found.",
+      "ja": "RTX Dynamic Vibrance のプラグインは見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.340",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDeepDvc",
+      "en": "Restart any game that is open. DLSS, Frame Generation and Reflex should keep working. If a game shows an error or won't start, untick this. Using Steam's 'Verify integrity of game files' may re-download a blocked RTX Dynamic Vibrance .dll in the game folder; Block Everything and Auto-Run block it again. A driver update can download a new copy, and newly installed games are checked automatically on Block Everything, Auto-Run and Full Rescan.",
+      "ja": "開いているゲームを再起動してください。DLSS、フレーム生成、Reflex はそのまま動くはずです。ゲームでエラーが出たり起動しなかったりする場合は、このチェックを外してください。Steam の「ゲームファイルの整合性を確認」を使うと、ゲームのフォルダにあるブロック済みの RTX Dynamic Vibrance の .dll がダウンロードし直されることがありますが、「すべてブロック」と自動実行で再びブロックされます。ドライバの更新で新しいコピーが入ることもあります。新しくインストールしたゲームは、「すべてブロック」、自動実行、「すべて再スキャン」のときに自動で確認されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.341",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDeepDvc",
+      "en": "RTX Dynamic Vibrance is no longer blocked. Restoring anything blocked earlier...",
+      "ja": "RTX Dynamic Vibrance のブロックを解除しました。以前にブロックしたものを元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.342",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleDeepDvc",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.343",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAmdOverlay",
+      "en": "Blocking AMD's overlay hook (amdihk64.dll / amdihk32.dll) so it can't load into your games...",
+      "ja": "AMD のオーバーレイのフック（amdihk64.dll / amdihk32.dll）がゲームに読み込まれないように、ブロックしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.344",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAmdOverlay",
+      "en": "No AMD overlay DLLs found.",
+      "ja": "AMD のオーバーレイの DLL は見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.345",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAmdOverlay",
+      "en": "Restart Windows: AMD Software and any open game keep the copy they already loaded until then. AMD Software keeps working; its in-game overlay, metrics overlay and recording don't.",
+      "ja": "Windows を再起動してください。それまでは、AMD Software と開いているゲームは、すでに読み込んだものを使い続けます。AMD Software はそのまま動きますが、ゲーム内のオーバーレイ、メトリクスのオーバーレイ、録画は使えなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.346",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAmdOverlay",
+      "en": "AMD's overlay hook is no longer blocked. Restoring anything blocked earlier...",
+      "ja": "AMD のオーバーレイのフックのブロックを解除しました。以前にブロックしたものを元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.347",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleAmdOverlay",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.348",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleBonjour",
+      "en": "Blocking Bonjour's network name lookup add-on (mdnsNSP.dll) so Windows can't load it into your games...",
+      "ja": "Windows が Bonjour のネットワークの名前解決のアドオン（mdnsNSP.dll）をゲームに読み込まないように、ブロックしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.349",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleBonjour",
+      "en": "Bonjour's add-on wasn't found.",
+      "ja": "Bonjour のアドオンは見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.350",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleBonjour",
+      "en": "Restart your games: a program that is running keeps the copy it already loaded. iTunes, iCloud and Bonjour printing keep working.",
+      "ja": "ゲームを再起動してください。実行中のプログラムは、すでに読み込んだものを使い続けます。iTunes、iCloud、Bonjour の印刷はそのまま使えます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.351",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleBonjour",
+      "en": "Bonjour's add-on is no longer blocked. Restoring anything blocked earlier...",
+      "ja": "Bonjour のアドオンのブロックを解除しました。以前にブロックしたものを元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.352",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleBonjour",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.353",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Enable-AutoRunAfterBlock",
+      "en": "You turned Auto-Run off, so Steam and app updates will turn some of these back on. Click Auto-Run (above this log) to re-apply your blocks a minute after every sign-in.",
+      "ja": "自動実行をオフにしたため、Steam やアプリの更新で、一部が再びオンに戻ります。このログの上の「自動実行」をクリックすると、サインインのたびに 1 分後にブロックを再適用します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.354",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Enable-AutoRunAfterBlock",
+      "en": "Could not turn Auto-Run on ($errCtx). Click Auto-Run (above this log) to try again.",
+      "ja": "自動実行をオンにできませんでした ($errCtx)。このログの上の「自動実行」をクリックして、もう一度試してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.355",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Could not create scheduled task '$(Hide-Username $taskShown)': $errCtx",
+      "ja": "タスク '$(Hide-Username $taskShown)' を作成できませんでした：$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
