@@ -495,6 +495,22 @@
       "replace": "\"保存しました：$($OptionalBlockCategories[$key].Label) を$(if ($on) { 'オン' } else { 'オフ' })にしました。\"",
       "count": 1,
       "reason": "埋め込みの文字列を含むため、行全体をパッチで訳す"
+    },
+    {
+      "id": "log.sWord",
+      "file": "ZeroHook.ps1",
+      "find": "$sWord = if ($selCountNow -eq 1) { \"item\" } else { \"items\" }",
+      "replace": "$sWord = \"件\"",
+      "count": 1,
+      "reason": "件数の単位を日本語にする（英語の複数形を使わない）"
+    },
+    {
+      "id": "log.wasOff",
+      "file": "ZeroHook.ps1",
+      "find": "\"$($wasOff.Count) item$(if ($wasOff.Count -ne 1) { 's were' } else { ' was' }) already off before ZeroHook and stay$(if ($wasOff.Count -eq 1) { 's' }) off. Restore Selected... can switch $(if ($wasOff.Count -ne 1) { 'them' } else { 'it' }) on.\"",
+      "replace": "\"$($wasOff.Count) 件は ZeroHook を使う前からオフだったため、オフのままです。「選んで元に戻す…」でオンにできます。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
     }
   ]
 }

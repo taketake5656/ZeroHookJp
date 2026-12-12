@@ -23694,6 +23694,346 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "log.p2.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-TaskStillRunningNote",
+      "en": " - its program keeps running until it closes or Windows restarts",
+      "ja": " - プログラムは、閉じるか Windows を再起動するまで動き続けます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockOptionalTargets",
+      "en": " - still running until the app closes or Windows restarts",
+      "ja": " - アプリを閉じるか Windows を再起動するまで動き続けます",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockTargets",
+      "en": "Armoury Crate SE's services and ROG Screen Manager: the Command Center and Armoury Crate buttons need them",
+      "ja": "Armoury Crate SE のサービスと ROG Screen Manager：Command Center と Armoury Crate のボタンに必要です",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockOverlaysOnly",
+      "en": "Blocking overlay/hook DLLs, Vulkan layers, and Game Bar/DVR (respecting exclusions)...",
+      "ja": "オーバーレイ/フックの DLL、Vulkan のレイヤ、Game Bar/DVR をブロックしています（除外リストを考慮）…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockEverything",
+      "en": "Applying full overlay, Vulkan, Game Bar, service, and startup blocks (respecting exclusions)...",
+      "ja": "オーバーレイ、Vulkan、Game Bar、サービス、スタートアップをすべてブロックしています（除外リストを考慮）…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BlockEverything",
+      "en": "$(Join-NameList @($keep.Kept)): on your Exclusions List now, so they keep working. Exclusions List... changes this.",
+      "ja": "$(Join-NameList @($keep.Kept))：除外リストに入っているため、そのまま使えます。「除外リスト…」で変更できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Putting back the DLLs, Vulkan layers, Game Bar/DVR, services, startup items and settings ZeroHook blocked...",
+      "ja": "ZeroHook がブロックした DLL、Vulkan のレイヤ、Game Bar/DVR、サービス、スタートアップの項目、設定を元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Scheduled task '$autoRunName' deleted.",
+      "ja": "タスク '$autoRunName' を削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Could not remove '$autoRunName': $errCtx",
+      "ja": "'$autoRunName' を削除できませんでした：$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Scheduled task '$LauncherReapplyTaskName' deleted.",
+      "ja": "タスク '$LauncherReapplyTaskName' を削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Could not remove '$LauncherReapplyTaskName': $errCtx",
+      "ja": "'$LauncherReapplyTaskName' を削除できませんでした：$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Power percent polling restored ($($abRes.Changed -join ', ')) in Profiles\\MSIAfterburner.cfg.",
+      "ja": "Power percent の取得を元に戻しました（Profiles\\MSIAfterburner.cfg の $($abRes.Changed -join ', ')）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Power percent polling was disabled by ZeroHook, but MSI Afterburner is running - click [Restore Power percent] under MSI AFTERBURNER (or close Afterburner and run Restore Everything again) to put it back.",
+      "ja": "Power percent の取得は ZeroHook がオフにしましたが、MSI Afterburner が実行中です。元に戻すには、MSI AFTERBURNER の下の [Restore Power percent] をクリックしてください（または Afterburner を閉じて、もう一度「すべて元に戻す」を実行してください）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "$($t.LogName) - left as it was",
+      "ja": "$($t.LogName) - そのままにしました",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Windows Defender exclusions were not removed: $($defRes.Message)",
+      "ja": "Windows Defender の除外は削除されませんでした：$($defRes.Message)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Removed $($defRes.Removed) of $($defRes.Total) Windows Defender exclusions added through ZeroHook. Not removed: $(Hide-Username ($defRes.Errors -join '; '))",
+      "ja": "ZeroHook で追加した Windows Defender の除外を、$($defRes.Total) 件中 $($defRes.Removed) 件削除しました。削除できなかったもの：$(Hide-Username ($defRes.Errors -join '; '))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Removed $($defRes.Removed) Windows Defender exclusion$(if ($defRes.Removed -ne 1) { 's' }) added through ZeroHook.",
+      "ja": "ZeroHook で追加した Windows Defender の除外を $($defRes.Removed) 件削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Windows Defender exclusions were not removed: $errCtx",
+      "ja": "Windows Defender の除外は削除されませんでした：$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Took $($gameListRes.Removed) of $($gameListRes.Total) games off Windows' Game Mode list. Not removed: $(Hide-Username (@($gameListRes.Errors) -join ' '))",
+      "ja": "Windows のゲームモードの一覧から、$($gameListRes.Total) 個中 $($gameListRes.Removed) 個のゲームを外しました。外せなかったもの：$(Hide-Username (@($gameListRes.Errors) -join ' '))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "Took $($gameListRes.Removed) game$(if ($gameListRes.Removed -ne 1) { 's' }) ZeroHook added off Windows' Game Mode list.",
+      "ja": "ZeroHook が追加した $($gameListRes.Removed) 個のゲームを、Windows のゲームモードの一覧から外しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-RestoreEverything",
+      "en": "The games ZeroHook added were not taken off Windows' Game Mode list: $errCtx",
+      "ja": "ZeroHook が追加したゲームを、Windows のゲームモードの一覧から外せませんでした：$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Scheduled task '$(Hide-Username $removedName)' deleted.",
+      "ja": "タスク '$(Hide-Username $removedName)' を削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Scheduled task '$LauncherReapplyTaskName' deleted.",
+      "ja": "タスク '$LauncherReapplyTaskName' を削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Auto-Run stays on for $otherCount other Windows account$(if ($otherCount -ne 1) { 's' }) on this PC. Each account has its own.",
+      "ja": "この PC のほかの $otherCount 個の Windows アカウントでは、自動実行はオンのままです。自動実行はアカウントごとに設定されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Could not remove scheduled task '$(Hide-Username $taskShown)': $errCtx",
+      "ja": "タスク '$(Hide-Username $taskShown)' を削除できませんでした：$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Scheduled task '$(Hide-Username \"$Script:LastAutoRunTaskName\")' will re-apply only your $selCountNow selected $sWord 60 s after each sign-in (respects the Exclusions List).",
+      "ja": "タスク '$(Hide-Username \"$Script:LastAutoRunTaskName\")' は、サインインのたびに 60 秒後に、選んだ $selCountNow $sWord だけを再適用します（除外リストを考慮）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Unselected items stay untouched. Block Selected... and Restore Selected... update this list automatically; Block Everything switches Auto-Run back to everything.",
+      "ja": "選んでいない項目はそのままです。「選んでブロック…」と「選んで元に戻す…」でこの一覧は自動で更新され、「すべてブロック」を使うと、自動実行は再びすべてを対象にします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.28",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Scheduled task '$(Hide-Username \"$Script:LastAutoRunTaskName\")' will re-apply your blocks 60 s after each sign-in (respects the Exclusions List).",
+      "ja": "タスク '$(Hide-Username \"$Script:LastAutoRunTaskName\")' は、サインインのたびに 60 秒後にブロックを再適用します（除外リストを考慮）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.29",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Steam, Epic, GOG Galaxy, EA app, Ubisoft Connect and Discord",
+      "ja": "Steam、Epic、GOG Galaxy、EA app、Ubisoft Connect、Discord",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.30",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": " (selected items only)",
+      "ja": "（選んだ項目のみ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.31",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Scheduled task '$LauncherReapplyTaskName' will re-apply $lblText overlay and Vulkan layer blocks 20 s after they start$lrSuffix.",
+      "ja": "タスク '$LauncherReapplyTaskName' は、$lblText が起動してから 20 秒後に、オーバーレイと Vulkan のレイヤのブロックを再適用します$lrSuffix。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.32",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ToggleTask",
+      "en": "Your last Block was Block Overlay Hooks Only, so Auto-Run re-applies only the overlay hooks and leaves services, startup apps and tasks alone. Block Everything makes it re-apply everything.",
+      "ja": "前回のブロックは「オーバーレイのフックだけブロック」だったため、自動実行はオーバーレイのフックだけを再適用し、サービス、スタートアップのアプリ、タスクには触れません。「すべてブロック」を使うと、すべてを再適用するようになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.33",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "Everything ZeroHook found on this PC that it blocks, and how much of it is blocked now:`n",
+      "ja": "ZeroHook がこの PC で見つけた、ブロックの対象になるものと、そのうち今ブロックしているものの数：`n",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.34",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-TotalLine",
+      "en": "`n`nNot counted: items on your Exclusions List and items whose option is unticked.",
+      "ja": "`n`n数えないもの：除外リストの項目と、オプションのチェックを外した項目。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }
