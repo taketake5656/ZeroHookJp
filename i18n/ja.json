@@ -25904,6 +25904,366 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "log.p2.401",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Putting back $($selected.Count) selected item(s)...",
+      "ja": "選んだ $($selected.Count) 件を元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.402",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Removed the last item(s) from Auto-Run's selected list (0 selected items left). Auto-Run will leave everything alone until you block items again or switch Auto-Run to everything.",
+      "ja": "自動実行の選択リストから最後の項目を外しました（残りは 0 件）。再び項目をブロックするか、自動実行の対象をすべてに切り替えるまで、自動実行は何も変更しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.403",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Auto-Run is ON: restored items are blocked again at the next sign-in unless you also add them to the Exclusions List.",
+      "ja": "自動実行がオンです。元に戻した項目は、除外リストにも追加しない限り、次のサインイン時に再びブロックされます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.404",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveRestoreDialog",
+      "en": "Auto-Run is ON: the overlay hooks you restored are blocked again at the next sign-in unless you also add them to the Exclusions List. Your last Block was Block Overlay Hooks Only, so it leaves the rest alone.",
+      "ja": "自動実行がオンです。元に戻したオーバーレイのフックは、除外リストにも追加しない限り、次のサインイン時に再びブロックされます。前回のブロックは「オーバーレイのフックだけブロック」だったため、それ以外には触れません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.405",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Blocking $($selected.Count) selected item(s)...",
+      "ja": "選んだ $($selected.Count) 件をブロックしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.406",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Added $($selected.Count) $aWord to Auto-Run's selected list ($($updatedSel.Count) selected $tWord total). Auto-Run will keep them blocked at sign-in and leave unselected items alone.",
+      "ja": "$($selected.Count) $aWord を自動実行の選択リストに追加しました（選択は合計 $($updatedSel.Count) $tWord）。自動実行は、サインイン時にこれらをブロックし続け、選んでいない項目には触れません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.407",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SelectiveBlockDialog",
+      "en": "Added $($selected.Count) $aWord to your selected list ($($updatedSel.Count) total), but Auto-Run is off so Steam and app updates can turn some of these back on. Click Auto-Run: OFF above to turn it on.",
+      "ja": "$($selected.Count) $aWord を選択リストに追加しました（合計 $($updatedSel.Count) 件）。ただし自動実行がオフなので、Steam やアプリの更新で一部が再びオンに戻ることがあります。上の「自動実行：OFF」をクリックしてオンにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.408",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "$($excludedIds.Count) item(s) are excluded from blocking.",
+      "ja": "$($excludedIds.Count) 件をブロックの対象から外しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.409",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "$($t.LogName) - left as it was. Restore Selected... can switch it on.",
+      "ja": "$($t.LogName) - そのままにしました。「選んで元に戻す…」でオンにできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.410",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "$($t.LogName) - still active; it is blocked on the next Block action.",
+      "ja": "$($t.LogName) - まだ有効です。次のブロックの操作でブロックされます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.411",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ExclusionsDialog",
+      "en": "No system changes were needed.",
+      "ja": "システムの変更は必要ありませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.412",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "$name no longer starts with Windows.",
+      "ja": "$name は Windows と一緒に起動しなくなりました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.413",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "$name may start with Windows again.",
+      "ja": "$name は再び Windows と一緒に起動することがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.414",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "$name started with Windows again. It is switched off now.",
+      "ja": "$name が再び Windows と一緒に起動するようになっていたため、オフにしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.415",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Games still open their launcher when you start them.",
+      "ja": "ゲームを起動すると、ランチャはこれまでどおり開きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.416",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-GameLaunchersWindow",
+      "en": "Nothing changed.",
+      "ja": "変更はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.417",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ControllerSetKeepState",
+      "en": "All matching items were already active.",
+      "ja": "該当する項目は、すべてすでに有効でした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.418",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ControllerSetKeepState",
+      "en": "$($t.LogName) - left as it was. Restore Selected... can switch it on.",
+      "ja": "$($t.LogName) - そのままにしました。「選んで元に戻す…」でオンにできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.419",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ControllerSetKeepState",
+      "en": "Restart Steam (and any running game) so Steam Input picks up the change.",
+      "ja": "Steam Input に変更を反映させるため、Steam（と実行中のゲーム）を再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.420",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ControllerSetKeepState",
+      "en": "Removed $label from your Exclusions List. Blocking...",
+      "ja": "$label を除外リストから外しました。ブロックしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.421",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-ControllerSetKeepState",
+      "en": "Matching items were already blocked.",
+      "ja": "該当する項目は、すでにブロックされていました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.422",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "$name - putting back how it was before ZeroHook.",
+      "ja": "$name - ZeroHook を使う前の状態に戻しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.423",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "$name was back on default; applied again.",
+      "ja": "$name が既定に戻っていたため、もう一度適用しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.424",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Restart Windows for FTH, MMCSS, network adapter or Long Paths changes to take full effect.",
+      "ja": "FTH、MMCSS、ネットワークアダプタ、Long Paths の変更を完全に反映させるには、Windows を再起動してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.425",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-WindowsTweaksWindow",
+      "en": "Nothing changed.",
+      "ja": "変更はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.426",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-RgbResultLog",
+      "en": "No ticked RGB app was found on this PC.",
+      "ja": "チェックした RGB アプリがこの PC に見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.427",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "Its items were already off.",
+      "ja": "項目はすでにオフでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.428",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "$($p.Name) is now ticked in RGB protector.",
+      "ja": "RGB プロテクタで $($p.Name) にチェックを付けました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.429",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-MoveRgbAppToProtector",
+      "en": "$($p.Name) is still running now; close it (or restart Windows) to free its memory, and close it before using Test now.",
+      "ja": "$($p.Name) はまだ実行中です。メモリを解放するには閉じてください（または Windows を再起動してください）。「今すぐテスト」を使う前にも閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.430",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Blocking NZXT CAM. If your fans or pump depend on CAM, untick this again.",
+      "ja": "NZXT CAM をブロックしています。ファンやポンプが CAM に依存している場合は、このチェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.431",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "NZXT CAM is no longer blocked. Restoring anything blocked earlier...",
+      "ja": "NZXT CAM のブロックを解除しました。以前にブロックしたものを元に戻しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.432",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.433",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Starting $(@($chosen | ForEach-Object { $_.Name }) -join ', '). They are closed again after up to $maxWait s.",
+      "ja": "$(@($chosen | ForEach-Object { $_.Name }) -join ', ') を起動しています。最大 $maxWait 秒後に、もう一度閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.434",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Your lights now show what your devices keep without the app. That is what you will see after sign-in.",
+      "ja": "ライトは、アプリなしでデバイスが保持する状態になりました。サインイン後もこの状態になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.435",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorWindow",
+      "en": "Nothing was tested: no app was started and closed again, so your lights still show what they did before.",
+      "ja": "テストしたものはありません。起動して閉じたアプリがないため、ライトは前の状態のままです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.436",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-RgbProtectorOffer",
+      "en": "Using RGB lighting? RGB protector, in the More row below the Block checkboxes, sets it after every sign-in: it starts your RGB apps, lets them set the lighting and closes them again.",
+      "ja": "RGB ライティングを使っていますか？「ブロック」のチェックボックスの下にある「その他：」の行の「RGB プロテクタ」を使うと、サインインのたびにライティングを設定できます。RGB アプリを起動し、ライティングを設定させてから、もう一度閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }

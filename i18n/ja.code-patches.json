@@ -639,6 +639,110 @@
       "replace": "\"ドライバのコピーと、ゲームに同梱された $($gameCopies.Count) 個のコピーが見つかりました。\"",
       "count": 1,
       "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.ctlLead",
+      "file": "ZeroHook.ps1",
+      "find": "$lead = if ($kinds.Count -eq 1) { \"A $($kinds[0]) controller is connected\" } else { \"$(Join-NameList $names) controllers are connected\" }",
+      "replace": "$lead = if ($kinds.Count -eq 1) { \"$(if ($kinds[0] -eq 'non-Xbox') { 'Xbox 以外' } else { $kinds[0] }) のコントローラが接続されています\" } else { \"$(Join-NameList $names) のコントローラが接続されています\" }",
+      "count": 1,
+      "reason": "コントローラの通知を日本語にする"
+    },
+    {
+      "id": "log.ctlNames",
+      "file": "ZeroHook.ps1",
+      "find": "{ \"other non-Xbox\" }",
+      "replace": "{ \"その他の Xbox 以外\" }",
+      "count": 1,
+      "reason": "コントローラの種類名を日本語にする"
+    },
+    {
+      "id": "log.ctlMsg",
+      "file": "ZeroHook.ps1",
+      "find": "\"$lead. In Steam games that only support Xbox controllers, $it work$(if ($kinds.Count -eq 1) { 's' }) through Steam Input, which needs the Steam overlay, and ZeroHook blocks the overlay. If $it stop$(if ($kinds.Count -eq 1) { 's' }) working in a game, click More: Controllers to keep the Steam overlay with one click (or use Exclusions List... > Steam overlay). Xbox controllers and games with Steam Input off aren't affected.\"",
+      "replace": "\"$lead。Xbox のコントローラにしか対応していない Steam のゲームでは、Steam Input を通して動きます。Steam Input には Steam オーバーレイが必要ですが、ZeroHook はオーバーレイをブロックします。ゲームでコントローラが動かなくなった場合は、「その他：」の「コントローラ」をクリックすると、1 クリックで Steam オーバーレイを残せます（または「除外リスト…」>「Steam オーバーレイ」）。Xbox のコントローラと、Steam Input がオフのゲームには影響しません。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.rWord",
+      "file": "ZeroHook.ps1",
+      "find": "$rWord = if ($selected.Count -eq 1) { \"item\" } else { \"items\" }",
+      "replace": "$rWord = \"件\"",
+      "count": 1,
+      "reason": "件数の単位を日本語にする"
+    },
+    {
+      "id": "log.lWord",
+      "file": "ZeroHook.ps1",
+      "find": "$lWord = if ($remainingSel.Count -eq 1) { \"item\" } else { \"items\" }",
+      "replace": "$lWord = \"件\"",
+      "count": 1,
+      "reason": "件数の単位を日本語にする"
+    },
+    {
+      "id": "log.aWordSel",
+      "file": "ZeroHook.ps1",
+      "find": "$aWord = if ($selected.Count -eq 1) { \"item\" } else { \"items\" }",
+      "replace": "$aWord = \"件\"",
+      "count": 1,
+      "reason": "件数の単位を日本語にする"
+    },
+    {
+      "id": "log.tWord",
+      "file": "ZeroHook.ps1",
+      "find": "$tWord = if ($updatedSel.Count -eq 1) { \"item\" } else { \"items\" }",
+      "replace": "$tWord = \"件\"",
+      "count": 1,
+      "reason": "件数の単位を日本語にする"
+    },
+    {
+      "id": "log.removedSel",
+      "file": "ZeroHook.ps1",
+      "find": "\"Removed $($selected.Count) restored $rWord from Auto-Run's selected list ($($remainingSel.Count) selected $lWord left). Auto-Run will not re-block $(if ($selected.Count -eq 1) { 'it' } else { 'them' }) at sign-in.\"",
+      "replace": "\"元に戻した $($selected.Count) $rWord を、自動実行の選択リストから外しました（残りは $($remainingSel.Count) $lWord）。自動実行は、サインイン時にこれらを再びブロックしません。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.ctlAdded",
+      "file": "ZeroHook.ps1",
+      "find": "\"Added $label ($($targetIds.Count) item$(if ($targetIds.Count -ne 1) { 's' })) to your Exclusions List.\"",
+      "replace": "\"$label（$($targetIds.Count) 件）を除外リストに追加しました。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.rgbRemovedNote",
+      "file": "ZeroHook.ps1",
+      "find": "\" (including $($otherMsiAll.Count) other MSI Center item$(if ($otherMsiAll.Count -ne 1) { 's' }))\"",
+      "replace": "\"（ほかの MSI Center の項目 $($otherMsiAll.Count) 件を含む）\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、パッチで訳す"
+    },
+    {
+      "id": "log.rgbMove",
+      "file": "ZeroHook.ps1",
+      "find": "\"Removed $($p.Name) from the Exclusions List ($removedLogCount item$(if ($removedLogCount -ne 1) { 's' })$removedNote). Blocking it so RGB protector can handle it...\"",
+      "replace": "\"$($p.Name) を除外リストから外しました（$removedLogCount 件$removedNote）。RGB プロテクタで扱えるように、ブロックしています…\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.rgbTestToo",
+      "file": "ZeroHook.ps1",
+      "find": "$testToo = if ($appliedCount -gt 0) { \" to test $openIt too\" } else { \"\" }",
+      "replace": "$testToo = if ($appliedCount -gt 0) { \"（これらもテストできます）\" } else { \"\" }",
+      "count": 1,
+      "reason": "文の一部を日本語にする"
+    },
+    {
+      "id": "log.rgbLeftOpen",
+      "file": "ZeroHook.ps1",
+      "find": "\"$(Join-NameList $leftOpen) $(if ($oneOpen) { 'was' } else { 'were' }) already running, so ZeroHook left $openIt open. Close $openIt and click Test now again$testToo.\"",
+      "replace": "\"$(Join-NameList $leftOpen) はすでに実行中だったため、ZeroHook は開いたままにしました。閉じてから、もう一度「今すぐテスト」をクリックしてください$testToo。\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
     }
   ]
 }
