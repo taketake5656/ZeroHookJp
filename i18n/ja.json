@@ -16814,6 +16814,1196 @@
       "count": 1,
       "status": "done",
       "note": ""
+    },
+    {
+      "id": "ars.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "item",
+      "ja": "件",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "items",
+      "ja": "件",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "What should Auto-Run re-apply at sign-in?",
+      "ja": "サインイン時に、自動実行で何を再適用しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "ZeroHook sees $BlockedCount $bWord you blocked and $ActiveCount other active $aWord under your ticked options.`n`n",
+      "ja": "チェックしたオプションの中に、あなたがブロックした項目が $BlockedCount $bWord、ほかに有効な項目が $ActiveCount $aWord あります。`n`n",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "- Keep only my $BlockedCount blocked $($bWord): Auto-Run only re-applies those $BlockedCount $bWord and leaves the other $ActiveCount alone. Using Block Selected... or Restore Selected... later updates this list automatically.`n`n",
+      "ja": "- 「ブロックした $BlockedCount $($bWord) だけ」：自動実行は、その $BlockedCount $bWord だけを再適用し、ほかの $ActiveCount 件には手を付けません。後で「選んでブロック…」や「選んで元に戻す…」を使うと、この一覧は自動で更新されます。`n`n",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "- Block everything (except Exclusions): Auto-Run blocks all $totalCount items under your ticked options (except your Exclusions List) at the next sign-in.",
+      "ja": "- 「すべてブロック」：次のサインイン時に、自動実行は、チェックしたオプションの $totalCount 件をすべてブロックします（除外リストの項目は除く）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "Keep only my $BlockedCount blocked $bWord",
+      "ja": "ブロックした $BlockedCount $bWord だけ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "Block everything",
+      "ja": "すべてブロック",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "$heading`n`n$body`n`nYes = Keep only my $BlockedCount blocked $bWord`nNo = Block everything except Exclusions`nCancel = Leave Auto-Run OFF",
+      "ja": "$heading`n`n$body`n`nはい = ブロックした $BlockedCount $bWord だけ`nいいえ = すべてブロック（除外リストの項目は除く）`nキャンセル = 自動実行をオフのままにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunScopeDialog",
+      "en": "Turn Auto-Run ON - ZeroHook",
+      "ja": "自動実行をオンにする - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ars.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-AutoRunScopeDialog",
+      "en": "Turn Auto-Run ON - ZeroHook",
+      "ja": "自動実行をオンにする - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "pn.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-PatchNotesWindow",
+      "en": "Patch notes - ZeroHook",
+      "ja": "更新履歴 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "pn.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-PatchNotesWindow",
+      "en": "What's new in ZeroHook",
+      "ja": "ZeroHook の新機能",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "pn.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-PatchNotesWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "pn.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-PatchNotesWindow",
+      "en": "You have v$AppDisplayVersion.",
+      "ja": "使用中のバージョン：v$AppDisplayVersion",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "os.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OverlayStatusWindow",
+      "en": "Overlay status - ZeroHook",
+      "ja": "オーバーレイの状態 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "os.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OverlayStatusWindow",
+      "en": "Overlay status",
+      "ja": "オーバーレイの状態",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "os.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OverlayStatusWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "os.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OverlayStatusWindow",
+      "en": "Rescan",
+      "ja": "再スキャン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "os.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-OverlayStatusWindow",
+      "en": "Apps usually ship only some of the listed names, so a few 'Not found' files are normal.",
+      "ja": "アプリに含まれるのは、一覧の名前の一部だけのことが多いので、「Not found」のファイルがいくつかあるのは普通です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "os.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OverlayStatusWindow",
+      "en": "Refreshing overlay status...",
+      "ja": "オーバーレイの状態を更新しています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "os.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-OverlayStatusWindow",
+      "en": "Rescanning overlays...",
+      "ja": "オーバーレイを再スキャンしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "KEPT (EXCLUDED)",
+      "ja": "維持（除外リスト）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "RECORDING OFF",
+      "ja": "録画オフ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Recording (Game DVR).",
+      "ja": "録画（Game DVR）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "$recordingText You keep it with the Exclusions List.",
+      "ja": "$recordingText 除外リストで残しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "$recordingText Block Everything or Block Overlay Hooks Only turns it off.",
+      "ja": "$recordingText 「すべてブロック」か「オーバーレイのフックだけブロック」でオフになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Controller's Xbox button opening Game Bar. You keep it with the Exclusions List (or More: Controllers).",
+      "ja": "コントローラの Xbox ボタンで Game Bar を開く機能。除外リスト（または「その他：」の「コントローラ」）で残しています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Controller's Xbox button opening Game Bar (Steam can use it instead; separate from Game DVR).",
+      "ja": "コントローラの Xbox ボタンで Game Bar を開く機能（代わりに Steam がボタンを使えます。Game DVR とは別の項目です）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Controller's Xbox button opening Game Bar. Block Everything turns it off.",
+      "ja": "コントローラの Xbox ボタンで Game Bar を開く機能。「すべてブロック」でオフになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Running in the background, blocked with the Game Bar background option.",
+      "ja": "バックグラウンドでの実行。「Game Bar のバックグラウンド」のオプションでブロックしています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Running in the background. Tick Game Bar background to stop it starting on its own.",
+      "ja": "バックグラウンドでの実行。勝手に起動しないようにするには、「Game Bar のバックグラウンド」にチェックを付けてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Running in the background: Game Bar background is ticked, but its Windows setting isn't in place. Block Everything sets it.",
+      "ja": "バックグラウンドでの実行：「Game Bar のバックグラウンド」にチェックがありますが、Windows の設定が反映されていません。「すべてブロック」で設定します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Running in the background: Windows didn't let ZeroHook set this on this PC.",
+      "ja": "バックグラウンドでの実行：この PC では、Windows がこの設定を ZeroHook に許可しませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Running in the background: not scanned yet. Click Rescan.",
+      "ja": "バックグラウンドでの実行：まだスキャンしていません。「再スキャン」を押してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Running now: $($gbRunning -join ', ').",
+      "ja": "実行中：$($gbRunning -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": " The block stops Game Bar starting on its own from the next sign-in; Win+G still opens it.",
+      "ja": " このブロックで、次のサインインから Game Bar が勝手に起動しなくなります。Win+G では引き続き開けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Not running now.",
+      "ja": "現在は実行されていません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "NO HOOK DLL",
+      "ja": "フック DLL なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "NO DLL FOUND",
+      "ja": "DLL なし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "APP NOT FOUND",
+      "ja": "アプリなし",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "BLOCKED $blocked/$($files.Count)",
+      "ja": "ブロック $blocked/$($files.Count)",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.21",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Discord's hook DLL isn't installed on this PC, so there is nothing for games to load.",
+      "ja": "この PC には Discord のフック DLL がインストールされていないので、ゲームに読み込まれるものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.22",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "The app folder exists, but none of these files were found: ",
+      "ja": "アプリのフォルダはありますが、次のファイルはどれも見つかりませんでした：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.23",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Nothing found in the folders ZeroHook searches. Looks for: ",
+      "ja": "ZeroHook が探すフォルダには何も見つかりませんでした。探すファイル：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.24",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Not found: $($missing -join ', ')",
+      "ja": "見つからないもの：$($missing -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.25",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Discord's in-game overlay is now a separate window on top of your game, not a DLL, so ZeroHook can't block it. To turn it off: Discord > User Settings > Game Overlay. It can also stop G-Sync / FreeSync and the borderless flip-model optimisation from working.",
+      "ja": "Discord のゲーム内オーバーレイは、今は DLL ではなくゲームの上に重なる別のウィンドウなので、ZeroHook ではブロックできません。オフにするには、Discord の「ユーザ設定」→「ゲームオーバーレイ」を使ってください。G-Sync / FreeSync や、ボーダーレスのフリップモデルの最適化が効かなくなることもあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.26",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": "Overlay DLLs found for $withDlls of $($OverlayApps.Count) apps.",
+      "ja": "$($OverlayApps.Count) 個のアプリのうち $withDlls 個で、オーバーレイの DLL が見つかりました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "osp.27",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-OverlayStatusPanel",
+      "en": " Installed but no DLL found: $($noDll -join ', ').",
+      "ja": " インストール済みだが DLL がないもの：$($noDll -join ', ')",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ShaderCacheCleanerWindow",
+      "en": "Shader Cache Cleaner - ZeroHook",
+      "ja": "シェーダキャッシュクリーナ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ShaderCacheCleanerWindow",
+      "en": "Shader Cache Cleaner",
+      "ja": "シェーダキャッシュクリーナ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ShaderCacheCleanerWindow",
+      "en": "Safely clear stale GPU shader caches after driver updates or game stutters. Close games first; locked files in use are skipped automatically and game saves/configs are never touched.",
+      "ja": "ドライバの更新後やゲームのカクつきのときに、古くなった GPU のシェーダキャッシュを安全に消去します。先にゲームを閉じてください。使用中でロックされたファイルは自動で飛ばし、ゲームのセーブデータや設定には触れません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ShaderCacheCleanerWindow",
+      "en": "Refresh",
+      "ja": "再読み込み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ShaderCacheCleanerWindow",
+      "en": "Clean Selected",
+      "ja": "選んだものを消去",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ShaderCacheCleanerWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ShaderCacheCleanerWindow",
+      "en": "Scanning shader caches...",
+      "ja": "シェーダキャッシュをスキャンしています…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Select one or more caches to clear.",
+      "ja": "消去するキャッシュを 1 つ以上選んでください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Selected: $selCnt cache(s), $selFiles file(s) ($(Format-ByteSizeShort -Bytes $selBytes)).",
+      "ja": "選択中：キャッシュ $selCnt 件、ファイル $selFiles 件 ($(Format-ByteSizeShort -Bytes $selBytes))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "No DirectX, NVIDIA, AMD, Intel or Steam shader cache folders were found.",
+      "ja": "DirectX、NVIDIA、AMD、Intel、Steam のシェーダキャッシュのフォルダは見つかりませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Nothing to clean.",
+      "ja": "消去するものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "$($t.SizeText) ($($t.FileCount) files)",
+      "ja": "$($t.SizeText)（$($t.FileCount) ファイル）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Shader Cache Cleaner - ZeroHook",
+      "ja": "シェーダキャッシュクリーナ - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Clear $($picked.Count) shader cache(s) ($(Format-ByteSizeShort -Bytes $pickBytes))?",
+      "ja": "シェーダキャッシュを $($picked.Count) 件 ($(Format-ByteSizeShort -Bytes $pickBytes)) 消去しますか？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "The following shader caches will be cleared:`n`n$pickNames`n`nGames will rebuild shaders cleanly on their next launch. Locked files currently in use by Windows or drivers are skipped safely.",
+      "ja": "次のシェーダキャッシュを消去します：`n`n$pickNames`n`nゲームは次回の起動時に、シェーダをきれいに作り直します。Windows やドライバが使用中でロックされたファイルは、安全に飛ばします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Clear caches",
+      "ja": "キャッシュを消去",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Cancel",
+      "ja": "キャンセル",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ShaderCacheCleanerWindow",
+      "en": "Cleared $totDel file(s) ($freedTxt freed$skipNote).",
+      "ja": "$totDel 個のファイルを消去しました（$freedTxt を解放$skipNote）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "DirectX Shader Cache (Windows)",
+      "ja": "DirectX のシェーダキャッシュ（Windows）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "Compiled DirectX 11/12 shaders cached by Windows. Rebuilds cleanly on next game launch.",
+      "ja": "Windows がキャッシュした、コンパイル済みの DirectX 11/12 のシェーダです。次回のゲームの起動時に、きれいに作り直されます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "NVIDIA DirectX shader cache. Safe to clear after driver updates or stuttering in DX12 games.",
+      "ja": "NVIDIA の DirectX のシェーダキャッシュです。ドライバの更新後や、DX12 のゲームでカクつくときに消去しても安全です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "NVIDIA OpenGL and Vulkan shader cache.",
+      "ja": "NVIDIA の OpenGL と Vulkan のシェーダキャッシュです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "NVIDIA Compute & OptiX Cache",
+      "ja": "NVIDIA の Compute と OptiX のキャッシュ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "NVIDIA OptiX ray-tracing and CUDA/Compute compiled shader caches.",
+      "ja": "NVIDIA の OptiX（レイトレーシング）と CUDA / Compute の、コンパイル済みのシェーダキャッシュです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "AMD Radeon Shader Cache",
+      "ja": "AMD Radeon のシェーダキャッシュ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "AMD DirectX, OpenGL and Vulkan shader caches (DxCache, DxcCache, GLCache, VkCache).",
+      "ja": "AMD の DirectX、OpenGL、Vulkan のシェーダキャッシュです（DxCache、DxcCache、GLCache、VkCache）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "Intel Graphics Shader Cache",
+      "ja": "Intel グラフィックスのシェーダキャッシュ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "Intel Arc / integrated graphics compiled shader cache.",
+      "ja": "Intel Arc / 内蔵グラフィックスの、コンパイル済みのシェーダキャッシュです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "Steam Shader Pre-Caching (optional)",
+      "ja": "Steam のシェーダの事前キャッシュ（任意）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "sc.t.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Get-ShaderCacheTargets",
+      "en": "Unticked by default - Steam re-downloads pre-caches on next launch. Only tick if Steam shaders are corrupted.",
+      "ja": "既定ではチェックなし。Steam は次回の起動時に事前キャッシュをダウンロードし直します。Steam のシェーダが壊れている場合だけチェックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Change History - ZeroHook",
+      "ja": "変更履歴 - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Change History",
+      "ja": "変更履歴",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Everything ZeroHook blocked, restored, updated or cleaned across GUI, Auto-Run and Launcher Reapply sessions (kept for 90 days in zerohook-changes.log).",
+      "ja": "画面での操作、自動実行、ランチャ起動時の再適用で、ZeroHook がブロック、元に戻す、更新、掃除したすべての記録です（zerohook-changes.log に 90 日間保存）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Search history...",
+      "ja": "履歴を検索…",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.05",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Open raw log",
+      "ja": "ログファイルを開く",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.06",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Copy visible",
+      "ja": "表示中の行をコピー",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.07",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Refresh",
+      "ja": "再読み込み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.x.08",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-ChangeHistoryWindow",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ChangeHistoryWindow",
+      "en": "Showing newest $maxShow of $($filtered.Count) matching ($($state.Entries.Count) total)",
+      "ja": "一致した $($filtered.Count) 件のうち新しい $maxShow 件を表示中（全 $($state.Entries.Count) 件）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ChangeHistoryWindow",
+      "en": "$($filtered.Count) of $($state.Entries.Count) entries",
+      "ja": "$($state.Entries.Count) 件中 $($filtered.Count) 件",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ChangeHistoryWindow",
+      "en": "No changes recorded in zerohook-changes.log yet.",
+      "ja": "zerohook-changes.log にはまだ変更の記録がありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ChangeHistoryWindow",
+      "en": "No entries match your filter.",
+      "ja": "絞り込みに一致する記録はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ChangeHistoryWindow",
+      "en": "Copied $($state.VisibleLines.Count) line(s).",
+      "ja": "$($state.VisibleLines.Count) 行をコピーしました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ChangeHistoryWindow",
+      "en": "Could not copy.",
+      "ja": "コピーできませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "ch.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-ChangeHistoryWindow",
+      "en": "No change log file yet.",
+      "ja": "変更履歴のファイルはまだありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.x.01",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-SteamFossilizeInfo",
+      "en": "Steam Fossilize - ZeroHook",
+      "ja": "Steam Fossilize - ZeroHook",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.x.02",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-SteamFossilizeInfo",
+      "en": "What it does, and why ZeroHook blocks it",
+      "ja": "何をするものか、ZeroHook がなぜブロックするのか",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.x.03",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-SteamFossilizeInfo",
+      "en": "Close",
+      "ja": "閉じる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.x.04",
+      "file": "ZeroHook.ps1",
+      "scope": "xaml:Show-SteamFossilizeInfo",
+      "en": "Ticked = blocked (recommended). Untick to allow it again; ZeroHook puts back anything it blocked.",
+      "ja": "チェックあり＝ブロック（おすすめ）。チェックを外すと再び許可し、ZeroHook がブロックしたものを元に戻します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.01",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "BLOCKED",
+      "ja": "ブロック中",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.02",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "ALLOWED",
+      "ja": "許可",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.03",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "WHAT IS IT?",
+      "ja": "これは何？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.04",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "Steam loads a small add-on into games that draw with Vulkan, including DirectX games that run through DXVK or VKD3D. Games that only use DirectX or OpenGL never load it.",
+      "ja": "Steam は、Vulkan で描画するゲーム（DXVK や VKD3D で動く DirectX のゲームを含む）に、小さなアドオンを読み込ませます。DirectX か OpenGL だけを使うゲームは、これを読み込みません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.05",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "It records the shaders each game builds, so Steam can make shared shader caches for other players.",
+      "ja": "このアドオンは、各ゲームが作るシェーダを記録します。Steam はそれを使って、ほかの人向けの共有のシェーダキャッシュを作ります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.06",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "DOES IT SLOW MY GAMES DOWN?",
+      "ja": "ゲームは遅くなる？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.07",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "Usually only a little. It works when a game builds a new shader, which already causes a short hitch, and adds well under 1 ms per shader.",
+      "ja": "普段は少しだけです。動くのはゲームが新しいシェーダを作るときで、そのときはもともと短いカクつきが起きます。追加の時間は、シェーダ 1 つあたり 1 ミリ秒よりずっと短いものです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.08",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "But since January 2026 Steam can switch on an extra recording mode. Then the add-on runs thousands of times every frame.",
+      "ja": "ただし 2026 年 1 月から、Steam は追加の記録モードをオンにすることがあります。そうなると、アドオンは 1 フレームごとに何千回も動きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.09",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "Steam decides this each time a game starts and does not tell you. The Live DLL Hooks tab shows whether it is on for a running game.",
+      "ja": "Steam はゲームが起動するたびにこれを決め、知らせてくれません。実行中のゲームでオンになっているかは、「ライブ DLL フック」タブで確認できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.10",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "+0.3 to 3.8 ms",
+      "ja": "+0.3～3.8 ミリ秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.11",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "added to every frame with the recording mode on",
+      "ja": "記録モードがオンのとき、毎フレームに加わる時間",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.12",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "up to +11 ms",
+      "ja": "最大 +11 ミリ秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.13",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "on the slowest 1% of frames",
+      "ja": "最も遅い 1% のフレームで",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.14",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "6.9 ms",
+      "ja": "6.9 ミリ秒",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.15",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "is a whole frame at 144 FPS, for scale",
+      "ja": "比較のため：144 FPS での 1 フレームの長さ",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.16",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "Measured by testing Valve's own Fossilize code on a small test machine. Gaming PCs with more cores should see less, but the pattern is the same.",
+      "ja": "Valve 自身の Fossilize のコードを、小型のテスト用 PC で試して測りました。コア数の多いゲーミング PC では影響は小さくなるはずですが、傾向は同じです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.17",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "WHAT HAPPENS IF I BLOCK IT?",
+      "ja": "ブロックするとどうなる？",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.18",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "Your games run without the add-on. Your graphics driver keeps caching shaders as usual.",
+      "ja": "ゲームはアドオンなしで動きます。グラフィックスドライバは、これまでどおりシェーダをキャッシュします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.19",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "Steam stops collecting shader data from your PC.",
+      "ja": "Steam は、この PC からシェーダのデータを集めなくなります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "fz.20",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SteamFossilizeInfo",
+      "en": "Steam still downloads and processes its shader pre-caches (shown as Processing Vulkan shaders). Only the recording on your PC stops.",
+      "ja": "Steam は、シェーダの事前キャッシュのダウンロードと処理（「Vulkan シェーダを処理中」と表示されるもの）を引き続き行います。止まるのは、この PC での記録だけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
     }
   ]
 }

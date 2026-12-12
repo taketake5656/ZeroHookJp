@@ -175,6 +175,22 @@
       "replace": "-Text \"次の除外は、ZeroHook ではなく、あなたか別のプログラムが追加したものです：`n`n$($preview -join \"`n\")`n`nそれでも削除しますか？\"",
       "count": 1,
       "reason": "単数・複数で文を切り替えるコードの文字列を含むため、辞書ではなく文全体をパッチで訳す"
+    },
+    {
+      "id": "ch.catItems",
+      "file": "ZeroHook.ps1",
+      "find": "[void]$cmbCat.Items.Add($cOpt)",
+      "replace": "$cItem = New-Object System.Windows.Controls.ComboBoxItem; $cItem.Tag = $cOpt; $cItem.Content = $(switch ($cOpt) { \"All categories\" { \"すべてのカテゴリ\" } \"Block\" { \"ブロック\" } \"Restore\" { \"元に戻す\" } \"Settings\" { \"設定\" } \"Exclusions\" { \"除外\" } \"Auto-Run\" { \"自動実行\" } \"Updates\" { \"更新\" } \"Cache\" { \"キャッシュ\" } \"Other\" { \"その他\" } default { $cOpt } }); [void]$cmbCat.Items.Add($cItem)",
+      "count": 1,
+      "reason": "カテゴリ名は絞り込みの照合に使うため、表示だけを日本語にして、照合には Tag の英語名を使う"
+    },
+    {
+      "id": "ch.catSelected",
+      "file": "ZeroHook.ps1",
+      "find": "[string]$cmbCat.SelectedItem }",
+      "replace": "[string]$cmbCat.SelectedItem.Tag }",
+      "count": 1,
+      "reason": "ch.catItems と対で、選んだ項目の英語名（Tag）で絞り込むため"
     }
   ]
 }
