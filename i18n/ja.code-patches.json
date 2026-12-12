@@ -511,6 +511,22 @@
       "replace": "\"$($wasOff.Count) 件は ZeroHook を使う前からオフだったため、オフのままです。「選んで元に戻す…」でオンにできます。\"",
       "count": 1,
       "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.procs",
+      "file": "ZeroHook.ps1",
+      "find": "\"$($procs.Count) process$(if ($procs.Count -ne 1) { 'es' }) running (not touched)\"",
+      "replace": "\"$($procs.Count) 個のプロセスが実行中（触れていません）\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.hint",
+      "file": "ZeroHook.ps1",
+      "find": "\"  ($($items.Count) item$(if ($items.Count -ne 1) { 's' }) - click [+] to show)\"",
+      "replace": "\"  ($($items.Count) 件 - [+] をクリックすると表示)\"",
+      "count": 1,
+      "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
     }
   ]
 }

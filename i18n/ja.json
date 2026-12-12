@@ -23820,7 +23820,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Invoke-RestoreEverything",
       "en": "Power percent polling was disabled by ZeroHook, but MSI Afterburner is running - click [Restore Power percent] under MSI AFTERBURNER (or close Afterburner and run Restore Everything again) to put it back.",
-      "ja": "Power percent の取得は ZeroHook がオフにしましたが、MSI Afterburner が実行中です。元に戻すには、MSI AFTERBURNER の下の [Restore Power percent] をクリックしてください（または Afterburner を閉じて、もう一度「すべて元に戻す」を実行してください）。",
+      "ja": "Power percent の取得は ZeroHook がオフにしましたが、MSI Afterburner が実行中です。元に戻すには、MSI AFTERBURNER の下の [Power percent を元に戻す] をクリックしてください（または Afterburner を閉じて、もう一度「すべて元に戻す」を実行してください）。",
       "count": 1,
       "status": "done",
       "note": ""
@@ -24031,6 +24031,656 @@
       "scope": "func:Update-TotalLine",
       "en": "`n`nNot counted: items on your Exclusions List and items whose option is unticked.",
       "ja": "`n`n数えないもの：除外リストの項目と、オプションのチェックを外した項目。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.101",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "REGISTERED ($(Get-ScheduledTaskStateName $D.Task.State))",
+      "ja": "登録済み ($(Get-ScheduledTaskStateName $D.Task.State))",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.102",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "NOT REGISTERED",
+      "ja": "未登録",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.103",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " | on for $otherAutoRun other Windows account$(if ($otherAutoRun -ne 1) { 's' })",
+      "ja": " | ほかの $otherAutoRun 個のアカウントでオン",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.104",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Detected $($D.StoreGamesCount) game folder(s) across Steam, Epic, GOG, EA, Ubisoft, Battle.net, Rockstar & Xbox.",
+      "ja": "Steam、Epic、GOG、EA、Ubisoft、Battle.net、Rockstar、Xbox で、ゲームのフォルダを $($D.StoreGamesCount) 個検出しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.105",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "`nNo items matching '$SearchFilter' found in $AppFilter [$CatLabel].",
+      "ja": "`n$AppFilter [$CatLabel] に、'$SearchFilter' に一致する項目はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.106",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "`nNo matching items found for '$AppFilter' in [$CatLabel].",
+      "ja": "`n[$CatLabel] に、'$AppFilter' に一致する項目はありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.107",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "- all blocked",
+      "ja": "- すべてブロック済み",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.108",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "- $($active.Count) of $($blockable.Count) still active",
+      "ja": "- $($blockable.Count) 件中 $($active.Count) 件がまだ有効",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.109",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " $($kept.Count) kept by you",
+      "ja": "、$($kept.Count) 件を残しています",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.110",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "- kept by you (Exclusions List)",
+      "ja": "- 残しています（除外リスト）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.111",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "- starts with Windows (not selected under Game launchers)",
+      "ja": "- Windows と一緒に起動します（ゲームランチャで選んでいません）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.112",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "- doesn't start with Windows",
+      "ja": "- Windows と一緒に起動しません",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.113",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "- not blocked (its option is off)",
+      "ja": "- ブロックしていません（オプションがオフ）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.114",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "If GIGABYTE Update Service keeps coming back after every restart, your motherboard installs it from the BIOS. Tick Block background updaters to stop Windows running the BIOS installer (from the next restart), or turn off 'APP Center Download & Install Configuration' in the BIOS (usually under Settings > IO Ports or Peripherals). Security researchers recommend turning it off.",
+      "ja": "再起動のたびに GIGABYTE Update Service が戻ってくる場合は、マザーボードが BIOS からインストールしています。「ブロック：」の行の「自動更新ツール」にチェックを付けると、Windows が BIOS のインストーラを実行しなくなります（次の再起動から）。または、BIOS の「APP Center Download & Install Configuration」をオフにしてください（たいてい Settings > IO Ports か Peripherals の下にあります）。セキュリティの研究者も、オフにすることをすすめています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.115",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "RivaTuner (RTSS) is running, but its hook DLLs are blocked: it can't load them (its 'Cannot load RTSSHooks.dll library!' message), and its FPS counter and frame limiter don't work. If you use RTSS, keep it: Exclusions List > FPS counter > Save Exclusions. If you don't, close it; if MSI Afterburner keeps starting it, uninstall RivaTuner Statistics Server (Afterburner works without it, apart from its on-screen display).",
+      "ja": "RivaTuner (RTSS) が実行中ですが、フックの DLL がブロックされているため読み込めません（「Cannot load RTSSHooks.dll library!」と表示されます）。FPS カウンタとフレームリミッタも動きません。RTSS を使う場合は、「除外リスト」>「FPS 表示」>「除外リストを保存」で残してください。使わない場合は閉じてください。MSI Afterburner が起動してしまう場合は、RivaTuner Statistics Server をアンインストールしてください（Afterburner は、オンスクリーン表示以外は RTSS なしで動きます）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.116",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "NVIDIA Overlay runs outside your games. To stop it, turn off NVIDIA Overlay in the NVIDIA app (Settings > Features). Blocking NVIDIA's capture DLL already keeps it out of games.",
+      "ja": "NVIDIA Overlay はゲームの外で動いています。止めるには、NVIDIA アプリの Settings > Features で NVIDIA Overlay をオフにしてください。NVIDIA のキャプチャの DLL をブロックしているので、ゲームの中には入りません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.117",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Hardware Acceleration is ON in Discord ($($dcHwa.OnChannels -join ', ')) - turn off Settings > Advanced > Hardware Acceleration to avoid Chromium GPU wake-ups and VRAM overhead while gaming.",
+      "ja": " Discord のハードウェアアクセラレーションがオンです ($($dcHwa.OnChannels -join ', '))。ゲーム中の Chromium による GPU の起動と VRAM の使用を避けるには、Settings > Advanced > Hardware Acceleration をオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.118",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " (Hardware Acceleration is already off.)",
+      "ja": "（ハードウェアアクセラレーションはすでにオフです。）",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.119",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Also consider turning off Settings > Advanced > Hardware Acceleration.",
+      "ja": " Settings > Advanced > Hardware Acceleration をオフにすることも検討してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.120",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Keep Discord Clips off (Discord > Settings > Clips > Enable Clipping) and turn off Settings > Game Overlay (Enable Overlay and Enable Legacy Overlay): Clips captures games via Windows Graphics Capture and Discord's newer widget overlay still draws over borderless games even with Discord's overlay DLLs blocked (if you keep the overlay, turn off Overlay Notifications and unpin the Voice widget).$hwaText",
+      "ja": "Discord のクリップはオフのままにし（Discord > Settings > Clips > Enable Clipping）、Settings > Game Overlay（Enable Overlay と Enable Legacy Overlay）もオフにしてください。クリップは Windows Graphics Capture でゲームを録画します。また、Discord のオーバーレイの DLL をブロックしていても、新しいウィジェットのオーバーレイはボーダーレスのゲームの上に表示されます（オーバーレイを使う場合は、Overlay Notifications をオフにし、Voice ウィジェットのピン留めを外してください）。$hwaText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.121",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Game Bar is running: Win+G still opens it, and it then stays in memory after you close its overlay. Game Bar background only stops it starting on its own when you sign in.",
+      "ja": "Game Bar が実行中です。Win+G で開くことができ、オーバーレイを閉じたあともメモリに残ります。「Game Bar の常駐」で止められるのは、サインイン時に自動で起動することだけです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.122",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Game Bar is running. Game Bar background is ticked, but its Windows setting isn't in place: Block Everything sets it, and from the next sign-in Game Bar no longer starts on its own. Win+G still opens it.",
+      "ja": "Game Bar が実行中です。「Game Bar の常駐」にチェックが付いていますが、Windows の設定がまだ反映されていません。「すべてブロック」で設定すると、次のサインインから Game Bar は自動で起動しなくなります。Win+G では開けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.123",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Game Bar is running. Windows didn't let ZeroHook set Game Bar background on this PC, so Game Bar can still start on its own.",
+      "ja": "Game Bar が実行中です。この PC では Windows が ZeroHook による「Game Bar の常駐」の設定を許可しなかったため、Game Bar は自動で起動することがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.124",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Game Bar can start on its own and stay in memory in the background. Tick Game Bar background to stop it starting on its own, from the next sign-in; Win+G still opens it.",
+      "ja": "Game Bar は自動で起動して、バックグラウンドでメモリに残ることがあります。「Game Bar の常駐」にチェックを付けると、次のサインインから自動で起動しなくなります。Win+G では開けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.125",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "The Xbox app keeps running in the background. To stop it starting with Windows, tick Xbox app under Game launchers, or turn off 'Launch Xbox when I start my computer' in the Xbox app > Settings > App. Also turn off 'On close, minimize the app to the system tray' there. Game Pass games still start without it running.",
+      "ja": "Xbox アプリがバックグラウンドで動き続けています。Windows と一緒に起動しないようにするには、ゲームランチャの「Xbox アプリ」にチェックを付けるか、Xbox アプリの「設定」>「アプリ」で「コンピューターの起動時に Xbox を起動する」をオフにしてください。同じ画面の「閉じるときにアプリをシステムトレイに最小化する」もオフにしてください。Game Pass のゲームは、Xbox アプリが動いていなくても起動できます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.126",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Windows Widgets (and its news feed, which uses Microsoft Edge WebView2) is running. To turn it off, go to Settings > Personalisation > Taskbar and switch Widgets off. Some Windows builds don't let ZeroHook's 'Windows extras' do this.",
+      "ja": "Windows のウィジェット（とそのニュースフィード。Microsoft Edge WebView2 を使います）が実行中です。オフにするには、「設定」>「個人用設定」>「タスクバー」で「ウィジェット」をオフにしてください。Windows のビルドによっては、ZeroHook の「Windows の追加機能」ではオフにできません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.127",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "AMD Ryzen Master keeps reading your CPU's sensors while it is open, even minimized, which can cost 1% lows. Close it when you're done: Ryzen Master doesn't start with Windows, BIOS changes (PBO, Curve Optimizer, Eco Mode) stay saved permanently after a restart, and manual software profiles stay active until restart.",
+      "ja": "AMD Ryzen Master は、開いている間（最小化していても）CPU のセンサを読み続けるため、1% Low が下がることがあります。使い終わったら閉じてください。Ryzen Master は Windows と一緒に起動しません。BIOS の変更（PBO、Curve Optimizer、Eco Mode）は再起動後も保存されたままで、手動で適用したソフトウェアのプロファイルは再起動まで有効です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.128",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Multiple hardware monitors are running together ($multiMonitorText) - they contend on the same GPU/SMBus sensor locks and cause heavier 1% / 0.1% low hitches. Close the extra monitor(s) before playing.",
+      "ja": "複数のハードウェアモニタが同時に動いています ($multiMonitorText)。同じ GPU/SMBus のセンサのロックを奪い合うため、1% / 0.1% Low のカクつきが大きくなります。プレイの前に、余分なモニタを閉じてください。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.129",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Power percent polling is ON in MSI Afterburner ($ppNames) - this can stall the GPU driver for 10+ ms each second and hurt 1% lows. Untick the checkmark to the left of Power percent in Settings > Monitoring (not just 'Show in On-Screen Display'), or let ZeroHook disable it.",
+      "ja": "MSI Afterburner で Power percent の取得がオンです ($ppNames)。毎秒 10 ms 以上 GPU のドライバが止まることがあり、1% Low が下がります。Settings > Monitoring で、Power percent の左のチェックを外すか（「Show in On-Screen Display」だけでは不十分です）、ZeroHook でオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.130",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Briefly closes MSI Afterburner, unticks only $ppNames in Profiles\\MSIAfterburner.cfg (leaving overclocks, fan curves and other sensors untouched), and reopens it. Reversible.",
+      "ja": "MSI Afterburner をいったん閉じ、Profiles\\MSIAfterburner.cfg の $ppNames だけのチェックを外して（オーバークロック、ファンカーブ、ほかのセンサはそのまま）、もう一度開きます。元に戻せます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.131",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " [Disable Power percent]",
+      "ja": " [Power percent をオフにする]",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.132",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Power percent is already off.",
+      "ja": " Power percent はすでにオフです。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.133",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " and reopened MSI Afterburner",
+      "ja": "（MSI Afterburner を開き直しました）",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.134",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Disabled $($r.Changed -join ', ')$reMsg.",
+      "ja": " $($r.Changed -join ', ') をオフにしました$reMsg。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.135",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Absolute Power (W) is active ($($abSt.PowerWattOn -join ', ')) - much lighter (~1-2 ms), untick it too if you don't need wattage.",
+      "ja": " Absolute Power (W) もオンです ($($abSt.PowerWattOn -join ', '))。こちらはずっと軽い（約 1～2 ms）ですが、ワット数が不要ならチェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.136",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "GPU Power percent polling is off (disabled by ZeroHook: $ourNames).$wattNote Only using Afterburner for an overclock or undervolt (no OSD or fan curve)? Close it after applying: settings stay active until restart.",
+      "ja": "GPU の Power percent の取得はオフです（ZeroHook がオフにしたもの：$ourNames）。$wattNote Afterburner をオーバークロックや低電圧化だけに使っている（OSD もファンカーブも使わない）場合は、適用したあとに閉じてください。設定は再起動まで有効です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.137",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Briefly closes MSI Afterburner, turns $ourNames back on in Profiles\\MSIAfterburner.cfg, and reopens it.",
+      "ja": "MSI Afterburner をいったん閉じ、Profiles\\MSIAfterburner.cfg の $ourNames を再びオンにして、もう一度開きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.138",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " [Restore Power percent]",
+      "ja": " [Power percent を元に戻す]",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.139",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Already restored.",
+      "ja": " すでに元に戻っています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.140",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Restored Power percent$reMsg.",
+      "ja": " Power percent を元に戻しました$reMsg。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.141",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "GPU Power percent polling is already off in MSI Afterburner.$wattNote Only using Afterburner for an overclock or undervolt (no OSD or fan curve)? Close it after applying: settings stay active until restart.",
+      "ja": "MSI Afterburner の GPU の Power percent の取得は、すでにオフです。$wattNote Afterburner をオーバークロックや低電圧化だけに使っている（OSD もファンカーブも使わない）場合は、適用したあとに閉じてください。設定は再起動まで有効です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.142",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Turn off GPU power percent polling in MSI Afterburner (Settings > Monitoring): untick the checkmark to the left of 'Power percent' (and 'Power' if you don't need wattage) - unticking 'Show in On-Screen Display' alone does not stop polling. Power percent queries can stall the GPU driver for 10+ ms each second and cause microstutters and lower 1% lows (absolute 'Power' in watts is much lighter if you want to watch wattage). Only using Afterburner for an overclock or undervolt with no OSD or custom fan curve? Close it after applying: your settings stay active until restart.",
+      "ja": "MSI Afterburner の GPU の Power percent の取得をオフにしてください（Settings > Monitoring）。「Power percent」の左のチェックを外します（ワット数が不要なら「Power」も）。「Show in On-Screen Display」のチェックを外すだけでは、取得は止まりません。Power percent の取得では、毎秒 10 ms 以上 GPU のドライバが止まることがあり、細かいカクつきや 1% Low の低下の原因になります（ワット数を見たい場合は、ワット単位の「Power」のほうがずっと軽いです）。Afterburner をオーバークロックや低電圧化だけに使っていて、OSD もファンカーブも使わない場合は、適用したあとに閉じてください。設定は再起動まで有効です。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.143",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Click to turn off Auto-Run closing MSI Afterburner after sign-in.",
+      "ja": "クリックすると、サインイン後に自動実行が MSI Afterburner を閉じる設定をオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.144",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Optional: let Auto-Run close MSI Afterburner automatically ~60 s after sign-in (never closes manual opens). Only if you don't use Afterburner's OSD or software fan curve.",
+      "ja": "オプション：サインインの約 60 秒後に、自動実行が MSI Afterburner を自動で閉じます（手動で開いたものは閉じません）。Afterburner の OSD やソフトウェアのファンカーブを使わない場合だけ使ってください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.145",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " [Auto-close at sign-in: On]",
+      "ja": " [サインイン時の自動終了：オン]",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.146",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " [Auto-close at sign-in: Off]",
+      "ja": " [サインイン時の自動終了：オフ]",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.147",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Auto-close at sign-in turned off.",
+      "ja": " サインイン時の自動終了をオフにしました。",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.148",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": " Auto-close at sign-in turned on.",
+      "ja": " サインイン時の自動終了をオンにしました。",
+      "count": 4,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.149",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Multiple hardware monitors / GPU tools are running together ($multiMonitorText) - they contend on the same GPU/NVAPI/SMBus locks and can cause heavier 1% / 0.1% low hitches. Close the extra tool(s) before playing.",
+      "ja": "複数のハードウェアモニタや GPU ツールが同時に動いています ($multiMonitorText)。同じ GPU/NVAPI/SMBus のロックを奪い合うため、1% / 0.1% Low のカクつきが大きくなることがあります。プレイの前に、余分なツールを閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.150",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "mVolt+ is running in the background and polling GPU telemetry. To keep your undervolt or overclock applied at sign-in with zero background polling, enable 'Apply startup profile, then exit' in mVolt+ (Settings > General). If you want to use a custom fan curve too, switch Fan Curve Editor > Controller from 'mVolt' to 'GPU' (hardware fan curve) - otherwise mVolt+ won't let you enable 'Apply startup profile, then exit'.",
+      "ja": "mVolt+ がバックグラウンドで動き、GPU の情報を取得し続けています。バックグラウンドでの取得なしでサインイン時に低電圧化やオーバークロックを適用するには、mVolt+ の Settings > General で「Apply startup profile, then exit」を有効にしてください。カスタムのファンカーブも使う場合は、Fan Curve Editor > Controller を「mVolt」から「GPU」（ハードウェアのファンカーブ）に切り替えてください。切り替えないと、mVolt+ で「Apply startup profile, then exit」を有効にできません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.151",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Multiple hardware monitors / GPU tools are running together ($multiMonitorText) - they contend on the same GPU/NVAPI/I2C locks and can cause heavier 1% / 0.1% low hitches. Close the extra tool(s) before playing.",
+      "ja": "複数のハードウェアモニタや GPU ツールが同時に動いています ($multiMonitorText)。同じ GPU/NVAPI/I2C のロックを奪い合うため、1% / 0.1% Low のカクつきが大きくなることがあります。プレイの前に、余分なツールを閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.152",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "ASUS GPU Tweak III is running. Turn OSD OFF inside GPU Tweak III so GTIII-OSD64.dll / GTIII-OSD64-VK.dll stay out of your games (Power Detector+ per-pin alerts and the card's onboard LED still work with OSD off). Avoid running another monitor (Afterburner/HWiNFO) alongside it. Only using it for OC/UV without Power Detector+ alerts or custom fan curves? You can close it after applying or enable opt-in sign-in auto-close.",
+      "ja": "ASUS GPU Tweak III が実行中です。GPU Tweak III の中で OSD をオフにすると、GTIII-OSD64.dll / GTIII-OSD64-VK.dll がゲームに入らなくなります（OSD がオフでも、Power Detector+ のピンごとの警告とカードの LED は動きます）。ほかのモニタ（Afterburner/HWiNFO）と一緒に動かさないでください。Power Detector+ の警告もカスタムのファンカーブも使わず、OC/UV だけに使っている場合は、適用したあとに閉じるか、サインイン時の自動終了を有効にしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.153",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Click to turn off Auto-Run closing ASUS GPU Tweak III after sign-in.",
+      "ja": "クリックすると、サインイン後に自動実行が ASUS GPU Tweak III を閉じる設定をオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.154",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Optional: let Auto-Run close ASUS GPU Tweak III ~60 s after sign-in (only if you don't rely on Power Detector+ live alerts or custom fan curves).",
+      "ja": "オプション：サインインの約 60 秒後に、自動実行が ASUS GPU Tweak III を閉じます（Power Detector+ のリアルタイムの警告やカスタムのファンカーブを使わない場合だけ）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.155",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Multiple hardware monitors / GPU tools are running together ($multiMonitorText) - they contend on the same GPU/NVAPI sensor locks and can cause heavier 1% / 0.1% low hitches. Close the extra tool(s) before playing.",
+      "ja": "複数のハードウェアモニタや GPU ツールが同時に動いています ($multiMonitorText)。同じ GPU/NVAPI のセンサのロックを奪い合うため、1% / 0.1% Low のカクつきが大きくなることがあります。プレイの前に、余分なツールを閉じてください。",
+      "count": 3,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.156",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "EVGA Precision X1 is running (its overlay hook is already blocked by ZeroHook). Turn off Hardware Monitor (HWM) inside Precision X1 if you keep it open for a custom fan curve, or close it after applying if you only use it for an overclock/undervolt.",
+      "ja": "EVGA Precision X1 が実行中です（オーバーレイのフックは ZeroHook でブロック済みです）。カスタムのファンカーブのために開いたままにする場合は、Precision X1 の中で Hardware Monitor (HWM) をオフにしてください。オーバークロックや低電圧化だけに使う場合は、適用したあとに閉じてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.157",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Click to turn off Auto-Run closing EVGA Precision X1 after sign-in.",
+      "ja": "クリックすると、サインイン後に自動実行が EVGA Precision X1 を閉じる設定をオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.158",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Optional: let Auto-Run close EVGA Precision X1 ~60 s after sign-in (only if you don't use a custom software fan curve).",
+      "ja": "オプション：サインインの約 60 秒後に、自動実行が EVGA Precision X1 を閉じます（ソフトウェアのカスタムのファンカーブを使わない場合だけ）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.159",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "NV-UV Play is running. Keep it open if you rely on UV Pilot (per-game auto-profiles), Dynamic Clock Capping (DCC), Stabilizer, custom software fan curves, or its overlay. Only using a single static undervolt curve? Your curve stays active in the driver after NV-UV Play closes, or you can enable opt-in sign-in auto-close.",
+      "ja": "NV-UV Play が実行中です。UV Pilot（ゲームごとの自動プロファイル）、Dynamic Clock Capping (DCC)、Stabilizer、ソフトウェアのカスタムのファンカーブ、オーバーレイを使う場合は、開いたままにしてください。固定の低電圧化のカーブを 1 つ使うだけなら、NV-UV Play を閉じてもカーブはドライバで有効なままです。サインイン時の自動終了を有効にすることもできます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.160",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Click to turn off Auto-Run closing NV-UV Play after sign-in.",
+      "ja": "クリックすると、サインイン後に自動実行が NV-UV Play を閉じる設定をオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.161",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Optional: let Auto-Run close NV-UV Play ~60 s after sign-in (only if you use a single static curve without UV Pilot, DCC or custom fan curves).",
+      "ja": "オプション：サインインの約 60 秒後に、自動実行が NV-UV Play を閉じます（UV Pilot、DCC、カスタムのファンカーブを使わず、固定のカーブを 1 つ使う場合だけ）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.162",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Silicon Tuner is running (GPU V/F curve optimizer). Once you apply your curve or export it to MSI Afterburner, close Silicon Tuner (and SiliconTunerHelper) before playing so it isn't polling GPU telemetry in the background.",
+      "ja": "Silicon Tuner（GPU の V/F カーブの最適化ツール）が実行中です。カーブを適用するか MSI Afterburner に書き出したら、プレイの前に Silicon Tuner（と SiliconTunerHelper）を閉じてください。閉じないと、バックグラウンドで GPU の情報を取得し続けます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.163",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "Hardware monitoring tools poll GPU, CPU and motherboard SMBus/EC sensors every 1-2 s (including the same NVIDIA power API calls as MSI Afterburner). Each poll can add ~1-3% CPU churn and 10-30+ ms GPU/SMBus stalls (worse when 2+ monitors run together and contend on the same sensor lock), causing repeating microstutters and lower 1% / 0.1% lows. Best used for diagnostics and closed before playing; if you keep HWiNFO open, right-click its GPU Power sensors > Disable Monitoring (or raise the polling interval).",
+      "ja": "ハードウェアの監視ツールは、GPU、CPU、マザーボードの SMBus/EC のセンサを 1～2 秒ごとに読み取ります（MSI Afterburner と同じ NVIDIA の電力の API 呼び出しを含みます）。読み取りのたびに CPU の負荷が約 1～3% 増え、GPU/SMBus が 10～30 ms 以上止まることがあります（2 つ以上のモニタが同じセンサのロックを奪い合うと悪化します）。その結果、細かいカクつきが繰り返し起き、1% / 0.1% Low が下がります。診断のときだけ使い、プレイの前に閉じるのがおすすめです。HWiNFO を開いたままにする場合は、GPU Power のセンサを右クリックして Disable Monitoring を選んでください（または取得の間隔を長くしてください）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.164",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "HP Media Network shows HP's 'Featured Offer' ad notifications. Turn off offers in myHP > Privacy, or turn off its notifications in Windows Settings > System > Notifications.",
+      "ja": "HP Media Network は、HP の「Featured Offer」の広告の通知を表示します。myHP > Privacy でオファーをオフにするか、Windows の「設定」>「システム」>「通知」で通知をオフにしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.165",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Render-PerAppSummary",
+      "en": "It no longer starts with Windows. Close it, or restart Windows, to free the memory it is using now.",
+      "ja": "Windows と一緒に起動しなくなりました。今使っているメモリを解放するには、閉じるか Windows を再起動してください。",
       "count": 1,
       "status": "done",
       "note": ""
