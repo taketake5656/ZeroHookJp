@@ -743,6 +743,30 @@
       "replace": "\"$(Join-NameList $leftOpen) はすでに実行中だったため、ZeroHook は開いたままにしました。閉じてから、もう一度「今すぐテスト」をクリックしてください$testToo。\"",
       "count": 1,
       "reason": "単数と複数で語を選ぶ埋め込みの文字列を含むため、文全体をパッチで訳す"
+    },
+    {
+      "id": "log.raWhat1",
+      "file": "ZeroHook.ps1",
+      "find": "\"ZeroHook's Start menu shortcut now asks\"",
+      "replace": "\"スタートメニューのショートカット\"",
+      "count": 1,
+      "reason": "文の一部を日本語にする"
+    },
+    {
+      "id": "log.raWhat2",
+      "file": "ZeroHook.ps1",
+      "find": "\"ZeroHook's taskbar button and Start menu shortcut now ask\"",
+      "replace": "\"タスクバーのボタンとスタートメニューのショートカット\"",
+      "count": 1,
+      "reason": "文の一部を日本語にする"
+    },
+    {
+      "id": "log.raWhat3",
+      "file": "ZeroHook.ps1",
+      "find": "\"ZeroHook's taskbar button now asks\"",
+      "replace": "\"タスクバーのボタン\"",
+      "count": 1,
+      "reason": "文の一部を日本語にする"
     }
   ]
 }

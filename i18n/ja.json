@@ -11490,7 +11490,7 @@
       "file": "ZeroHook.ps1",
       "scope": "func:Join-NameList",
       "en": " and ",
-      "ja": "、",
+      "ja": " と ",
       "count": 2,
       "status": "done",
       "note": ""
@@ -26261,6 +26261,586 @@
       "scope": "func:Show-RgbProtectorOffer",
       "en": "Using RGB lighting? RGB protector, in the More row below the Block checkboxes, sets it after every sign-in: it starts your RGB apps, lets them set the lighting and closes them again.",
       "ja": "RGB ライティングを使っていますか？「ブロック」のチェックボックスの下にある「その他：」の行の「RGB プロテクタ」を使うと、サインインのたびにライティングを設定できます。RGB アプリを起動し、ライティングを設定させてから、もう一度閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.501",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AmdSoftwareDefaultNotice",
+      "en": "ZeroHook ticked AMD Software and AMD overlay in the Block row for this PC: your only AMD graphics is the one built into the CPU ($Script:AmdSoftwareOnByDefault), so your games run on the other card, and AMD's overlay hook would only get into them, from AMD Software or from the display driver's own folder. Block Everything stops AMD Software starting with Windows and blocks the hook, and so does Auto-Run from your next sign-in if it's on; restart Windows afterwards. You can still open AMD Software yourself. Untick either one to keep it.",
+      "ja": "この PC では、ZeroHook が「ブロック：」の行の「AMD Software」と「AMD オーバーレイ」にチェックを付けました。AMD のグラフィックスは CPU 内蔵のもの ($Script:AmdSoftwareOnByDefault) だけなので、ゲームはもう 1 枚のカードで動き、AMD のオーバーレイのフックは、AMD Software やディスプレイドライバのフォルダからゲームに入り込むだけです。「すべてブロック」で AMD Software が Windows と一緒に起動しなくなり、フックもブロックされます。自動実行がオンなら、次のサインインからも同じです。そのあと Windows を再起動してください。AMD Software は自分で開くことができます。残したい場合は、どちらかのチェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.502",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AmdSoftwareDefaultNotice",
+      "en": "ZeroHook ticked AMD overlay in the Block row for this PC: your only AMD graphics is the one built into the CPU ($Script:AmdOverlayOnByDefault), so your games run on the other card, and AMD's overlay hook would only get into them. Block Everything blocks the hook, and so does Auto-Run from your next sign-in if it's on; restart Windows afterwards. Untick it to leave the hook alone.",
+      "ja": "この PC では、ZeroHook が「ブロック：」の行の「AMD オーバーレイ」にチェックを付けました。AMD のグラフィックスは CPU 内蔵のもの ($Script:AmdOverlayOnByDefault) だけなので、ゲームはもう 1 枚のカードで動き、AMD のオーバーレイのフックはゲームに入り込むだけです。「すべてブロック」でフックがブロックされます。自動実行がオンなら、次のサインインからも同じです。そのあと Windows を再起動してください。フックに触れたくない場合は、チェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.503",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AmdSoftwareDefaultNotice",
+      "en": "ZeroHook ticked AMD Software in the Block row for this PC: your only AMD graphics is the one built into the CPU ($Script:AmdSoftwareOnByDefault), so your games run on the other card and AMD Software would only put its overlay hook into them. Block Everything stops AMD Software starting with Windows, and so does Auto-Run from your next sign-in if it's on; you can still open AMD Software yourself. Untick it to keep AMD Software starting with Windows.",
+      "ja": "この PC では、ZeroHook が「ブロック：」の行の「AMD Software」にチェックを付けました。AMD のグラフィックスは CPU 内蔵のもの ($Script:AmdSoftwareOnByDefault) だけなので、ゲームはもう 1 枚のカードで動き、AMD Software はゲームにオーバーレイのフックを入れるだけです。「すべてブロック」で AMD Software が Windows と一緒に起動しなくなります。自動実行がオンなら、次のサインインからも同じです。AMD Software は自分で開くことができます。Windows と一緒に起動させたい場合は、チェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.504",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AmdEventsNotice",
+      "en": "ZeroHook ticked AMD External Events in the Block row for this PC: it's a desktop whose only AMD graphics is the one built into the CPU ($($st.AmdNames)), and no screen is connected to it. Your screens are on $($st.ScreenCards), which runs FreeSync and G-SYNC on them itself, so AMD External Events Utility, a service of AMD's display driver, has nothing to do here, while the client it starts in your account (atieclxx.exe) reads your mouse input in the background. Block Everything sets the service to Manual and stops it, and so does Auto-Run from your next sign-in if it's on; restart Windows afterwards. ZeroHook looks at your screens at every launch and sign-in, and sets the service back to Automatic as soon as one is connected to the AMD graphics. Untick it to leave the service alone.",
+      "ja": "この PC では、ZeroHook が「ブロック：」の行の「AMD External Events」にチェックを付けました。このデスクトップ PC の AMD のグラフィックスは CPU 内蔵のもの ($($st.AmdNames)) だけで、画面がつながっていません。画面は $($st.ScreenCards) につながっていて、FreeSync や G-SYNC もそちらが処理するため、AMD のディスプレイドライバのサービスである AMD External Events Utility はここでは何もしません。一方、このサービスがアカウントで起動するクライアント（atieclxx.exe）は、バックグラウンドでマウスの入力を読み取ります。「すべてブロック」でサービスを「手動」にして停止します。自動実行がオンなら、次のサインインからも同じです。そのあと Windows を再起動してください。ZeroHook は起動とサインインのたびに画面を確認し、AMD のグラフィックスに画面がつながったら、すぐにサービスを「自動」に戻します。サービスに触れたくない場合は、チェックを外してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.505",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "$([char]0x2713) Blocked: Steam Fossilize is blocked on disk ($($block.Detail)), so it can't load in this game.",
+      "ja": "$([char]0x2713) ブロック済み：Steam Fossilize はディスク上でブロックされている ($($block.Detail)) ため、このゲームには読み込まれません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.506",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Not loaded in this game right now, but it is only partly blocked on disk ($($block.Detail)). Run Block Overlay Hooks Only to block the rest.",
+      "ja": "今はこのゲームに読み込まれていませんが、ディスク上では一部しかブロックされていません ($($block.Detail))。残りをブロックするには、「オーバーレイのフックだけブロック」を実行してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.507",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Not loaded in this game right now, but NOT BLOCKED on disk, so it can load in a later launch. Run Block Overlay Hooks Only to block it.",
+      "ja": "今はこのゲームに読み込まれていませんが、ディスク上ではブロックされていない (NOT BLOCKED) ため、次の起動で読み込まれることがあります。ブロックするには、「オーバーレイのフックだけブロック」を実行してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.508",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Not loaded in this game right now. It is not blocked on disk (Block Steam Fossilize is off), so it can load in a later launch.",
+      "ja": "今はこのゲームに読み込まれていません。ディスク上ではブロックされていない（「Steam Fossilize をブロック」がオフ）ため、次の起動で読み込まれることがあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.509",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Not loaded in this game.",
+      "ja": "このゲームには読み込まれていません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.510",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Layer loaded. Could not read the game's environment to see which Steam options are on (protected process).",
+      "ja": "レイヤが読み込まれています。保護されたプロセスのため、ゲームの環境を読み取れず、どの Steam のオプションがオンかを確認できませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.511",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Pipeline-use recording is ON: the layer records every pipeline bind, which adds CPU time to every frame. $fix",
+      "ja": "パイプラインの使用の記録がオンです。レイヤがパイプラインのバインドをすべて記録するため、フレームごとに CPU の時間が増えます。$fix",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.512",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Precompile QA mode is ON: pipeline creation is tried twice when the cache misses (more hitching while shaders compile). $fix",
+      "ja": "Precompile QA モードがオンです。キャッシュにないときにパイプラインの作成を 2 回試すため、シェーダのコンパイル中のカクつきが増えます。$fix",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.513",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Write-SteamFossilizeEnvHookLog",
+      "en": "Layer loaded, recording new shaders and pipelines only. No per-frame cost expected.",
+      "ja": "レイヤが読み込まれていますが、新しいシェーダとパイプラインを記録するだけです。フレームごとの負荷はないはずです。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.514",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Start-TaskbarIdentity",
+      "en": "$raWhat for administrator rights straight away: one UAC prompt, and no second PowerShell window.",
+      "ja": "ZeroHook の $raWhat は、すぐに管理者の権限を求めるようになりました。UAC の確認は 1 回だけで、2 つ目の PowerShell のウィンドウは開きません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.515",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-SteamClientTipToLog",
+      "en": "Steam web views still enabled: $($stillOn -join ', '). $actionHint$gpuNote",
+      "ja": "Steam の Web ビューがまだ有効です：$($stillOn -join ', ')。$actionHint$gpuNote",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.516",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-SteamClientTipToLog",
+      "en": "Extra Steam settings to reduce steamwebhelper RAM and CPU usage (set inside Steam):",
+      "ja": "steamwebhelper の RAM と CPU の使用量を減らすための、Steam の追加の設定（Steam の中で設定します）：",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.517",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-SteamClientTipToLog",
+      "en": "Settings > Library: turn on Low Performance Mode, Low Bandwidth Mode and Disable Community Content",
+      "ja": "Settings > Library：Low Performance Mode、Low Bandwidth Mode、Disable Community Content をオンにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.518",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-SteamClientTipToLog",
+      "en": "Settings > Interface: turn off Enable Animated Avatars & Animated Avatar Frames",
+      "ja": "Settings > Interface：Enable Animated Avatars & Animated Avatar Frames をオフにする",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.519",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-SteamClientTipToLog",
+      "en": "View > Small Mode: collapses the Chromium library to a lightweight text list while playing heavy games",
+      "ja": "View > Small Mode：重いゲームのプレイ中は、Chromium のライブラリを軽いテキストの一覧にまとめる",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.520",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-SteamClientTipToLog",
+      "en": "Note: Steam turns its Vulkan layers back on every time it starts. With Auto-Run on, ZeroHook turns them off again after sign-in and 20 s after Steam starts.",
+      "ja": "注意：Steam は、起動するたびに Vulkan のレイヤを再びオンにします。自動実行がオンなら、ZeroHook はサインイン後と、Steam の起動から 20 秒後に、再びオフにします。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.521",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-GameInputTipToLog",
+      "en": "Microsoft GameInput is installed twice ($versions). $GameInputTipText",
+      "ja": "Microsoft GameInput が 2 つインストールされています ($versions)。$GameInputTipText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.522",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Add-SnippingToolTipToLog",
+      "en": "$(Format-SnippingToolCopiesText $snip) They are left over from earlier snips; Snipping Tool starts again the next time you take one.",
+      "ja": "$(Format-SnippingToolCopiesText $snip) これらは以前の切り取りの残りです。Snipping Tool は、次に切り取るときにまた起動します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.523",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "Collecting the scan. The bar above shows what is being read; it takes 5 to 30 seconds.",
+      "ja": "スキャンを集めています。上のバーに読み取り中の内容が表示されます。5～30 秒かかります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.524",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "The scan wasn't saved: no place was chosen.",
+      "ja": "保存場所が選ばれなかったため、スキャンは保存されませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.525",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "$($r.Services) services, $($r.Programs) programs, $($r.Tasks) scheduled tasks, $($r.Startup) startup entries, $($r.StoreStartup) Store app startup tasks, $($r.Vulkan) Vulkan layers$injText, $($r.Apps) installed apps, $errorsText from the last 30 days, in $($r.Seconds) seconds. Send this zip to GS. Thank you!",
+      "ja": "サービス $($r.Services) 件、プログラム $($r.Programs) 件、タスク $($r.Tasks) 件、スタートアップの項目 $($r.Startup) 件、ストアアプリのスタートアップのタスク $($r.StoreStartup) 件、Vulkan のレイヤ $($r.Vulkan) 件$injText、インストール済みのアプリ $($r.Apps) 件、過去 30 日の $errorsText を、$($r.Seconds) 秒で集めました。この zip を GS に送ってください。ご協力ありがとうございます！",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.526",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-SystemScanForGS",
+      "en": "Some parts couldn't be read, so they are missing from the zip (summary.txt names them): $($r.NotRead)",
+      "ja": "一部を読み取れなかったため、zip に含まれていません（summary.txt に記載）：$($r.NotRead)",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.527",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "ZeroHook runs as %USERNAME%, the admin account whose password was typed at the Windows prompt, and works for %SIGNEDINUSER%, the account that is signed in.",
+      "ja": "ZeroHook は、Windows の確認画面でパスワードを入力した管理者アカウント %USERNAME% で実行され、サインイン中のアカウント %SIGNEDINUSER% のために動いています。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.528",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "  %SIGNEDINUSER%'s own items are the ones blocked and restored: startup apps and the Startup folder, Store apps' startup tasks, Game DVR and the Xbox button, the settings Windows keeps per account, and overlays in its own folders (Discord's, for example). Nothing is changed that belongs to %USERNAME% alone.",
+      "ja": "  ブロックと復元の対象は %SIGNEDINUSER% の項目です：スタートアップのアプリとスタートアップフォルダ、ストアアプリのスタートアップのタスク、Game DVR と Xbox ボタン、Windows がアカウントごとに保存する設定、アカウントのフォルダにあるオーバーレイ（Discord のものなど）。%USERNAME% だけのものは変更しません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.529",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "  The same for every account: services, scheduled tasks, overlays in Program Files and Windows, Vulkan layers and startup entries for all users, and Windows' policies.",
+      "ja": "  すべてのアカウントで共通のもの：サービス、タスクスケジューラのタスク、Program Files と Windows にあるオーバーレイ、Vulkan のレイヤ、全ユーザのスタートアップの項目、Windows のポリシー。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.530",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "  Auto-Run starts when %SIGNEDINUSER% signs in. Options, the Exclusions List and logs are kept with %USERNAME%. $filesText",
+      "ja": "  自動実行は %SIGNEDINUSER% のサインイン時に動きます。オプション、除外リスト、ログは %USERNAME% に保存されます。$filesText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.531",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "ZeroHook runs as %USERNAME%, the admin account whose password was typed at the Windows prompt, while %SIGNEDINUSER% is signed in. It can't work on %SIGNEDINUSER%'s account ($(Hide-Username \"$($Script:UserContext.Problem)\")).",
+      "ja": "ZeroHook は、Windows の確認画面でパスワードを入力した管理者アカウント %USERNAME% で実行されていますが、サインイン中なのは %SIGNEDINUSER% です。%SIGNEDINUSER% のアカウントでは動けません ($(Hide-Username \"$($Script:UserContext.Problem)\"))。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.532",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "  For every account: services, scheduled tasks, overlays in Program Files and Windows, Vulkan layers and startup entries for all users, and Windows' policies.",
+      "ja": "  すべてのアカウントが対象のもの：サービス、タスクスケジューラのタスク、Program Files と Windows にあるオーバーレイ、Vulkan のレイヤ、全ユーザのスタートアップの項目、Windows のポリシー。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.533",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "  Only for %USERNAME%: its startup apps and Startup folder, its Store apps' startup tasks, Game DVR and the Xbox button, and the settings Windows keeps per account. Overlays installed in %SIGNEDINUSER%'s own folders, such as Discord's, aren't found.",
+      "ja": "  %USERNAME% だけが対象のもの：スタートアップのアプリとスタートアップフォルダ、ストアアプリのスタートアップのタスク、Game DVR と Xbox ボタン、Windows がアカウントごとに保存する設定。%SIGNEDINUSER% のフォルダにインストールされたオーバーレイ（Discord のものなど）は見つかりません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.534",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-SignedInAccountNotice",
+      "en": "  Auto-Run starts when %USERNAME% signs in. $filesText",
+      "ja": "  自動実行は %USERNAME% のサインイン時に動きます。$filesText",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.535",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Show-AutoRunOtherAccountsNotice",
+      "en": "Auto-Run is on for another Windows account on this PC, but not for $mine yet. Each account has its own: click Auto-Run (above this log) to turn it on for $mine too. Block Everything and Block Overlay Hooks Only also turn it on.",
+      "ja": "この PC のほかの Windows アカウントでは自動実行がオンですが、$mine ではまだオンになっていません。自動実行はアカウントごとに設定されます。このログの上の「自動実行」をクリックすると、$mine でもオンになります。「すべてブロック」と「オーバーレイのフックだけブロック」でもオンになります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.536",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-FirstBlockKeepChoice",
+      "en": "Nothing was blocked.",
+      "ja": "ブロックしていたものはありません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.537",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Remove-OrphanAutoRunTasks",
+      "en": "Removed the Auto-Run task of a Windows account that is no longer on this PC.",
+      "ja": "この PC にもう存在しない Windows アカウントの、自動実行のタスクを削除しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.538",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Update-AutoRunSharedCopy",
+      "en": "Auto-Run's copy of ZeroHook in $(Hide-Username ([IO.Path]::GetDirectoryName($LocalExePath))) now matches this version. Another Windows account's Auto-Run starts it.",
+      "ja": "$(Hide-Username ([IO.Path]::GetDirectoryName($LocalExePath))) にある自動実行用の ZeroHook のコピーを、このバージョンにそろえました。ほかの Windows アカウントの自動実行は、このコピーを起動します。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.539",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Repair-AutoBlockTaskTarget",
+      "en": "Auto-Run's copy of ZeroHook in $copyDir now matches this version.",
+      "ja": "$copyDir にある自動実行用の ZeroHook のコピーを、このバージョンにそろえました。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.540",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-UiAction",
+      "en": "Still scanning, try again in a second.",
+      "ja": "まだスキャン中です。少し待ってから、もう一度試してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.541",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-UiAction",
+      "en": "Still working, try again when the bar above the log is gone.",
+      "ja": "まだ処理中です。ログの上のバーが消えてから、もう一度試してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.542",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-UiAction",
+      "en": "$Name failed: $errCtx",
+      "ja": "失敗しました：$Name：$errCtx",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.543",
+      "file": "ZeroHook.ps1",
+      "scope": "func:Invoke-BugReportAction",
+      "en": "Still making the bug report, one moment.",
+      "ja": "まだバグ報告を作成中です。少しお待ちください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.544",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Bug report saved to $(Hide-Username $reportPath). Attach this file when you contact GS.",
+      "ja": "バグ報告を $(Hide-Username $reportPath) に保存しました。GS に連絡するときに、このファイルを添付してください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.545",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Refreshed window process list ($(@($CmbHookProcess.Items | Where-Object { $_.Tag }).Count) found).",
+      "ja": "ウィンドウのあるプロセスの一覧を更新しました（$(@($CmbHookProcess.Items | Where-Object { $_.Tag }).Count) 件）。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.546",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Could not capture an external foreground window PID.",
+      "ja": "前面にある外部のウィンドウの PID を取得できませんでした。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.547",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Foreground process '$pName' (PID $fgPid) is in the ignored utility list.",
+      "ja": "前面のプロセス '$pName' (PID $fgPid) は、無視するユーティリティの一覧にあります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.548",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Locked onto $($targetObj.Name) (PID $($targetObj.Id)).",
+      "ja": "$($targetObj.Name) (PID $($targetObj.Id)) に固定しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.549",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Real-time hook monitoring paused.",
+      "ja": "リアルタイムのフックの監視を一時停止しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.550",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "No valid target process selected.",
+      "ja": "有効な対象のプロセスが選ばれていません。",
+      "count": 2,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.551",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Started real-time hook monitoring on $($target.Name) (PID $($target.Id)).",
+      "ja": "$($target.Name) (PID $($target.Id)) で、リアルタイムのフックの監視を開始しました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.552",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Waiting for a game from $gameCount detected game folder(s) to open its window. A game that is already running is picked up now.",
+      "ja": "検出した $gameCount 個のゲームのフォルダのゲームが、ウィンドウを開くのを待っています。すでに実行中のゲームは、今すぐ対象になります。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.553",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "The current watch keeps running until you stop it.",
+      "ja": "現在の監視は、停止するまで続きます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.554",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "ZeroHook closes when the current action is finished (the bar above the log).",
+      "ja": "現在の処理（ログの上のバー）が終わると、ZeroHook は閉じます。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.555",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "NVIDIA telemetry is now blocked only for games. NVIDIA's LocalSystem Container service needs it too and kept restarting while it was blocked for everything.",
+      "ja": "NVIDIA のテレメトリは、ゲームに対してだけブロックするようになりました。NVIDIA の LocalSystem Container のサービスもこれを必要としていて、すべてに対してブロックしていた間は、再起動を繰り返していました。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.556",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "-ShowAllApps: the options, quick selects and keep-window groups of programs this PC doesn't have are shown too. What isn't on this PC is never blocked or kept.",
+      "ja": "-ShowAllApps：この PC にないプログラムのオプション、まとめて選択、残すウィンドウのグループも表示します。この PC にないものは、ブロックも保持もされません。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.557",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Choose a game from the list, or click 'Pick game window (3s)' and switch to the game. Then click 'Start watching' or 'Scan once'.",
+      "ja": "一覧からゲームを選ぶか、「ゲーム画面を選ぶ（3 秒）」をクリックしてゲームに切り替えてください。そのあと、「監視を開始」か「1 回スキャン」をクリックしてください。",
+      "count": 1,
+      "status": "done",
+      "note": ""
+    },
+    {
+      "id": "log.p2.558",
+      "file": "ZeroHook.ps1",
+      "scope": "top",
+      "en": "Initial scan failed: $errCtx",
+      "ja": "最初のスキャンに失敗しました：$errCtx",
       "count": 1,
       "status": "done",
       "note": ""
